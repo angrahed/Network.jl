@@ -1,0 +1,3914 @@
+network,measure,options,key,value
+southernwomen,degree,normalise,Eleanor Nye,0.2857142857142857
+southernwomen,degree,normalise,Brenda Rogers,0.5
+southernwomen,degree,normalise,Ruth DeSand,0.2857142857142857
+southernwomen,degree,normalise,Sylvia Avondale,0.5
+southernwomen,degree,normalise,Charlotte McDowd,0.2857142857142857
+southernwomen,degree,normalise,Evelyn Jefferson,0.5714285714285714
+southernwomen,degree,normalise,Helen Lloyd,0.3571428571428571
+southernwomen,degree,normalise,Frances Anderson,0.2857142857142857
+southernwomen,degree,normalise,Nora Fayette,0.5714285714285714
+southernwomen,degree,normalise,Verne Sanderson,0.2857142857142857
+southernwomen,degree,normalise,Dorothy Murchison,0.14285714285714285
+southernwomen,degree,normalise,Flora Price,0.14285714285714285
+southernwomen,degree,normalise,Myra Liddel,0.2857142857142857
+southernwomen,degree,normalise,Katherina Rogers,0.42857142857142855
+southernwomen,degree,normalise,Olivia Carleton,0.14285714285714285
+southernwomen,degree,normalise,Laura Mandeville,0.5
+southernwomen,degree,normalise,Pearl Oglethorpe,0.21428571428571427
+southernwomen,degree,normalise,Theresa Anderson,0.5714285714285714
+southernwomen,degree,normalise,E4,0.2222222222222222
+southernwomen,degree,normalise,E2,0.16666666666666666
+southernwomen,degree,normalise,E14,0.16666666666666666
+southernwomen,degree,normalise,E6,0.4444444444444444
+southernwomen,degree,normalise,E10,0.2777777777777778
+southernwomen,degree,normalise,E3,0.3333333333333333
+southernwomen,degree,normalise,E7,0.5555555555555556
+southernwomen,degree,normalise,E11,0.2222222222222222
+southernwomen,degree,normalise,E13,0.16666666666666666
+southernwomen,degree,normalise,E8,0.7777777777777777
+southernwomen,degree,normalise,E1,0.16666666666666666
+southernwomen,degree,normalise,E12,0.3333333333333333
+southernwomen,degree,normalise,E5,0.4444444444444444
+southernwomen,degree,normalise,E9,0.6666666666666666
+southernwomen,closeness,normalise,Eleanor Nye,0.6666666666666666
+southernwomen,closeness,normalise,Brenda Rogers,0.7272727272727273
+southernwomen,closeness,normalise,Ruth DeSand,0.7058823529411765
+southernwomen,closeness,normalise,Sylvia Avondale,0.7741935483870968
+southernwomen,closeness,normalise,Charlotte McDowd,0.6
+southernwomen,closeness,normalise,Evelyn Jefferson,0.8
+southernwomen,closeness,normalise,Helen Lloyd,0.7272727272727273
+southernwomen,closeness,normalise,Frances Anderson,0.6666666666666666
+southernwomen,closeness,normalise,Nora Fayette,0.8
+southernwomen,closeness,normalise,Verne Sanderson,0.7058823529411765
+southernwomen,closeness,normalise,Dorothy Murchison,0.6486486486486487
+southernwomen,closeness,normalise,Flora Price,0.5853658536585366
+southernwomen,closeness,normalise,Myra Liddel,0.6857142857142857
+southernwomen,closeness,normalise,Katherina Rogers,0.7272727272727273
+southernwomen,closeness,normalise,Olivia Carleton,0.5853658536585366
+southernwomen,closeness,normalise,Laura Mandeville,0.7272727272727273
+southernwomen,closeness,normalise,Pearl Oglethorpe,0.6666666666666666
+southernwomen,closeness,normalise,Theresa Anderson,0.8
+southernwomen,closeness,normalise,E4,0.5365853658536586
+southernwomen,closeness,normalise,E2,0.5238095238095238
+southernwomen,closeness,normalise,E14,0.5238095238095238
+southernwomen,closeness,normalise,E6,0.6875
+southernwomen,closeness,normalise,E10,0.55
+southernwomen,closeness,normalise,E3,0.5641025641025641
+southernwomen,closeness,normalise,E7,0.7333333333333333
+southernwomen,closeness,normalise,E11,0.5365853658536586
+southernwomen,closeness,normalise,E13,0.5238095238095238
+southernwomen,closeness,normalise,E8,0.8461538461538461
+southernwomen,closeness,normalise,E1,0.5238095238095238
+southernwomen,closeness,normalise,E12,0.5641025641025641
+southernwomen,closeness,normalise,E5,0.5945945945945946
+southernwomen,closeness,normalise,E9,0.7857142857142857
+southernwomen,betweenness,normalise,Evelyn Jefferson,0.09658472108029265
+southernwomen,betweenness,normalise,E1,0.002154310782629367
+southernwomen,betweenness,normalise,E2,0.0020886968954039286
+southernwomen,betweenness,normalise,E3,0.01822439085252718
+southernwomen,betweenness,normalise,E4,0.007702052673802942
+southernwomen,betweenness,normalise,E5,0.03769444252500668
+southernwomen,betweenness,normalise,E6,0.06501635047516072
+southernwomen,betweenness,normalise,E8,0.24381946234957552
+southernwomen,betweenness,normalise,E9,0.22551359177204106
+southernwomen,betweenness,normalise,Laura Mandeville,0.05135761326872535
+southernwomen,betweenness,normalise,E7,0.12950174424519847
+southernwomen,betweenness,normalise,Theresa Anderson,0.08759468547944677
+southernwomen,betweenness,normalise,Brenda Rogers,0.0494865998160072
+southernwomen,betweenness,normalise,Charlotte McDowd,0.010596096282664417
+southernwomen,betweenness,normalise,Frances Anderson,0.010714342869605977
+southernwomen,betweenness,normalise,Eleanor Nye,0.009444123344730281
+southernwomen,betweenness,normalise,Pearl Oglethorpe,0.006800323334013805
+southernwomen,betweenness,normalise,Ruth DeSand,0.016783108139791402
+southernwomen,betweenness,normalise,Verne Sanderson,0.015737665757646964
+southernwomen,betweenness,normalise,E12,0.018094182051395145
+southernwomen,betweenness,normalise,Myra Liddel,0.01634434836501263
+southernwomen,betweenness,normalise,E10,0.011442302600971926
+southernwomen,betweenness,normalise,Katherina Rogers,0.04736275402981969
+southernwomen,betweenness,normalise,E13,0.002240655987795576
+southernwomen,betweenness,normalise,E14,0.002240655987795576
+southernwomen,betweenness,normalise,Sylvia Avondale,0.07170914508501827
+southernwomen,betweenness,normalise,Nora Fayette,0.11346136204298476
+southernwomen,betweenness,normalise,E11,0.01966539088919154
+southernwomen,betweenness,normalise,Helen Lloyd,0.04238754006434826
+southernwomen,betweenness,normalise,Dorothy Murchison,0.0019535268594996565
+southernwomen,betweenness,normalise,Olivia Carleton,0.005054505236263333
+southernwomen,betweenness,normalise,Flora Price,0.005054505236263333
+southernwomen,project,"woman,count",Evelyn Jefferson|Frances Anderson,4.0
+southernwomen,project,"woman,count",Evelyn Jefferson|Flora Price,1.0
+southernwomen,project,"woman,count",Evelyn Jefferson|Dorothy Murchison,2.0
+southernwomen,project,"woman,count",Evelyn Jefferson|Myra Liddel,2.0
+southernwomen,project,"woman,count",Evelyn Jefferson|Verne Sanderson,2.0
+southernwomen,project,"woman,count",Evelyn Jefferson|Pearl Oglethorpe,3.0
+southernwomen,project,"woman,count",Evelyn Jefferson|Theresa Anderson,7.0
+southernwomen,project,"woman,count",Evelyn Jefferson|Eleanor Nye,3.0
+southernwomen,project,"woman,count",Evelyn Jefferson|Brenda Rogers,6.0
+southernwomen,project,"woman,count",Evelyn Jefferson|Ruth DeSand,3.0
+southernwomen,project,"woman,count",Evelyn Jefferson|Sylvia Avondale,2.0
+southernwomen,project,"woman,count",Evelyn Jefferson|Charlotte McDowd,3.0
+southernwomen,project,"woman,count",Evelyn Jefferson|Helen Lloyd,1.0
+southernwomen,project,"woman,count",Evelyn Jefferson|Nora Fayette,2.0
+southernwomen,project,"woman,count",Evelyn Jefferson|Katherina Rogers,2.0
+southernwomen,project,"woman,count",Evelyn Jefferson|Olivia Carleton,1.0
+southernwomen,project,"woman,count",Evelyn Jefferson|Laura Mandeville,6.0
+southernwomen,project,"woman,count",Laura Mandeville|Frances Anderson,4.0
+southernwomen,project,"woman,count",Laura Mandeville|Dorothy Murchison,1.0
+southernwomen,project,"woman,count",Laura Mandeville|Myra Liddel,1.0
+southernwomen,project,"woman,count",Laura Mandeville|Verne Sanderson,2.0
+southernwomen,project,"woman,count",Laura Mandeville|Pearl Oglethorpe,2.0
+southernwomen,project,"woman,count",Laura Mandeville|Theresa Anderson,6.0
+southernwomen,project,"woman,count",Laura Mandeville|Eleanor Nye,4.0
+southernwomen,project,"woman,count",Laura Mandeville|Brenda Rogers,6.0
+southernwomen,project,"woman,count",Laura Mandeville|Ruth DeSand,3.0
+southernwomen,project,"woman,count",Laura Mandeville|Sylvia Avondale,2.0
+southernwomen,project,"woman,count",Laura Mandeville|Charlotte McDowd,3.0
+southernwomen,project,"woman,count",Laura Mandeville|Helen Lloyd,2.0
+southernwomen,project,"woman,count",Laura Mandeville|Nora Fayette,2.0
+southernwomen,project,"woman,count",Laura Mandeville|Katherina Rogers,1.0
+southernwomen,project,"woman,count",Theresa Anderson|Frances Anderson,4.0
+southernwomen,project,"woman,count",Theresa Anderson|Flora Price,1.0
+southernwomen,project,"woman,count",Theresa Anderson|Dorothy Murchison,2.0
+southernwomen,project,"woman,count",Theresa Anderson|Myra Liddel,2.0
+southernwomen,project,"woman,count",Theresa Anderson|Verne Sanderson,3.0
+southernwomen,project,"woman,count",Theresa Anderson|Pearl Oglethorpe,3.0
+southernwomen,project,"woman,count",Theresa Anderson|Eleanor Nye,4.0
+southernwomen,project,"woman,count",Theresa Anderson|Brenda Rogers,6.0
+southernwomen,project,"woman,count",Theresa Anderson|Ruth DeSand,4.0
+southernwomen,project,"woman,count",Theresa Anderson|Sylvia Avondale,3.0
+southernwomen,project,"woman,count",Theresa Anderson|Charlotte McDowd,4.0
+southernwomen,project,"woman,count",Theresa Anderson|Helen Lloyd,2.0
+southernwomen,project,"woman,count",Theresa Anderson|Nora Fayette,3.0
+southernwomen,project,"woman,count",Theresa Anderson|Katherina Rogers,2.0
+southernwomen,project,"woman,count",Theresa Anderson|Olivia Carleton,1.0
+southernwomen,project,"woman,count",Brenda Rogers|Frances Anderson,4.0
+southernwomen,project,"woman,count",Brenda Rogers|Dorothy Murchison,1.0
+southernwomen,project,"woman,count",Brenda Rogers|Myra Liddel,1.0
+southernwomen,project,"woman,count",Brenda Rogers|Verne Sanderson,2.0
+southernwomen,project,"woman,count",Brenda Rogers|Pearl Oglethorpe,2.0
+southernwomen,project,"woman,count",Brenda Rogers|Eleanor Nye,4.0
+southernwomen,project,"woman,count",Brenda Rogers|Ruth DeSand,3.0
+southernwomen,project,"woman,count",Brenda Rogers|Sylvia Avondale,2.0
+southernwomen,project,"woman,count",Brenda Rogers|Charlotte McDowd,4.0
+southernwomen,project,"woman,count",Brenda Rogers|Helen Lloyd,2.0
+southernwomen,project,"woman,count",Brenda Rogers|Nora Fayette,2.0
+southernwomen,project,"woman,count",Brenda Rogers|Katherina Rogers,1.0
+southernwomen,project,"woman,count",Charlotte McDowd|Eleanor Nye,2.0
+southernwomen,project,"woman,count",Charlotte McDowd|Ruth DeSand,2.0
+southernwomen,project,"woman,count",Charlotte McDowd|Sylvia Avondale,1.0
+southernwomen,project,"woman,count",Charlotte McDowd|Helen Lloyd,1.0
+southernwomen,project,"woman,count",Charlotte McDowd|Frances Anderson,2.0
+southernwomen,project,"woman,count",Charlotte McDowd|Nora Fayette,1.0
+southernwomen,project,"woman,count",Charlotte McDowd|Verne Sanderson,1.0
+southernwomen,project,"woman,count",Frances Anderson|Dorothy Murchison,1.0
+southernwomen,project,"woman,count",Frances Anderson|Myra Liddel,1.0
+southernwomen,project,"woman,count",Frances Anderson|Verne Sanderson,1.0
+southernwomen,project,"woman,count",Frances Anderson|Pearl Oglethorpe,2.0
+southernwomen,project,"woman,count",Frances Anderson|Eleanor Nye,3.0
+southernwomen,project,"woman,count",Frances Anderson|Ruth DeSand,2.0
+southernwomen,project,"woman,count",Frances Anderson|Sylvia Avondale,1.0
+southernwomen,project,"woman,count",Frances Anderson|Helen Lloyd,1.0
+southernwomen,project,"woman,count",Frances Anderson|Nora Fayette,1.0
+southernwomen,project,"woman,count",Frances Anderson|Katherina Rogers,1.0
+southernwomen,project,"woman,count",Eleanor Nye|Dorothy Murchison,1.0
+southernwomen,project,"woman,count",Eleanor Nye|Myra Liddel,1.0
+southernwomen,project,"woman,count",Eleanor Nye|Verne Sanderson,2.0
+southernwomen,project,"woman,count",Eleanor Nye|Pearl Oglethorpe,2.0
+southernwomen,project,"woman,count",Eleanor Nye|Ruth DeSand,3.0
+southernwomen,project,"woman,count",Eleanor Nye|Sylvia Avondale,2.0
+southernwomen,project,"woman,count",Eleanor Nye|Helen Lloyd,2.0
+southernwomen,project,"woman,count",Eleanor Nye|Nora Fayette,2.0
+southernwomen,project,"woman,count",Eleanor Nye|Katherina Rogers,1.0
+southernwomen,project,"woman,count",Pearl Oglethorpe|Flora Price,1.0
+southernwomen,project,"woman,count",Pearl Oglethorpe|Dorothy Murchison,2.0
+southernwomen,project,"woman,count",Pearl Oglethorpe|Myra Liddel,2.0
+southernwomen,project,"woman,count",Pearl Oglethorpe|Verne Sanderson,2.0
+southernwomen,project,"woman,count",Pearl Oglethorpe|Ruth DeSand,2.0
+southernwomen,project,"woman,count",Pearl Oglethorpe|Sylvia Avondale,2.0
+southernwomen,project,"woman,count",Pearl Oglethorpe|Helen Lloyd,1.0
+southernwomen,project,"woman,count",Pearl Oglethorpe|Nora Fayette,2.0
+southernwomen,project,"woman,count",Pearl Oglethorpe|Katherina Rogers,2.0
+southernwomen,project,"woman,count",Pearl Oglethorpe|Olivia Carleton,1.0
+southernwomen,project,"woman,count",Ruth DeSand|Flora Price,1.0
+southernwomen,project,"woman,count",Ruth DeSand|Dorothy Murchison,2.0
+southernwomen,project,"woman,count",Ruth DeSand|Myra Liddel,2.0
+southernwomen,project,"woman,count",Ruth DeSand|Verne Sanderson,3.0
+southernwomen,project,"woman,count",Ruth DeSand|Sylvia Avondale,3.0
+southernwomen,project,"woman,count",Ruth DeSand|Helen Lloyd,2.0
+southernwomen,project,"woman,count",Ruth DeSand|Nora Fayette,2.0
+southernwomen,project,"woman,count",Ruth DeSand|Katherina Rogers,2.0
+southernwomen,project,"woman,count",Ruth DeSand|Olivia Carleton,1.0
+southernwomen,project,"woman,count",Verne Sanderson|Flora Price,1.0
+southernwomen,project,"woman,count",Verne Sanderson|Dorothy Murchison,2.0
+southernwomen,project,"woman,count",Verne Sanderson|Myra Liddel,3.0
+southernwomen,project,"woman,count",Verne Sanderson|Sylvia Avondale,4.0
+southernwomen,project,"woman,count",Verne Sanderson|Helen Lloyd,3.0
+southernwomen,project,"woman,count",Verne Sanderson|Nora Fayette,3.0
+southernwomen,project,"woman,count",Verne Sanderson|Katherina Rogers,3.0
+southernwomen,project,"woman,count",Verne Sanderson|Olivia Carleton,1.0
+southernwomen,project,"woman,count",Myra Liddel|Flora Price,1.0
+southernwomen,project,"woman,count",Myra Liddel|Dorothy Murchison,2.0
+southernwomen,project,"woman,count",Myra Liddel|Helen Lloyd,3.0
+southernwomen,project,"woman,count",Myra Liddel|Sylvia Avondale,4.0
+southernwomen,project,"woman,count",Myra Liddel|Nora Fayette,3.0
+southernwomen,project,"woman,count",Myra Liddel|Katherina Rogers,4.0
+southernwomen,project,"woman,count",Myra Liddel|Olivia Carleton,1.0
+southernwomen,project,"woman,count",Katherina Rogers|Flora Price,1.0
+southernwomen,project,"woman,count",Katherina Rogers|Dorothy Murchison,2.0
+southernwomen,project,"woman,count",Katherina Rogers|Helen Lloyd,3.0
+southernwomen,project,"woman,count",Katherina Rogers|Sylvia Avondale,6.0
+southernwomen,project,"woman,count",Katherina Rogers|Nora Fayette,5.0
+southernwomen,project,"woman,count",Katherina Rogers|Olivia Carleton,1.0
+southernwomen,project,"woman,count",Sylvia Avondale|Flora Price,1.0
+southernwomen,project,"woman,count",Sylvia Avondale|Dorothy Murchison,2.0
+southernwomen,project,"woman,count",Sylvia Avondale|Helen Lloyd,4.0
+southernwomen,project,"woman,count",Sylvia Avondale|Nora Fayette,6.0
+southernwomen,project,"woman,count",Sylvia Avondale|Olivia Carleton,1.0
+southernwomen,project,"woman,count",Nora Fayette|Flora Price,2.0
+southernwomen,project,"woman,count",Nora Fayette|Dorothy Murchison,1.0
+southernwomen,project,"woman,count",Nora Fayette|Helen Lloyd,4.0
+southernwomen,project,"woman,count",Nora Fayette|Olivia Carleton,2.0
+southernwomen,project,"woman,count",Helen Lloyd|Flora Price,1.0
+southernwomen,project,"woman,count",Helen Lloyd|Dorothy Murchison,1.0
+southernwomen,project,"woman,count",Helen Lloyd|Olivia Carleton,1.0
+southernwomen,project,"woman,count",Dorothy Murchison|Flora Price,1.0
+southernwomen,project,"woman,count",Dorothy Murchison|Olivia Carleton,1.0
+southernwomen,project,"woman,count",Olivia Carleton|Flora Price,2.0
+southernwomen,project,"woman,newman",Evelyn Jefferson|Eleanor Nye,0.3626373626373626
+southernwomen,project,"woman,newman",Evelyn Jefferson|Brenda Rogers,1.395970695970696
+southernwomen,project,"woman,newman",Evelyn Jefferson|Ruth DeSand,0.3106893106893107
+southernwomen,project,"woman,newman",Evelyn Jefferson|Sylvia Avondale,0.16783216783216784
+southernwomen,project,"woman,newman",Evelyn Jefferson|Charlotte McDowd,0.6761904761904762
+southernwomen,project,"woman,newman",Evelyn Jefferson|Helen Lloyd,0.07692307692307693
+southernwomen,project,"woman,newman",Evelyn Jefferson|Frances Anderson,0.5626373626373626
+southernwomen,project,"woman,newman",Evelyn Jefferson|Nora Fayette,0.23376623376623376
+southernwomen,project,"woman,newman",Evelyn Jefferson|Verne Sanderson,0.16783216783216784
+southernwomen,project,"woman,newman",Evelyn Jefferson|Dorothy Murchison,0.16783216783216784
+southernwomen,project,"woman,newman",Evelyn Jefferson|Flora Price,0.09090909090909091
+southernwomen,project,"woman,newman",Evelyn Jefferson|Myra Liddel,0.16783216783216784
+southernwomen,project,"woman,newman",Evelyn Jefferson|Katherina Rogers,0.16783216783216784
+southernwomen,project,"woman,newman",Evelyn Jefferson|Olivia Carleton,0.09090909090909091
+southernwomen,project,"woman,newman",Evelyn Jefferson|Laura Mandeville,1.5626373626373626
+southernwomen,project,"woman,newman",Evelyn Jefferson|Pearl Oglethorpe,0.3106893106893107
+southernwomen,project,"woman,newman",Evelyn Jefferson|Theresa Anderson,1.486879786879787
+southernwomen,project,"woman,newman",Laura Mandeville|Eleanor Nye,0.47374847374847373
+southernwomen,project,"woman,newman",Laura Mandeville|Brenda Rogers,1.1737484737484738
+southernwomen,project,"woman,newman",Laura Mandeville|Ruth DeSand,0.3308913308913309
+southernwomen,project,"woman,newman",Laura Mandeville|Sylvia Avondale,0.18803418803418803
+southernwomen,project,"woman,newman",Laura Mandeville|Charlotte McDowd,0.45396825396825397
+southernwomen,project,"woman,newman",Laura Mandeville|Helen Lloyd,0.18803418803418803
+southernwomen,project,"woman,newman",Laura Mandeville|Frances Anderson,0.5626373626373626
+southernwomen,project,"woman,newman",Laura Mandeville|Nora Fayette,0.25396825396825395
+southernwomen,project,"woman,newman",Laura Mandeville|Verne Sanderson,0.18803418803418803
+southernwomen,project,"woman,newman",Laura Mandeville|Dorothy Murchison,0.07692307692307693
+southernwomen,project,"woman,newman",Laura Mandeville|Myra Liddel,0.07692307692307693
+southernwomen,project,"woman,newman",Laura Mandeville|Katherina Rogers,0.07692307692307693
+southernwomen,project,"woman,newman",Laura Mandeville|Pearl Oglethorpe,0.21978021978021978
+southernwomen,project,"woman,newman",Laura Mandeville|Theresa Anderson,1.1737484737484738
+southernwomen,project,"woman,newman",Theresa Anderson|Eleanor Nye,0.47374847374847373
+southernwomen,project,"woman,newman",Theresa Anderson|Brenda Rogers,1.007081807081807
+southernwomen,project,"woman,newman",Theresa Anderson|Ruth DeSand,0.42180042180042177
+southernwomen,project,"woman,newman",Theresa Anderson|Sylvia Avondale,0.27894327894327897
+southernwomen,project,"woman,newman",Theresa Anderson|Charlotte McDowd,0.7873015873015873
+southernwomen,project,"woman,newman",Theresa Anderson|Helen Lloyd,0.18803418803418803
+southernwomen,project,"woman,newman",Theresa Anderson|Frances Anderson,0.5626373626373626
+southernwomen,project,"woman,newman",Theresa Anderson|Nora Fayette,0.3448773448773449
+southernwomen,project,"woman,newman",Theresa Anderson|Verne Sanderson,0.27894327894327897
+southernwomen,project,"woman,newman",Theresa Anderson|Dorothy Murchison,0.16783216783216784
+southernwomen,project,"woman,newman",Theresa Anderson|Flora Price,0.09090909090909091
+southernwomen,project,"woman,newman",Theresa Anderson|Myra Liddel,0.16783216783216784
+southernwomen,project,"woman,newman",Theresa Anderson|Katherina Rogers,0.16783216783216784
+southernwomen,project,"woman,newman",Theresa Anderson|Olivia Carleton,0.09090909090909091
+southernwomen,project,"woman,newman",Theresa Anderson|Pearl Oglethorpe,0.3106893106893107
+southernwomen,project,"woman,newman",Brenda Rogers|Eleanor Nye,0.47374847374847373
+southernwomen,project,"woman,newman",Brenda Rogers|Ruth DeSand,0.3308913308913309
+southernwomen,project,"woman,newman",Brenda Rogers|Sylvia Avondale,0.18803418803418803
+southernwomen,project,"woman,newman",Brenda Rogers|Helen Lloyd,0.18803418803418803
+southernwomen,project,"woman,newman",Brenda Rogers|Charlotte McDowd,0.7873015873015873
+southernwomen,project,"woman,newman",Brenda Rogers|Frances Anderson,0.5626373626373626
+southernwomen,project,"woman,newman",Brenda Rogers|Nora Fayette,0.25396825396825395
+southernwomen,project,"woman,newman",Brenda Rogers|Verne Sanderson,0.18803418803418803
+southernwomen,project,"woman,newman",Brenda Rogers|Dorothy Murchison,0.07692307692307693
+southernwomen,project,"woman,newman",Brenda Rogers|Myra Liddel,0.07692307692307693
+southernwomen,project,"woman,newman",Brenda Rogers|Katherina Rogers,0.07692307692307693
+southernwomen,project,"woman,newman",Brenda Rogers|Pearl Oglethorpe,0.21978021978021978
+southernwomen,project,"woman,newman",Charlotte McDowd|Eleanor Nye,0.25396825396825395
+southernwomen,project,"woman,newman",Charlotte McDowd|Ruth DeSand,0.25396825396825395
+southernwomen,project,"woman,newman",Charlotte McDowd|Sylvia Avondale,0.1111111111111111
+southernwomen,project,"woman,newman",Charlotte McDowd|Helen Lloyd,0.1111111111111111
+southernwomen,project,"woman,newman",Charlotte McDowd|Frances Anderson,0.34285714285714286
+southernwomen,project,"woman,newman",Charlotte McDowd|Nora Fayette,0.1111111111111111
+southernwomen,project,"woman,newman",Charlotte McDowd|Verne Sanderson,0.1111111111111111
+southernwomen,project,"woman,newman",Frances Anderson|Eleanor Nye,0.3626373626373626
+southernwomen,project,"woman,newman",Frances Anderson|Ruth DeSand,0.21978021978021978
+southernwomen,project,"woman,newman",Frances Anderson|Sylvia Avondale,0.07692307692307693
+southernwomen,project,"woman,newman",Frances Anderson|Helen Lloyd,0.07692307692307693
+southernwomen,project,"woman,newman",Frances Anderson|Nora Fayette,0.14285714285714285
+southernwomen,project,"woman,newman",Frances Anderson|Verne Sanderson,0.07692307692307693
+southernwomen,project,"woman,newman",Frances Anderson|Dorothy Murchison,0.07692307692307693
+southernwomen,project,"woman,newman",Frances Anderson|Myra Liddel,0.07692307692307693
+southernwomen,project,"woman,newman",Frances Anderson|Katherina Rogers,0.07692307692307693
+southernwomen,project,"woman,newman",Frances Anderson|Pearl Oglethorpe,0.21978021978021978
+southernwomen,project,"woman,newman",Eleanor Nye|Ruth DeSand,0.3308913308913309
+southernwomen,project,"woman,newman",Eleanor Nye|Sylvia Avondale,0.18803418803418803
+southernwomen,project,"woman,newman",Eleanor Nye|Helen Lloyd,0.18803418803418803
+southernwomen,project,"woman,newman",Eleanor Nye|Nora Fayette,0.25396825396825395
+southernwomen,project,"woman,newman",Eleanor Nye|Verne Sanderson,0.18803418803418803
+southernwomen,project,"woman,newman",Eleanor Nye|Dorothy Murchison,0.07692307692307693
+southernwomen,project,"woman,newman",Eleanor Nye|Myra Liddel,0.07692307692307693
+southernwomen,project,"woman,newman",Eleanor Nye|Katherina Rogers,0.07692307692307693
+southernwomen,project,"woman,newman",Eleanor Nye|Pearl Oglethorpe,0.21978021978021978
+southernwomen,project,"woman,newman",Pearl Oglethorpe|Ruth DeSand,0.16783216783216784
+southernwomen,project,"woman,newman",Pearl Oglethorpe|Sylvia Avondale,0.16783216783216784
+southernwomen,project,"woman,newman",Pearl Oglethorpe|Helen Lloyd,0.07692307692307693
+southernwomen,project,"woman,newman",Pearl Oglethorpe|Nora Fayette,0.23376623376623376
+southernwomen,project,"woman,newman",Pearl Oglethorpe|Flora Price,0.09090909090909091
+southernwomen,project,"woman,newman",Pearl Oglethorpe|Dorothy Murchison,0.16783216783216784
+southernwomen,project,"woman,newman",Pearl Oglethorpe|Myra Liddel,0.16783216783216784
+southernwomen,project,"woman,newman",Pearl Oglethorpe|Katherina Rogers,0.16783216783216784
+southernwomen,project,"woman,newman",Pearl Oglethorpe|Olivia Carleton,0.09090909090909091
+southernwomen,project,"woman,newman",Pearl Oglethorpe|Verne Sanderson,0.16783216783216784
+southernwomen,project,"woman,newman",Ruth DeSand|Sylvia Avondale,0.27894327894327897
+southernwomen,project,"woman,newman",Ruth DeSand|Helen Lloyd,0.18803418803418803
+southernwomen,project,"woman,newman",Ruth DeSand|Nora Fayette,0.20202020202020202
+southernwomen,project,"woman,newman",Ruth DeSand|Verne Sanderson,0.27894327894327897
+southernwomen,project,"woman,newman",Ruth DeSand|Dorothy Murchison,0.16783216783216784
+southernwomen,project,"woman,newman",Ruth DeSand|Flora Price,0.09090909090909091
+southernwomen,project,"woman,newman",Ruth DeSand|Myra Liddel,0.16783216783216784
+southernwomen,project,"woman,newman",Ruth DeSand|Katherina Rogers,0.16783216783216784
+southernwomen,project,"woman,newman",Ruth DeSand|Olivia Carleton,0.09090909090909091
+southernwomen,project,"woman,newman",Verne Sanderson|Sylvia Avondale,0.4789432789432789
+southernwomen,project,"woman,newman",Verne Sanderson|Helen Lloyd,0.38803418803418804
+southernwomen,project,"woman,newman",Verne Sanderson|Nora Fayette,0.40202020202020206
+southernwomen,project,"woman,newman",Verne Sanderson|Flora Price,0.09090909090909091
+southernwomen,project,"woman,newman",Verne Sanderson|Dorothy Murchison,0.16783216783216784
+southernwomen,project,"woman,newman",Verne Sanderson|Myra Liddel,0.3678321678321679
+southernwomen,project,"woman,newman",Verne Sanderson|Katherina Rogers,0.3678321678321679
+southernwomen,project,"woman,newman",Verne Sanderson|Olivia Carleton,0.09090909090909091
+southernwomen,project,"woman,newman",Myra Liddel|Helen Lloyd,0.5269230769230769
+southernwomen,project,"woman,newman",Myra Liddel|Sylvia Avondale,0.6178321678321679
+southernwomen,project,"woman,newman",Myra Liddel|Nora Fayette,0.5409090909090909
+southernwomen,project,"woman,newman",Myra Liddel|Flora Price,0.09090909090909091
+southernwomen,project,"woman,newman",Myra Liddel|Dorothy Murchison,0.16783216783216784
+southernwomen,project,"woman,newman",Myra Liddel|Katherina Rogers,0.6178321678321679
+southernwomen,project,"woman,newman",Myra Liddel|Olivia Carleton,0.09090909090909091
+southernwomen,project,"woman,newman",Katherina Rogers|Helen Lloyd,0.5269230769230769
+southernwomen,project,"woman,newman",Katherina Rogers|Sylvia Avondale,1.6178321678321679
+southernwomen,project,"woman,newman",Katherina Rogers|Nora Fayette,1.540909090909091
+southernwomen,project,"woman,newman",Katherina Rogers|Dorothy Murchison,0.16783216783216784
+southernwomen,project,"woman,newman",Katherina Rogers|Flora Price,0.09090909090909091
+southernwomen,project,"woman,newman",Katherina Rogers|Olivia Carleton,0.09090909090909091
+southernwomen,project,"woman,newman",Sylvia Avondale|Helen Lloyd,0.638034188034188
+southernwomen,project,"woman,newman",Sylvia Avondale|Nora Fayette,1.652020202020202
+southernwomen,project,"woman,newman",Sylvia Avondale|Dorothy Murchison,0.16783216783216784
+southernwomen,project,"woman,newman",Sylvia Avondale|Flora Price,0.09090909090909091
+southernwomen,project,"woman,newman",Sylvia Avondale|Olivia Carleton,0.09090909090909091
+southernwomen,project,"woman,newman",Nora Fayette|Helen Lloyd,0.8944444444444444
+southernwomen,project,"woman,newman",Nora Fayette|Flora Price,0.4242424242424242
+southernwomen,project,"woman,newman",Nora Fayette|Dorothy Murchison,0.09090909090909091
+southernwomen,project,"woman,newman",Nora Fayette|Olivia Carleton,0.4242424242424242
+southernwomen,project,"woman,newman",Helen Lloyd|Flora Price,0.3333333333333333
+southernwomen,project,"woman,newman",Helen Lloyd|Dorothy Murchison,0.07692307692307693
+southernwomen,project,"woman,newman",Helen Lloyd|Olivia Carleton,0.3333333333333333
+southernwomen,project,"woman,newman",Dorothy Murchison|Flora Price,0.09090909090909091
+southernwomen,project,"woman,newman",Dorothy Murchison|Olivia Carleton,0.09090909090909091
+southernwomen,project,"woman,newman",Olivia Carleton|Flora Price,0.4242424242424242
+southernwomen,project,"woman,jaccard",Evelyn Jefferson|Frances Anderson,0.5
+southernwomen,project,"woman,jaccard",Evelyn Jefferson|Flora Price,0.1111111111111111
+southernwomen,project,"woman,jaccard",Evelyn Jefferson|Dorothy Murchison,0.25
+southernwomen,project,"woman,jaccard",Evelyn Jefferson|Myra Liddel,0.2
+southernwomen,project,"woman,jaccard",Evelyn Jefferson|Verne Sanderson,0.2
+southernwomen,project,"woman,jaccard",Evelyn Jefferson|Pearl Oglethorpe,0.375
+southernwomen,project,"woman,jaccard",Evelyn Jefferson|Theresa Anderson,0.7777777777777778
+southernwomen,project,"woman,jaccard",Evelyn Jefferson|Eleanor Nye,0.3333333333333333
+southernwomen,project,"woman,jaccard",Evelyn Jefferson|Brenda Rogers,0.6666666666666666
+southernwomen,project,"woman,jaccard",Evelyn Jefferson|Ruth DeSand,0.3333333333333333
+southernwomen,project,"woman,jaccard",Evelyn Jefferson|Sylvia Avondale,0.15384615384615385
+southernwomen,project,"woman,jaccard",Evelyn Jefferson|Charlotte McDowd,0.3333333333333333
+southernwomen,project,"woman,jaccard",Evelyn Jefferson|Helen Lloyd,0.08333333333333333
+southernwomen,project,"woman,jaccard",Evelyn Jefferson|Nora Fayette,0.14285714285714285
+southernwomen,project,"woman,jaccard",Evelyn Jefferson|Katherina Rogers,0.16666666666666666
+southernwomen,project,"woman,jaccard",Evelyn Jefferson|Olivia Carleton,0.1111111111111111
+southernwomen,project,"woman,jaccard",Evelyn Jefferson|Laura Mandeville,0.6666666666666666
+southernwomen,project,"woman,jaccard",Laura Mandeville|Frances Anderson,0.5714285714285714
+southernwomen,project,"woman,jaccard",Laura Mandeville|Dorothy Murchison,0.125
+southernwomen,project,"woman,jaccard",Laura Mandeville|Myra Liddel,0.1
+southernwomen,project,"woman,jaccard",Laura Mandeville|Verne Sanderson,0.2222222222222222
+southernwomen,project,"woman,jaccard",Laura Mandeville|Pearl Oglethorpe,0.25
+southernwomen,project,"woman,jaccard",Laura Mandeville|Theresa Anderson,0.6666666666666666
+southernwomen,project,"woman,jaccard",Laura Mandeville|Eleanor Nye,0.5714285714285714
+southernwomen,project,"woman,jaccard",Laura Mandeville|Brenda Rogers,0.75
+southernwomen,project,"woman,jaccard",Laura Mandeville|Ruth DeSand,0.375
+southernwomen,project,"woman,jaccard",Laura Mandeville|Sylvia Avondale,0.16666666666666666
+southernwomen,project,"woman,jaccard",Laura Mandeville|Charlotte McDowd,0.375
+southernwomen,project,"woman,jaccard",Laura Mandeville|Helen Lloyd,0.2
+southernwomen,project,"woman,jaccard",Laura Mandeville|Nora Fayette,0.15384615384615385
+southernwomen,project,"woman,jaccard",Laura Mandeville|Katherina Rogers,0.08333333333333333
+southernwomen,project,"woman,jaccard",Theresa Anderson|Frances Anderson,0.5
+southernwomen,project,"woman,jaccard",Theresa Anderson|Flora Price,0.1111111111111111
+southernwomen,project,"woman,jaccard",Theresa Anderson|Dorothy Murchison,0.25
+southernwomen,project,"woman,jaccard",Theresa Anderson|Myra Liddel,0.2
+southernwomen,project,"woman,jaccard",Theresa Anderson|Verne Sanderson,0.3333333333333333
+southernwomen,project,"woman,jaccard",Theresa Anderson|Pearl Oglethorpe,0.375
+southernwomen,project,"woman,jaccard",Theresa Anderson|Eleanor Nye,0.5
+southernwomen,project,"woman,jaccard",Theresa Anderson|Brenda Rogers,0.6666666666666666
+southernwomen,project,"woman,jaccard",Theresa Anderson|Ruth DeSand,0.5
+southernwomen,project,"woman,jaccard",Theresa Anderson|Sylvia Avondale,0.25
+southernwomen,project,"woman,jaccard",Theresa Anderson|Charlotte McDowd,0.5
+southernwomen,project,"woman,jaccard",Theresa Anderson|Helen Lloyd,0.18181818181818182
+southernwomen,project,"woman,jaccard",Theresa Anderson|Nora Fayette,0.23076923076923078
+southernwomen,project,"woman,jaccard",Theresa Anderson|Katherina Rogers,0.16666666666666666
+southernwomen,project,"woman,jaccard",Theresa Anderson|Olivia Carleton,0.1111111111111111
+southernwomen,project,"woman,jaccard",Brenda Rogers|Frances Anderson,0.5714285714285714
+southernwomen,project,"woman,jaccard",Brenda Rogers|Dorothy Murchison,0.125
+southernwomen,project,"woman,jaccard",Brenda Rogers|Myra Liddel,0.1
+southernwomen,project,"woman,jaccard",Brenda Rogers|Verne Sanderson,0.2222222222222222
+southernwomen,project,"woman,jaccard",Brenda Rogers|Pearl Oglethorpe,0.25
+southernwomen,project,"woman,jaccard",Brenda Rogers|Eleanor Nye,0.5714285714285714
+southernwomen,project,"woman,jaccard",Brenda Rogers|Ruth DeSand,0.375
+southernwomen,project,"woman,jaccard",Brenda Rogers|Sylvia Avondale,0.16666666666666666
+southernwomen,project,"woman,jaccard",Brenda Rogers|Charlotte McDowd,0.5714285714285714
+southernwomen,project,"woman,jaccard",Brenda Rogers|Helen Lloyd,0.2
+southernwomen,project,"woman,jaccard",Brenda Rogers|Nora Fayette,0.15384615384615385
+southernwomen,project,"woman,jaccard",Brenda Rogers|Katherina Rogers,0.08333333333333333
+southernwomen,project,"woman,jaccard",Charlotte McDowd|Eleanor Nye,0.3333333333333333
+southernwomen,project,"woman,jaccard",Charlotte McDowd|Ruth DeSand,0.3333333333333333
+southernwomen,project,"woman,jaccard",Charlotte McDowd|Sylvia Avondale,0.1
+southernwomen,project,"woman,jaccard",Charlotte McDowd|Helen Lloyd,0.125
+southernwomen,project,"woman,jaccard",Charlotte McDowd|Frances Anderson,0.3333333333333333
+southernwomen,project,"woman,jaccard",Charlotte McDowd|Nora Fayette,0.09090909090909091
+southernwomen,project,"woman,jaccard",Charlotte McDowd|Verne Sanderson,0.14285714285714285
+southernwomen,project,"woman,jaccard",Frances Anderson|Dorothy Murchison,0.2
+southernwomen,project,"woman,jaccard",Frances Anderson|Myra Liddel,0.14285714285714285
+southernwomen,project,"woman,jaccard",Frances Anderson|Verne Sanderson,0.14285714285714285
+southernwomen,project,"woman,jaccard",Frances Anderson|Pearl Oglethorpe,0.4
+southernwomen,project,"woman,jaccard",Frances Anderson|Eleanor Nye,0.6
+southernwomen,project,"woman,jaccard",Frances Anderson|Ruth DeSand,0.3333333333333333
+southernwomen,project,"woman,jaccard",Frances Anderson|Sylvia Avondale,0.1
+southernwomen,project,"woman,jaccard",Frances Anderson|Helen Lloyd,0.125
+southernwomen,project,"woman,jaccard",Frances Anderson|Nora Fayette,0.09090909090909091
+southernwomen,project,"woman,jaccard",Frances Anderson|Katherina Rogers,0.1111111111111111
+southernwomen,project,"woman,jaccard",Eleanor Nye|Dorothy Murchison,0.2
+southernwomen,project,"woman,jaccard",Eleanor Nye|Myra Liddel,0.14285714285714285
+southernwomen,project,"woman,jaccard",Eleanor Nye|Verne Sanderson,0.3333333333333333
+southernwomen,project,"woman,jaccard",Eleanor Nye|Pearl Oglethorpe,0.4
+southernwomen,project,"woman,jaccard",Eleanor Nye|Ruth DeSand,0.6
+southernwomen,project,"woman,jaccard",Eleanor Nye|Sylvia Avondale,0.2222222222222222
+southernwomen,project,"woman,jaccard",Eleanor Nye|Helen Lloyd,0.2857142857142857
+southernwomen,project,"woman,jaccard",Eleanor Nye|Nora Fayette,0.2
+southernwomen,project,"woman,jaccard",Eleanor Nye|Katherina Rogers,0.1111111111111111
+southernwomen,project,"woman,jaccard",Pearl Oglethorpe|Flora Price,0.25
+southernwomen,project,"woman,jaccard",Pearl Oglethorpe|Dorothy Murchison,0.6666666666666666
+southernwomen,project,"woman,jaccard",Pearl Oglethorpe|Myra Liddel,0.4
+southernwomen,project,"woman,jaccard",Pearl Oglethorpe|Verne Sanderson,0.4
+southernwomen,project,"woman,jaccard",Pearl Oglethorpe|Ruth DeSand,0.4
+southernwomen,project,"woman,jaccard",Pearl Oglethorpe|Sylvia Avondale,0.25
+southernwomen,project,"woman,jaccard",Pearl Oglethorpe|Helen Lloyd,0.14285714285714285
+southernwomen,project,"woman,jaccard",Pearl Oglethorpe|Nora Fayette,0.2222222222222222
+southernwomen,project,"woman,jaccard",Pearl Oglethorpe|Katherina Rogers,0.2857142857142857
+southernwomen,project,"woman,jaccard",Pearl Oglethorpe|Olivia Carleton,0.25
+southernwomen,project,"woman,jaccard",Ruth DeSand|Flora Price,0.2
+southernwomen,project,"woman,jaccard",Ruth DeSand|Dorothy Murchison,0.5
+southernwomen,project,"woman,jaccard",Ruth DeSand|Myra Liddel,0.3333333333333333
+southernwomen,project,"woman,jaccard",Ruth DeSand|Verne Sanderson,0.6
+southernwomen,project,"woman,jaccard",Ruth DeSand|Sylvia Avondale,0.375
+southernwomen,project,"woman,jaccard",Ruth DeSand|Helen Lloyd,0.2857142857142857
+southernwomen,project,"woman,jaccard",Ruth DeSand|Nora Fayette,0.2
+southernwomen,project,"woman,jaccard",Ruth DeSand|Katherina Rogers,0.25
+southernwomen,project,"woman,jaccard",Ruth DeSand|Olivia Carleton,0.2
+southernwomen,project,"woman,jaccard",Verne Sanderson|Flora Price,0.2
+southernwomen,project,"woman,jaccard",Verne Sanderson|Dorothy Murchison,0.5
+southernwomen,project,"woman,jaccard",Verne Sanderson|Myra Liddel,0.6
+southernwomen,project,"woman,jaccard",Verne Sanderson|Sylvia Avondale,0.5714285714285714
+southernwomen,project,"woman,jaccard",Verne Sanderson|Helen Lloyd,0.5
+southernwomen,project,"woman,jaccard",Verne Sanderson|Nora Fayette,0.3333333333333333
+southernwomen,project,"woman,jaccard",Verne Sanderson|Katherina Rogers,0.42857142857142855
+southernwomen,project,"woman,jaccard",Verne Sanderson|Olivia Carleton,0.2
+southernwomen,project,"woman,jaccard",Myra Liddel|Flora Price,0.2
+southernwomen,project,"woman,jaccard",Myra Liddel|Dorothy Murchison,0.5
+southernwomen,project,"woman,jaccard",Myra Liddel|Helen Lloyd,0.5
+southernwomen,project,"woman,jaccard",Myra Liddel|Sylvia Avondale,0.5714285714285714
+southernwomen,project,"woman,jaccard",Myra Liddel|Nora Fayette,0.3333333333333333
+southernwomen,project,"woman,jaccard",Myra Liddel|Katherina Rogers,0.6666666666666666
+southernwomen,project,"woman,jaccard",Myra Liddel|Olivia Carleton,0.2
+southernwomen,project,"woman,jaccard",Katherina Rogers|Flora Price,0.14285714285714285
+southernwomen,project,"woman,jaccard",Katherina Rogers|Dorothy Murchison,0.3333333333333333
+southernwomen,project,"woman,jaccard",Katherina Rogers|Helen Lloyd,0.375
+southernwomen,project,"woman,jaccard",Katherina Rogers|Sylvia Avondale,0.8571428571428571
+southernwomen,project,"woman,jaccard",Katherina Rogers|Nora Fayette,0.5555555555555556
+southernwomen,project,"woman,jaccard",Katherina Rogers|Olivia Carleton,0.14285714285714285
+southernwomen,project,"woman,jaccard",Sylvia Avondale|Flora Price,0.125
+southernwomen,project,"woman,jaccard",Sylvia Avondale|Dorothy Murchison,0.2857142857142857
+southernwomen,project,"woman,jaccard",Sylvia Avondale|Helen Lloyd,0.5
+southernwomen,project,"woman,jaccard",Sylvia Avondale|Nora Fayette,0.6666666666666666
+southernwomen,project,"woman,jaccard",Sylvia Avondale|Olivia Carleton,0.125
+southernwomen,project,"woman,jaccard",Nora Fayette|Flora Price,0.25
+southernwomen,project,"woman,jaccard",Nora Fayette|Dorothy Murchison,0.1111111111111111
+southernwomen,project,"woman,jaccard",Nora Fayette|Helen Lloyd,0.4444444444444444
+southernwomen,project,"woman,jaccard",Nora Fayette|Olivia Carleton,0.25
+southernwomen,project,"woman,jaccard",Helen Lloyd|Flora Price,0.16666666666666666
+southernwomen,project,"woman,jaccard",Helen Lloyd|Dorothy Murchison,0.16666666666666666
+southernwomen,project,"woman,jaccard",Helen Lloyd|Olivia Carleton,0.16666666666666666
+southernwomen,project,"woman,jaccard",Dorothy Murchison|Flora Price,0.3333333333333333
+southernwomen,project,"woman,jaccard",Dorothy Murchison|Olivia Carleton,0.3333333333333333
+southernwomen,project,"woman,jaccard",Olivia Carleton|Flora Price,1.0
+southernwomen,project,"event,count",E1|E4,2.0
+southernwomen,project,"event,count",E1|E2,2.0
+southernwomen,project,"event,count",E1|E3,3.0
+southernwomen,project,"event,count",E1|E6,3.0
+southernwomen,project,"event,count",E1|E7,2.0
+southernwomen,project,"event,count",E1|E8,3.0
+southernwomen,project,"event,count",E1|E5,3.0
+southernwomen,project,"event,count",E1|E9,1.0
+southernwomen,project,"event,count",E2|E4,2.0
+southernwomen,project,"event,count",E2|E3,3.0
+southernwomen,project,"event,count",E2|E6,3.0
+southernwomen,project,"event,count",E2|E7,2.0
+southernwomen,project,"event,count",E2|E8,3.0
+southernwomen,project,"event,count",E2|E5,3.0
+southernwomen,project,"event,count",E2|E9,2.0
+southernwomen,project,"event,count",E3|E4,4.0
+southernwomen,project,"event,count",E3|E6,5.0
+southernwomen,project,"event,count",E3|E7,4.0
+southernwomen,project,"event,count",E3|E8,5.0
+southernwomen,project,"event,count",E3|E5,6.0
+southernwomen,project,"event,count",E3|E9,2.0
+southernwomen,project,"event,count",E4|E6,3.0
+southernwomen,project,"event,count",E4|E7,3.0
+southernwomen,project,"event,count",E4|E8,3.0
+southernwomen,project,"event,count",E4|E5,4.0
+southernwomen,project,"event,count",E4|E9,2.0
+southernwomen,project,"event,count",E5|E6,6.0
+southernwomen,project,"event,count",E5|E7,6.0
+southernwomen,project,"event,count",E5|E8,7.0
+southernwomen,project,"event,count",E5|E9,3.0
+southernwomen,project,"event,count",E6|E10,1.0
+southernwomen,project,"event,count",E6|E7,5.0
+southernwomen,project,"event,count",E6|E14,1.0
+southernwomen,project,"event,count",E6|E11,1.0
+southernwomen,project,"event,count",E6|E13,1.0
+southernwomen,project,"event,count",E6|E8,7.0
+southernwomen,project,"event,count",E6|E12,1.0
+southernwomen,project,"event,count",E6|E9,4.0
+southernwomen,project,"event,count",E8|E14,2.0
+southernwomen,project,"event,count",E8|E10,4.0
+southernwomen,project,"event,count",E8|E7,8.0
+southernwomen,project,"event,count",E8|E11,1.0
+southernwomen,project,"event,count",E8|E13,2.0
+southernwomen,project,"event,count",E8|E12,5.0
+southernwomen,project,"event,count",E8|E9,9.0
+southernwomen,project,"event,count",E9|E14,3.0
+southernwomen,project,"event,count",E9|E10,4.0
+southernwomen,project,"event,count",E9|E7,5.0
+southernwomen,project,"event,count",E9|E11,3.0
+southernwomen,project,"event,count",E9|E13,3.0
+southernwomen,project,"event,count",E9|E12,5.0
+southernwomen,project,"event,count",E7|E14,2.0
+southernwomen,project,"event,count",E7|E10,3.0
+southernwomen,project,"event,count",E7|E11,2.0
+southernwomen,project,"event,count",E7|E13,2.0
+southernwomen,project,"event,count",E7|E12,4.0
+southernwomen,project,"event,count",E12|E14,3.0
+southernwomen,project,"event,count",E12|E10,5.0
+southernwomen,project,"event,count",E12|E11,2.0
+southernwomen,project,"event,count",E12|E13,3.0
+southernwomen,project,"event,count",E10|E14,3.0
+southernwomen,project,"event,count",E10|E11,2.0
+southernwomen,project,"event,count",E10|E13,3.0
+southernwomen,project,"event,count",E13|E14,3.0
+southernwomen,project,"event,count",E13|E11,1.0
+southernwomen,project,"event,count",E14|E11,1.0
+southernwomen,project,"event,newman",E1|E4,0.30952380952380953
+southernwomen,project,"event,newman",E1|E2,0.30952380952380953
+southernwomen,project,"event,newman",E1|E3,0.47619047619047616
+southernwomen,project,"event,newman",E1|E6,0.47619047619047616
+southernwomen,project,"event,newman",E1|E7,0.3333333333333333
+southernwomen,project,"event,newman",E1|E8,0.47619047619047616
+southernwomen,project,"event,newman",E1|E5,0.47619047619047616
+southernwomen,project,"event,newman",E1|E9,0.14285714285714285
+southernwomen,project,"event,newman",E2|E4,0.2857142857142857
+southernwomen,project,"event,newman",E2|E6,0.45238095238095233
+southernwomen,project,"event,newman",E2|E3,0.45238095238095233
+southernwomen,project,"event,newman",E2|E7,0.30952380952380953
+southernwomen,project,"event,newman",E2|E8,0.45238095238095233
+southernwomen,project,"event,newman",E2|E5,0.45238095238095233
+southernwomen,project,"event,newman",E2|E9,0.2857142857142857
+southernwomen,project,"event,newman",E3|E4,0.7857142857142857
+southernwomen,project,"event,newman",E3|E6,0.9523809523809523
+southernwomen,project,"event,newman",E3|E7,0.8095238095238095
+southernwomen,project,"event,newman",E3|E8,0.9523809523809523
+southernwomen,project,"event,newman",E3|E5,1.2857142857142856
+southernwomen,project,"event,newman",E3|E9,0.2857142857142857
+southernwomen,project,"event,newman",E4|E6,0.45238095238095233
+southernwomen,project,"event,newman",E4|E7,0.6428571428571428
+southernwomen,project,"event,newman",E4|E8,0.45238095238095233
+southernwomen,project,"event,newman",E4|E5,0.7857142857142857
+southernwomen,project,"event,newman",E4|E9,0.2857142857142857
+southernwomen,project,"event,newman",E5|E6,1.2857142857142856
+southernwomen,project,"event,newman",E5|E7,1.476190476190476
+southernwomen,project,"event,newman",E5|E8,1.619047619047619
+southernwomen,project,"event,newman",E5|E9,0.6190476190476191
+southernwomen,project,"event,newman",E6|E14,0.14285714285714285
+southernwomen,project,"event,newman",E6|E10,0.14285714285714285
+southernwomen,project,"event,newman",E6|E7,0.9523809523809523
+southernwomen,project,"event,newman",E6|E11,0.14285714285714285
+southernwomen,project,"event,newman",E6|E13,0.14285714285714285
+southernwomen,project,"event,newman",E6|E8,1.7857142857142856
+southernwomen,project,"event,newman",E6|E12,0.14285714285714285
+southernwomen,project,"event,newman",E6|E9,0.9285714285714286
+southernwomen,project,"event,newman",E8|E14,0.3666666666666667
+southernwomen,project,"event,newman",E8|E10,0.95
+southernwomen,project,"event,newman",E8|E7,1.8928571428571428
+southernwomen,project,"event,newman",E8|E11,0.25
+southernwomen,project,"event,newman",E8|E13,0.3666666666666667
+southernwomen,project,"event,newman",E8|E12,1.2833333333333332
+southernwomen,project,"event,newman",E8|E9,3.1523809523809523
+southernwomen,project,"event,newman",E9|E14,0.5095238095238095
+southernwomen,project,"event,newman",E9|E10,0.8428571428571429
+southernwomen,project,"event,newman",E9|E7,1.119047619047619
+southernwomen,project,"event,newman",E9|E11,2.142857142857143
+southernwomen,project,"event,newman",E9|E13,0.5095238095238095
+southernwomen,project,"event,newman",E9|E12,1.1761904761904762
+southernwomen,project,"event,newman",E7|E14,0.30952380952380953
+southernwomen,project,"event,newman",E7|E10,0.5595238095238095
+southernwomen,project,"event,newman",E7|E11,0.39285714285714285
+southernwomen,project,"event,newman",E7|E13,0.30952380952380953
+southernwomen,project,"event,newman",E7|E12,0.8928571428571428
+southernwomen,project,"event,newman",E12|E14,0.5095238095238095
+southernwomen,project,"event,newman",E12|E10,1.0928571428571427
+southernwomen,project,"event,newman",E12|E11,0.39285714285714285
+southernwomen,project,"event,newman",E12|E13,0.5095238095238095
+southernwomen,project,"event,newman",E10|E14,0.5095238095238095
+southernwomen,project,"event,newman",E10|E11,0.39285714285714285
+southernwomen,project,"event,newman",E10|E13,0.5095238095238095
+southernwomen,project,"event,newman",E13|E14,0.5095238095238095
+southernwomen,project,"event,newman",E13|E11,0.14285714285714285
+southernwomen,project,"event,newman",E14|E11,0.14285714285714285
+southernwomen,project,"event,jaccard",E1|E4,0.4
+southernwomen,project,"event,jaccard",E1|E2,0.5
+southernwomen,project,"event,jaccard",E1|E3,0.5
+southernwomen,project,"event,jaccard",E1|E6,0.375
+southernwomen,project,"event,jaccard",E1|E7,0.18181818181818182
+southernwomen,project,"event,jaccard",E1|E8,0.21428571428571427
+southernwomen,project,"event,jaccard",E1|E5,0.375
+southernwomen,project,"event,jaccard",E1|E9,0.07142857142857142
+southernwomen,project,"event,jaccard",E2|E4,0.4
+southernwomen,project,"event,jaccard",E2|E3,0.5
+southernwomen,project,"event,jaccard",E2|E6,0.375
+southernwomen,project,"event,jaccard",E2|E7,0.18181818181818182
+southernwomen,project,"event,jaccard",E2|E8,0.21428571428571427
+southernwomen,project,"event,jaccard",E2|E5,0.375
+southernwomen,project,"event,jaccard",E2|E9,0.15384615384615385
+southernwomen,project,"event,jaccard",E3|E4,0.6666666666666666
+southernwomen,project,"event,jaccard",E3|E6,0.5555555555555556
+southernwomen,project,"event,jaccard",E3|E7,0.3333333333333333
+southernwomen,project,"event,jaccard",E3|E8,0.3333333333333333
+southernwomen,project,"event,jaccard",E3|E5,0.75
+southernwomen,project,"event,jaccard",E3|E9,0.125
+southernwomen,project,"event,jaccard",E4|E6,0.3333333333333333
+southernwomen,project,"event,jaccard",E4|E7,0.2727272727272727
+southernwomen,project,"event,jaccard",E4|E8,0.2
+southernwomen,project,"event,jaccard",E4|E5,0.5
+southernwomen,project,"event,jaccard",E4|E9,0.14285714285714285
+southernwomen,project,"event,jaccard",E5|E6,0.6
+southernwomen,project,"event,jaccard",E5|E7,0.5
+southernwomen,project,"event,jaccard",E5|E8,0.4666666666666667
+southernwomen,project,"event,jaccard",E5|E9,0.17647058823529413
+southernwomen,project,"event,jaccard",E6|E10,0.08333333333333333
+southernwomen,project,"event,jaccard",E6|E7,0.38461538461538464
+southernwomen,project,"event,jaccard",E6|E14,0.1
+southernwomen,project,"event,jaccard",E6|E11,0.09090909090909091
+southernwomen,project,"event,jaccard",E6|E13,0.1
+southernwomen,project,"event,jaccard",E6|E8,0.4666666666666667
+southernwomen,project,"event,jaccard",E6|E12,0.07692307692307693
+southernwomen,project,"event,jaccard",E6|E9,0.25
+southernwomen,project,"event,jaccard",E8|E14,0.13333333333333333
+southernwomen,project,"event,jaccard",E8|E10,0.26666666666666666
+southernwomen,project,"event,jaccard",E8|E7,0.5
+southernwomen,project,"event,jaccard",E8|E11,0.058823529411764705
+southernwomen,project,"event,jaccard",E8|E13,0.13333333333333333
+southernwomen,project,"event,jaccard",E8|E12,0.3333333333333333
+southernwomen,project,"event,jaccard",E8|E9,0.5294117647058824
+southernwomen,project,"event,jaccard",E9|E14,0.25
+southernwomen,project,"event,jaccard",E9|E10,0.3076923076923077
+southernwomen,project,"event,jaccard",E9|E7,0.29411764705882354
+southernwomen,project,"event,jaccard",E9|E11,0.23076923076923078
+southernwomen,project,"event,jaccard",E9|E13,0.25
+southernwomen,project,"event,jaccard",E9|E12,0.38461538461538464
+southernwomen,project,"event,jaccard",E7|E14,0.18181818181818182
+southernwomen,project,"event,jaccard",E7|E10,0.25
+southernwomen,project,"event,jaccard",E7|E11,0.16666666666666666
+southernwomen,project,"event,jaccard",E7|E13,0.18181818181818182
+southernwomen,project,"event,jaccard",E7|E12,0.3333333333333333
+southernwomen,project,"event,jaccard",E12|E14,0.5
+southernwomen,project,"event,jaccard",E12|E10,0.8333333333333334
+southernwomen,project,"event,jaccard",E12|E11,0.25
+southernwomen,project,"event,jaccard",E12|E13,0.5
+southernwomen,project,"event,jaccard",E10|E14,0.6
+southernwomen,project,"event,jaccard",E10|E11,0.2857142857142857
+southernwomen,project,"event,jaccard",E10|E13,0.6
+southernwomen,project,"event,jaccard",E13|E14,1.0
+southernwomen,project,"event,jaccard",E13|E11,0.16666666666666666
+southernwomen,project,"event,jaccard",E14|E11,0.16666666666666666
+karate,coreperiphery,cpnet_best,all,0.431475010983941
+florentine,coreperiphery,cpnet_best,all,0.273054616385462
+trade,eci,,C01,0.5995964329612866
+trade,eci,,C02,0.6612443702340661
+trade,eci,,C03,0.3330343839414566
+trade,eci,,C04,0.19171933172902478
+trade,eci,,C05,-0.3752690644886413
+trade,eci,,C06,0.3990362651832361
+trade,eci,,C07,2.3544298277156654
+trade,eci,,C08,1.0958903891080105
+trade,eci,,C09,-0.9628694829145295
+trade,eci,,C10,-0.062239944176628224
+trade,eci,,C11,0.4061192535394475
+trade,eci,,C12,1.6657025179826803
+trade,eci,,C13,-1.4284089781558231
+trade,eci,,C14,-0.4717742118974678
+trade,eci,,C15,0.37136290125562343
+trade,eci,,C16,-1.957787534891531
+trade,eci,,C17,-0.7690081588858656
+trade,eci,,C18,-0.20423612648673725
+trade,eci,,C19,-0.080636188995979
+trade,eci,,C20,-0.0413070186297347
+trade,eci,,C21,-0.15540824986567384
+trade,eci,,C22,-0.09748514308249943
+trade,eci,,C23,-0.13365539004295338
+trade,eci,,C24,-2.2998135967825584
+trade,eci,,C25,0.9617634156461247
+trade,pci,,P01,-0.6016375033394413
+trade,pci,,P02,-2.5815699957707223
+trade,pci,,P03,-2.4630541661894236
+trade,pci,,P04,0.5978771269358002
+trade,pci,,P05,0.8836795883017288
+trade,pci,,P06,0.5648349261906318
+trade,pci,,P07,-0.9520507276393464
+trade,pci,,P08,-1.138637211900724
+trade,pci,,P09,-0.8208827377631523
+trade,pci,,P10,1.0687513933605572
+trade,pci,,P11,-2.6208646790053556
+trade,pci,,P12,2.6473502466937924
+trade,pci,,P13,-1.0520261880012474
+trade,pci,,P14,3.9785335224838634
+trade,pci,,P15,0.24794269455713117
+trade,pci,,P16,-3.136529389122729
+trade,pci,,P17,1.9801236155962316
+trade,pci,,P18,1.794760744021522
+trade,pci,,P19,0.5217241283754108
+trade,pci,,P20,2.051049306392381
+trade,pci,,P21,1.7469210561055661
+trade,pci,,P22,0.4307523525580272
+trade,pci,,P23,0.27365966192707253
+trade,pci,,P24,1.5096991389144292
+trade,pci,,P25,0.5988479272535268
+trade,pci,,P26,-2.9442978228230907
+trade,pci,,P27,0.6836847267910996
+trade,pci,,P28,2.4268807237981744
+trade,pci,,P29,0.6279529932972177
+trade,pci,,P30,2.351932746806987
+trade,pci,,P31,-0.8531442384714182
+trade,pci,,P32,-0.8610701546151946
+trade,pci,,P33,-0.8394912212790192
+trade,pci,,P34,-6.245592766280762
+trade,pci,,P35,-0.09465647133027852
+trade,pci,,P36,1.0928130575441657
+trade,pci,,P37,-0.5403146890433006
+trade,pci,,P38,0.3614922329954422
+trade,pci,,P39,3.4583072292573895
+trade,pci,,P40,-0.10852409714573488
+trade,density,,C01|P01,0.4732487807464684
+trade,density,,C01|P02,0.2780772803430823
+trade,density,,C01|P03,0.27936507936507937
+trade,density,,C01|P04,0.27425471374534427
+trade,density,,C01|P05,0.3129372954233148
+trade,density,,C01|P06,0.3176201244927424
+trade,density,,C01|P07,0.29676496074909553
+trade,density,,C01|P08,0.30813062937375135
+trade,density,,C01|P09,0.3037208452259858
+trade,density,,C01|P10,0.5396736936536266
+trade,density,,C01|P11,0.2794917992483259
+trade,density,,C01|P12,0.3208185671309565
+trade,density,,C01|P13,0.3017751479289941
+trade,density,,C01|P14,0.27219877526983394
+trade,density,,C01|P15,0.42150150276543275
+trade,density,,C01|P16,0.2609611226505039
+trade,density,,C01|P17,0.44504128114381036
+trade,density,,C01|P18,0.4470662173727
+trade,density,,C01|P19,0.5443600344231307
+trade,density,,C01|P20,0.42782497200632763
+trade,density,,C01|P21,0.30855102812815755
+trade,density,,C01|P22,0.3753312824358526
+trade,density,,C01|P23,0.33708789597416683
+trade,density,,C01|P24,0.30208193232012054
+trade,density,,C01|P25,0.4472395054288758
+trade,density,,C01|P26,0.2780838789135931
+trade,density,,C01|P27,0.4367925308995904
+trade,density,,C01|P28,0.39423195680062173
+trade,density,,C01|P29,0.3131305231876124
+trade,density,,C01|P30,0.31087845670055286
+trade,density,,C01|P31,0.30049881321011596
+trade,density,,C01|P32,0.2929404615103223
+trade,density,,C01|P33,0.4714715486583699
+trade,density,,C01|P34,0.20074983817954084
+trade,density,,C01|P35,0.4289885482399473
+trade,density,,C01|P36,0.40164263312616166
+trade,density,,C01|P37,0.49900173857210284
+trade,density,,C01|P38,0.3137138506407196
+trade,density,,C01|P39,0.29631762834676423
+trade,density,,C01|P40,0.29592554256854603
+trade,density,,C02|P01,0.45930762914807877
+trade,density,,C02|P02,0.376149178321223
+trade,density,,C02|P03,0.35873015873015873
+trade,density,,C02|P04,0.3761668048072462
+trade,density,,C02|P05,0.40145829299153035
+trade,density,,C02|P06,0.49952428291459483
+trade,density,,C02|P07,0.47479752287182836
+trade,density,,C02|P08,0.4195977543890978
+trade,density,,C02|P09,0.5402114474647104
+trade,density,,C02|P10,0.6222821366850823
+trade,density,,C02|P11,0.38181656434109573
+trade,density,,C02|P12,0.4876298623866646
+trade,density,,C02|P13,0.4437869822485207
+trade,density,,C02|P14,0.400437943609783
+trade,density,,C02|P15,0.512821812769393
+trade,density,,C02|P16,0.381931438981204
+trade,density,,C02|P17,0.536640541927429
+trade,density,,C02|P18,0.5462442946797891
+trade,density,,C02|P19,0.38797164964506986
+trade,density,,C02|P20,0.43664482479739886
+trade,density,,C02|P21,0.4281604668593853
+trade,density,,C02|P22,0.4033592678125559
+trade,density,,C02|P23,0.537066178129655
+trade,density,,C02|P24,0.3963012717463936
+trade,density,,C02|P25,0.5575105725876744
+trade,density,,C02|P26,0.35223957995721783
+trade,density,,C02|P27,0.5414247039660068
+trade,density,,C02|P28,0.5597222263904321
+trade,density,,C02|P29,0.40056307186986784
+trade,density,,C02|P30,0.5399230629425845
+trade,density,,C02|P31,0.3964751738014627
+trade,density,,C02|P32,0.3965495878739962
+trade,density,,C02|P33,0.5547198245686421
+trade,density,,C02|P34,0.29287401541707647
+trade,density,,C02|P35,0.541852352355738
+trade,density,,C02|P36,0.412181361109064
+trade,density,,C02|P37,0.3545373377725354
+trade,density,,C02|P38,0.5381302891598785
+trade,density,,C02|P39,0.3789173506255348
+trade,density,,C02|P40,0.43099286981957213
+trade,density,,C03|P01,0.44595887775925236
+trade,density,,C03|P02,0.36497643045029554
+trade,density,,C03|P03,0.2666666666666666
+trade,density,,C03|P04,0.3768905188173694
+trade,density,,C03|P05,0.29114066788139237
+trade,density,,C03|P06,0.4123364396441656
+trade,density,,C03|P07,0.25793590046416714
+trade,density,,C03|P08,0.26746364275589585
+trade,density,,C03|P09,0.30884887533285216
+trade,density,,C03|P10,0.20971843278285784
+trade,density,,C03|P11,0.2700544138191617
+trade,density,,C03|P12,0.23956686736149754
+trade,density,,C03|P13,0.26035502958579887
+trade,density,,C03|P14,0.2978218523416191
+trade,density,,C03|P15,0.3016196578171543
+trade,density,,C03|P16,0.249244500817216
+trade,density,,C03|P17,0.40311870136328287
+trade,density,,C03|P18,0.25342675795179004
+trade,density,,C03|P19,0.1721423483744562
+trade,density,,C03|P20,0.24695587814999398
+trade,density,,C03|P21,0.3597753199072462
+trade,density,,C03|P22,0.27296820540789285
+trade,density,,C03|P23,0.4056615937093285
+trade,density,,C03|P24,0.48162911417537163
+trade,density,,C03|P25,0.2792015409613791
+trade,density,,C03|P26,0.2317365657613275
+trade,density,,C03|P27,0.32086998485947515
+trade,density,,C03|P28,0.280768949304077
+trade,density,,C03|P29,0.2561977007898647
+trade,density,,C03|P30,0.3034712211218595
+trade,density,,C03|P31,0.45967625335855516
+trade,density,,C03|P32,0.2785296807424758
+trade,density,,C03|P33,0.2579664816259056
+trade,density,,C03|P34,0.18162560209820192
+trade,density,,C03|P35,0.37154252574142077
+trade,density,,C03|P36,0.40164263312616166
+trade,density,,C03|P37,0.2607211280833301
+trade,density,,C03|P38,0.41042404268270416
+trade,density,,C03|P39,0.19667727568383472
+trade,density,,C03|P40,0.30135158826029845
+trade,density,,C04|P01,0.40898205759234746
+trade,density,,C04|P02,0.5021920115286784
+trade,density,,C04|P03,0.5079365079365079
+trade,density,,C04|P04,0.5803774584939894
+trade,density,,C04|P05,0.5362656283172627
+trade,density,,C04|P06,0.3829705140780006
+trade,density,,C04|P07,0.41796031062694095
+trade,density,,C04|P08,0.5723582262798977
+trade,density,,C04|P09,0.41692529398686234
+trade,density,,C04|P10,0.5430652524473889
+trade,density,,C04|P11,0.3776510993361027
+trade,density,,C04|P12,0.5282854190114769
+trade,density,,C04|P13,0.43786982248520717
+trade,density,,C04|P14,0.37143002236461276
+trade,density,,C04|P15,0.4157469920777192
+trade,density,,C04|P16,0.5435082402615091
+trade,density,,C04|P17,0.4902781671948042
+trade,density,,C04|P18,0.38504492939666246
+trade,density,,C04|P19,0.3091281041303943
+trade,density,,C04|P20,0.4163990364443302
+trade,density,,C04|P21,0.5202134822103176
+trade,density,,C04|P22,0.40897509096951773
+trade,density,,C04|P23,0.4058457462351772
+trade,density,,C04|P24,0.41136763440653606
+trade,density,,C04|P25,0.5519295376039771
+trade,density,,C04|P26,0.38821546639009524
+trade,density,,C04|P27,0.5066952279058534
+trade,density,,C04|P28,0.44443731359925803
+trade,density,,C04|P29,0.5282709001329474
+trade,density,,C04|P30,0.5047779935062259
+trade,density,,C04|P31,0.37327554007976194
+trade,density,,C04|P32,0.5448623198239392
+trade,density,,C04|P33,0.4403149413143238
+trade,density,,C04|P34,0.27371615430526486
+trade,density,,C04|P35,0.41205977408080535
+trade,density,,C04|P36,0.39929250497457436
+trade,density,,C04|P37,0.3792027804375899
+trade,density,,C04|P38,0.5376552203219226
+trade,density,,C04|P39,0.3451191073198908
+trade,density,,C04|P40,0.5461353173278514
+trade,density,,C05|P01,0.24089837146558704
+trade,density,,C05|P02,0.43515552430311394
+trade,density,,C05|P03,0.40952380952380946
+trade,density,,C05|P04,0.3959948663694056
+trade,density,,C05|P05,0.37179005620245015
+trade,density,,C05|P06,0.29852954568306905
+trade,density,,C05|P07,0.3939893091245106
+trade,density,,C05|P08,0.30553299775662135
+trade,density,,C05|P09,0.2707941188036097
+trade,density,,C05|P10,0.24334320269134446
+trade,density,,C05|P11,0.283242675867064
+trade,density,,C05|P12,0.2988899720924006
+trade,density,,C05|P13,0.4201183431952663
+trade,density,,C05|P14,0.2795417894517857
+trade,density,,C05|P15,0.24968519407770762
+trade,density,,C05|P16,0.33108740806319803
+trade,density,,C05|P17,0.33497549758679
+trade,density,,C05|P18,0.28076772215090573
+trade,density,,C05|P19,0.27186392100815193
+trade,density,,C05|P20,0.30000182425793964
+trade,density,,C05|P21,0.27522649121979653
+trade,density,,C05|P22,0.3943517942512378
+trade,density,,C05|P23,0.25679713049676794
+trade,density,,C05|P24,0.40220901089000893
+trade,density,,C05|P25,0.2345655285217747
+trade,density,,C05|P26,0.4345627795423608
+trade,density,,C05|P27,0.24248842505609092
+trade,density,,C05|P28,0.21014957306886003
+trade,density,,C05|P29,0.41643857042308596
+trade,density,,C05|P30,0.21792474437830459
+trade,density,,C05|P31,0.244523898454161
+trade,density,,C05|P32,0.2955254385292087
+trade,density,,C05|P33,0.22339224560390095
+trade,density,,C05|P34,0.21754554090064646
+trade,density,,C05|P35,0.2195641125960632
+trade,density,,C05|P36,0.31966656021486883
+trade,density,,C05|P37,0.47707312943777125
+trade,density,,C05|P38,0.2737039555605036
+trade,density,,C05|P39,0.2067823231596003
+trade,density,,C05|P40,0.2628133112711606
+trade,density,,C06|P01,0.39573052059688535
+trade,density,,C06|P02,0.3903690392478579
+trade,density,,C06|P03,0.42222222222222217
+trade,density,,C06|P04,0.5774041579279235
+trade,density,,C06|P05,0.5667022063369487
+trade,density,,C06|P06,0.5645459866173147
+trade,density,,C06|P07,0.549430002380522
+trade,density,,C06|P08,0.4447048450282933
+trade,density,,C06|P09,0.5581161494491231
+trade,density,,C06|P10,0.34836805759413797
+trade,density,,C06|P11,0.524873248364068
+trade,density,,C06|P12,0.5604289485906034
+trade,density,,C06|P13,0.5325443786982249
+trade,density,,C06|P14,0.5815024368512033
+trade,density,,C06|P15,0.5044304318130947
+trade,density,,C06|P16,0.4348983161944973
+trade,density,,C06|P17,0.46198224434698726
+trade,density,,C06|P18,0.41928754813863944
+trade,density,,C06|P19,0.35755988984937137
+trade,density,,C06|P20,0.5375931783177389
+trade,density,,C06|P21,0.533403102696422
+trade,density,,C06|P22,0.5367414590914126
+trade,density,,C06|P23,0.4133003567327695
+trade,density,,C06|P24,0.4576744568338488
+trade,density,,C06|P25,0.3757240473910189
+trade,density,,C06|P26,0.4145977831075387
+trade,density,,C06|P27,0.4007231648341255
+trade,density,,C06|P28,0.4063234334373181
+trade,density,,C06|P29,0.5713615390631108
+trade,density,,C06|P30,0.42807966122651114
+trade,density,,C06|P31,0.38476691928623924
+trade,density,,C06|P32,0.5841045035902458
+trade,density,,C06|P33,0.39587336781625526
+trade,density,,C06|P34,0.31057759396094453
+trade,density,,C06|P35,0.366833602856252
+trade,density,,C06|P36,0.45838144135734227
+trade,density,,C06|P37,0.6471361476851915
+trade,density,,C06|P38,0.5236260350846649
+trade,density,,C06|P39,0.34620235252059317
+trade,density,,C06|P40,0.5688169279945438
+trade,density,,C07|P01,0.10848822504469237
+trade,density,,C07|P02,0.13034872516081986
+trade,density,,C07|P03,0.14603174603174604
+trade,density,,C07|P04,0.18194828136326002
+trade,density,,C07|P05,0.22185853033742467
+trade,density,,C07|P06,0.178750339120355
+trade,density,,C07|P07,0.17496189664101663
+trade,density,,C07|P08,0.1733933055794279
+trade,density,,C07|P09,0.17608594415232687
+trade,density,,C07|P10,0.19057798258073017
+trade,density,,C07|P11,0.15438594625145619
+trade,density,,C07|P12,0.2982021146178082
+trade,density,,C07|P13,0.15384615384615385
+trade,density,,C07|P14,0.3790234878927838
+trade,density,,C07|P15,0.1949516264494369
+trade,density,,C07|P16,0.1352737248025061
+trade,density,,C07|P17,0.18600386713149833
+trade,density,,C07|P18,0.28108953786906293
+trade,density,,C07|P19,0.20674047611884708
+trade,density,,C07|P20,0.23217330797904367
+trade,density,,C07|P21,0.2587328933782988
+trade,density,,C07|P22,0.26443794898889617
+trade,density,,C07|P23,0.18649023251832408
+trade,density,,C07|P24,0.21793707876202734
+trade,density,,C07|P25,0.1999220910587653
+trade,density,,C07|P26,0.15758086471770272
+trade,density,,C07|P27,0.2028946437332329
+trade,density,,C07|P28,0.30688161701713107
+trade,density,,C07|P29,0.18503167279268004
+trade,density,,C07|P30,0.31123271579344686
+trade,density,,C07|P31,0.18525669602515754
+trade,density,,C07|P32,0.14717895767817
+trade,density,,C07|P33,0.15979026158455045
+trade,density,,C07|P34,0.09256130263368052
+trade,density,,C07|P35,0.19024899466242062
+trade,density,,C07|P36,0.1885261339163616
+trade,density,,C07|P37,0.11711323558889837
+trade,density,,C07|P38,0.17246442397137868
+trade,density,,C07|P39,0.45986034495028993
+trade,density,,C07|P40,0.17878477133710693
+trade,density,,C08|P01,0.4317625383782816
+trade,density,,C08|P02,0.40976291550555166
+trade,density,,C08|P03,0.4698412698412699
+trade,density,,C08|P04,0.5505616374984156
+trade,density,,C08|P05,0.5461731862908639
+trade,density,,C08|P06,0.39889683911371493
+trade,density,,C08|P07,0.40110917082796205
+trade,density,,C08|P08,0.551720035269038
+trade,density,,C08|P09,0.4148998024712975
+trade,density,,C08|P10,0.40711269107368137
+trade,density,,C08|P11,0.4030154475874461
+trade,density,,C08|P12,0.5509780211963866
+trade,density,,C08|P13,0.37278106508875736
+trade,density,,C08|P14,0.6273194521347949
+trade,density,,C08|P15,0.5129964817496743
+trade,density,,C08|P16,0.35100704848815045
+trade,density,,C08|P17,0.4687351764367724
+trade,density,,C08|P18,0.452214377406932
+trade,density,,C08|P19,0.38243911864243035
+trade,density,,C08|P20,0.5267544800734568
+trade,density,,C08|P21,0.582303532851637
+trade,density,,C08|P22,0.4291375152326007
+trade,density,,C08|P23,0.44124028443506913
+trade,density,,C08|P24,0.5885002700619754
+trade,density,,C08|P25,0.5404724036630116
+trade,density,,C08|P26,0.3443961885006807
+trade,density,,C08|P27,0.5551115526511119
+trade,density,,C08|P28,0.5929833098977336
+trade,density,,C08|P29,0.4357550637366075
+trade,density,,C08|P30,0.584222790908536
+trade,density,,C08|P31,0.5460408207525573
+trade,density,,C08|P32,0.40880822717966564
+trade,density,,C08|P33,0.42018727739361966
+trade,density,,C08|P34,0.29590026815961806
+trade,density,,C08|P35,0.5315983345512962
+trade,density,,C08|P36,0.5252249817803653
+trade,density,,C08|P37,0.3484100091281025
+trade,density,,C08|P38,0.4395290081800643
+trade,density,,C08|P39,0.6848612966171965
+trade,density,,C08|P40,0.4430997672905073
+trade,density,,C09|P01,0.19848251646085474
+trade,density,,C09|P02,0.2787370541101301
+trade,density,,C09|P03,0.3142857142857143
+trade,density,,C09|P04,0.20848714556474424
+trade,density,,C09|P05,0.2215490163599134
+trade,density,,C09|P06,0.30161554091356657
+trade,density,,C09|P07,0.2266545493251763
+trade,density,,C09|P08,0.2945841936671987
+trade,density,,C09|P09,0.21622480532157712
+trade,density,,C09|P10,0.16860844485667328
+trade,density,,C09|P11,0.3028433994507127
+trade,density,,C09|P12,0.19334652703104147
+trade,density,,C09|P13,0.34319526627218944
+trade,density,,C09|P14,0.18571428983626312
+trade,density,,C09|P15,0.19146781250538067
+trade,density,,C09|P16,0.3523903568509943
+trade,density,,C09|P17,0.19530711337061155
+trade,density,,C09|P18,0.1888559050064185
+trade,density,,C09|P19,0.16394927037284523
+trade,density,,C09|P20,0.22348028454949084
+trade,density,,C09|P21,0.17900517450535158
+trade,density,,C09|P22,0.2322769222903014
+trade,density,,C09|P23,0.1816116437237807
+trade,density,,C09|P24,0.20392481175719615
+trade,density,,C09|P25,0.1841541391815257
+trade,density,,C09|P26,0.276981914824658
+trade,density,,C09|P27,0.160346433447978
+trade,density,,C09|P28,0.1667054887320975
+trade,density,,C09|P29,0.3239227340267459
+trade,density,,C09|P30,0.15035787375178847
+trade,density,,C09|P31,0.1916605419472993
+trade,density,,C09|P32,0.24449710007257194
+trade,density,,C09|P33,0.1969862277996744
+trade,density,,C09|P34,0.17623719096495435
+trade,density,,C09|P35,0.1664866089187174
+trade,density,,C09|P36,0.28687940649028415
+trade,density,,C09|P37,0.3708089990472593
+trade,density,,C09|P38,0.1923510417502831
+trade,density,,C09|P39,0.11589896111075251
+trade,density,,C09|P40,0.21119719307683252
+trade,density,,C10|P01,0.31792144579897114
+trade,density,,C10|P02,0.3413895182783377
+trade,density,,C10|P03,0.3142857142857142
+trade,density,,C10|P04,0.29494635521659546
+trade,density,,C10|P05,0.28469064544551737
+trade,density,,C10|P06,0.44611282700213817
+trade,density,,C10|P07,0.3127786463257879
+trade,density,,C10|P08,0.2656441621929306
+trade,density,,C10|P09,0.4228679723296591
+trade,density,,C10|P10,0.2506963966246857
+trade,density,,C10|P11,0.30534954394068803
+trade,density,,C10|P12,0.30418530311335007
+trade,density,,C10|P13,0.41420118343195267
+trade,density,,C10|P14,0.29332440403111254
+trade,density,,C10|P15,0.2855059182748138
+trade,density,,C10|P16,0.4245373365567965
+trade,density,,C10|P17,0.29459280498406765
+trade,density,,C10|P18,0.3918681357866211
+trade,density,,C10|P19,0.20795231947241596
+trade,density,,C10|P20,0.27925393062433934
+trade,density,,C10|P21,0.29196411459969074
+trade,density,,C10|P22,0.4118895242315526
+trade,density,,C10|P23,0.30682479300674836
+trade,density,,C10|P24,0.45430588735106553
+trade,density,,C10|P25,0.26387500134511294
+trade,density,,C10|P26,0.4078563557399365
+trade,density,,C10|P27,0.29194972467550895
+trade,density,,C10|P28,0.29905772036985695
+trade,density,,C10|P29,0.3080472354735278
+trade,density,,C10|P30,0.3575440408463211
+trade,density,,C10|P31,0.4497301107268938
+trade,density,,C10|P32,0.29449291096072266
+trade,density,,C10|P33,0.26515639856161083
+trade,density,,C10|P34,0.23561058852209588
+trade,density,,C10|P35,0.26466983315182085
+trade,density,,C10|P36,0.4121813611090639
+trade,density,,C10|P37,0.2741968587507996
+trade,density,,C10|P38,0.4207456349769651
+trade,density,,C10|P39,0.23359864151617915
+trade,density,,C10|P40,0.401321328821635
+trade,density,,C11|P01,0.5362478503053001
+trade,density,,C11|P02,0.34443663133404523
+trade,density,,C11|P03,0.3555555555555555
+trade,density,,C11|P04,0.36288874610911703
+trade,density,,C11|P05,0.4727320518832526
+trade,density,,C11|P06,0.37765675897696643
+trade,density,,C11|P07,0.35614316657442435
+trade,density,,C11|P08,0.5075248055180419
+trade,density,,C11|P09,0.5141211877046977
+trade,density,,C11|P10,0.3676825118890122
+trade,density,,C11|P11,0.47505906373613527
+trade,density,,C11|P12,0.37770237193675393
+trade,density,,C11|P13,0.319526627218935
+trade,density,,C11|P14,0.3809327466000797
+trade,density,,C11|P15,0.501393716890854
+trade,density,,C11|P16,0.33310065377281395
+trade,density,,C11|P17,0.47408620723098915
+trade,density,,C11|P18,0.3772197261446299
+trade,density,,C11|P19,0.2483728036928172
+trade,density,,C11|P20,0.46007785237931026
+trade,density,,C11|P21,0.4963551695385489
+trade,density,,C11|P22,0.3381083453347763
+trade,density,,C11|P23,0.3431776112801744
+trade,density,,C11|P24,0.36395120951472104
+trade,density,,C11|P25,0.42185754715965945
+trade,density,,C11|P26,0.28482530628119535
+trade,density,,C11|P27,0.4095984847653219
+trade,density,,C11|P28,0.51374520428217
+trade,density,,C11|P29,0.4412293735825448
+trade,density,,C11|P30,0.47577581727888024
+trade,density,,C11|P31,0.3483107823174332
+trade,density,,C11|P32,0.38410851569736915
+trade,density,,C11|P33,0.5028838355723333
+trade,density,,C11|P34,0.31746231895022653
+trade,density,,C11|P35,0.5029753715477627
+trade,density,,C11|P36,0.3576780406318324
+trade,density,,C11|P37,0.35158368185967315
+trade,density,,C11|P38,0.41121451173444096
+trade,density,,C11|P39,0.2949029548016147
+trade,density,,C11|P40,0.4722813935672276
+trade,density,,C12|P01,0.24451049376902687
+trade,density,,C12|P02,0.2401576512053893
+trade,density,,C12|P03,0.24126984126984122
+trade,density,,C12|P04,0.32101202179607596
+trade,density,,C12|P05,0.3886593456501233
+trade,density,,C12|P06,0.41753731272493405
+trade,density,,C12|P07,0.27732941921037324
+trade,density,,C12|P08,0.28273915421275264
+trade,density,,C12|P09,0.28152081520221656
+trade,density,,C12|P10,0.26802166776838837
+trade,density,,C12|P11,0.22218553108288797
+trade,density,,C12|P12,0.4137211666799162
+trade,density,,C12|P13,0.3313609467455622
+trade,density,,C12|P14,0.4835488378682436
+trade,density,,C12|P15,0.2947603132180225
+trade,density,,C12|P16,0.23191164703078182
+trade,density,,C12|P17,0.4138500794410734
+trade,density,,C12|P18,0.41380598345457137
+trade,density,,C12|P19,0.2229846854355496
+trade,density,,C12|P20,0.44442571925712754
+trade,density,,C12|P21,0.32480401197250297
+trade,density,,C12|P22,0.42341090952474286
+trade,density,,C12|P23,0.2845027062759286
+trade,density,,C12|P24,0.4450813494986241
+trade,density,,C12|P25,0.28635000914676795
+trade,density,,C12|P26,0.2477474557593829
+trade,density,,C12|P27,0.276136616004033
+trade,density,,C12|P28,0.3984335123457631
+trade,density,,C12|P29,0.41987956518338937
+trade,density,,C12|P30,0.30470088078314456
+trade,density,,C12|P31,0.2746545055845392
+trade,density,,C12|P32,0.27189341955430213
+trade,density,,C12|P33,0.25439643726076544
+trade,density,,C12|P34,0.08873645541741274
+trade,density,,C12|P35,0.25484350250469745
+trade,density,,C12|P36,0.4314491365121477
+trade,density,,C12|P37,0.3270304437791143
+trade,density,,C12|P38,0.2821946080561789
+trade,density,,C12|P39,0.31259444259627966
+trade,density,,C12|P40,0.27213586007651314
+trade,density,,C13|P01,0.4059733825886259
+trade,density,,C13|P02,0.4209356633764791
+trade,density,,C13|P03,0.42857142857142855
+trade,density,,C13|P04,0.24821366172374137
+trade,density,,C13|P05,0.2610377117118378
+trade,density,,C13|P06,0.3688168636252393
+trade,density,,C13|P07,0.2858436525841824
+trade,density,,C13|P08,0.2949498309095171
+trade,density,,C13|P09,0.2840112547091441
+trade,density,,C13|P10,0.22275535480864267
+trade,density,,C13|P11,0.4402464516431601
+trade,density,,C13|P12,0.20933795810094435
+trade,density,,C13|P13,0.40236686390532544
+trade,density,,C13|P14,0.18595060280003453
+trade,density,,C13|P15,0.33467839289233087
+trade,density,,C13|P16,0.4591955955461727
+trade,density,,C13|P17,0.2386337986940275
+trade,density,,C13|P18,0.2649488304093567
+trade,density,,C13|P19,0.22514185134919268
+trade,density,,C13|P20,0.24253161829921827
+trade,density,,C13|P21,0.2593752665266597
+trade,density,,C13|P22,0.3036208850673643
+trade,density,,C13|P23,0.32105685055322375
+trade,density,,C13|P24,0.24180820903010386
+trade,density,,C13|P25,0.2677030851510293
+trade,density,,C13|P26,0.464899202696571
+trade,density,,C13|P27,0.25655062027175257
+trade,density,,C13|P28,0.23760673855635936
+trade,density,,C13|P29,0.2883397200281536
+trade,density,,C13|P30,0.21704934380991353
+trade,density,,C13|P31,0.4169759147921009
+trade,density,,C13|P32,0.40917946509171793
+trade,density,,C13|P33,0.4002940991455026
+trade,density,,C13|P34,0.3735993073243723
+trade,density,,C13|P35,0.2831856321554407
+trade,density,,C13|P36,0.2816632683977367
+trade,density,,C13|P37,0.26561420629831084
+trade,density,,C13|P38,0.2828910257265524
+trade,density,,C13|P39,0.15701593669677244
+trade,density,,C13|P40,0.298244952557523
+trade,density,,C14|P01,0.3898600968885042
+trade,density,,C14|P02,0.26203436032328914
+trade,density,,C14|P03,0.3047619047619047
+trade,density,,C14|P04,0.24081204116566263
+trade,density,,C14|P05,0.2215591261129477
+trade,density,,C14|P06,0.23391478640634877
+trade,density,,C14|P07,0.19610097753789382
+trade,density,,C14|P08,0.2840329475317254
+trade,density,,C14|P09,0.25260649102019733
+trade,density,,C14|P10,0.2709109874762684
+trade,density,,C14|P11,0.2585508552487011
+trade,density,,C14|P12,0.22680886850792673
+trade,density,,C14|P13,0.23668639053254445
+trade,density,,C14|P14,0.14968218936026126
+trade,density,,C14|P15,0.2615510146297228
+trade,density,,C14|P16,0.36378881776082805
+trade,density,,C14|P17,0.24941389063759173
+trade,density,,C14|P18,0.2148498787619455
+trade,density,,C14|P19,0.18315147914803176
+trade,density,,C14|P20,0.21805963238596435
+trade,density,,C14|P21,0.2381968198415239
+trade,density,,C14|P22,0.20735084833868783
+trade,density,,C14|P23,0.2462491802966837
+trade,density,,C14|P24,0.1799875002935456
+trade,density,,C14|P25,0.36963380645438987
+trade,density,,C14|P26,0.23316263693524342
+trade,density,,C14|P27,0.2600826353464123
+trade,density,,C14|P28,0.3300079483273307
+trade,density,,C14|P29,0.2151403769453351
+trade,density,,C14|P30,0.25994689942217253
+trade,density,,C14|P31,0.2573285781413786
+trade,density,,C14|P32,0.3469127425702266
+trade,density,,C14|P33,0.3872361782533027
+trade,density,,C14|P34,0.17623719096495433
+trade,density,,C14|P35,0.33654396918557666
+trade,density,,C14|P36,0.21374702139681134
+trade,density,,C14|P37,0.17516692927597297
+trade,density,,C14|P38,0.33018268496571174
+trade,density,,C14|P39,0.1326975370860456
+trade,density,,C14|P40,0.36098789862607744
+trade,density,,C15|P01,0.15422870183157994
+trade,density,,C15|P02,0.260020314087038
+trade,density,,C15|P03,0.28888888888888886
+trade,density,,C15|P04,0.2291332386017919
+trade,density,,C15|P05,0.22651912648623088
+trade,density,,C15|P06,0.23078373322658555
+trade,density,,C15|P07,0.3744681057395054
+trade,density,,C15|P08,0.2404761320133487
+trade,density,,C15|P09,0.21612958990845224
+trade,density,,C15|P10,0.4242773430548488
+trade,density,,C15|P11,0.20569603346489768
+trade,density,,C15|P12,0.3526926440253889
+trade,density,,C15|P13,0.36686390532544383
+trade,density,,C15|P14,0.2644529614573268
+trade,density,,C15|P15,0.20453431489775264
+trade,density,,C15|P16,0.3475562261645328
+trade,density,,C15|P17,0.2177280558362297
+trade,density,,C15|P18,0.3577155541292255
+trade,density,,C15|P19,0.5646033268066106
+trade,density,,C15|P20,0.3549849585589404
+trade,density,,C15|P21,0.17744449472565688
+trade,density,,C15|P22,0.27230351010251647
+trade,density,,C15|P23,0.19163540653321373
+trade,density,,C15|P24,0.19161644367873512
+trade,density,,C15|P25,0.2309528780036372
+trade,density,,C15|P26,0.40532832047708567
+trade,density,,C15|P27,0.19562478519960924
+trade,density,,C15|P28,0.2209928183411289
+trade,density,,C15|P29,0.3436302494721201
+trade,density,,C15|P30,0.23162689153073035
+trade,density,,C15|P31,0.13298071014614987
+trade,density,,C15|P32,0.2427343690076525
+trade,density,,C15|P33,0.22886094751601888
+trade,density,,C15|P34,0.15069898032095091
+trade,density,,C15|P35,0.19558766506596748
+trade,density,,C15|P36,0.24526494214754216
+trade,density,,C15|P37,0.2651334435946356
+trade,density,,C15|P38,0.1915522611811235
+trade,density,,C15|P39,0.4773205363098164
+trade,density,,C15|P40,0.2081565997997113
+trade,density,,C16|P01,0.10906239755549987
+trade,density,,C16|P02,0.2905869382156592
+trade,density,,C16|P03,0.2825396825396825
+trade,density,,C16|P04,0.13393264030700563
+trade,density,,C16|P05,0.13259329941122353
+trade,density,,C16|P06,0.1380793740834265
+trade,density,,C16|P07,0.17767698464759618
+trade,density,,C16|P08,0.1521684877841892
+trade,density,,C16|P09,0.11245212334080959
+trade,density,,C16|P10,0.1195274267867133
+trade,density,,C16|P11,0.18325918687976434
+trade,density,,C16|P12,0.12222273360585434
+trade,density,,C16|P13,0.2721893491124261
+trade,density,,C16|P14,0.08283937960777821
+trade,density,,C16|P15,0.09682974844223202
+trade,density,,C16|P16,0.2962280373195314
+trade,density,,C16|P17,0.09366993071609823
+trade,density,,C16|P18,0.15340536300099844
+trade,density,,C16|P19,0.13861623590437622
+trade,density,,C16|P20,0.1094884867606652
+trade,density,,C16|P21,0.09123906174588635
+trade,density,,C16|P22,0.22684857729639443
+trade,density,,C16|P23,0.12859711707503435
+trade,density,,C16|P24,0.1304164505103424
+trade,density,,C16|P25,0.12616341508033016
+trade,density,,C16|P26,0.3351267258702275
+trade,density,,C16|P27,0.10141365045400463
+trade,density,,C16|P28,0.09618237890689837
+trade,density,,C16|P29,0.18159067803237663
+trade,density,,C16|P30,0.09705212743508085
+trade,density,,C16|P31,0.15465619239249612
+trade,density,,C16|P32,0.16892103819171972
+trade,density,,C16|P33,0.14029638538081038
+trade,density,,C16|P34,0.18312191595423635
+trade,density,,C16|P35,0.09446561908043334
+trade,density,,C16|P36,0.15051465349939813
+trade,density,,C16|P37,0.14090659707054193
+trade,density,,C16|P38,0.11427374070121649
+trade,density,,C16|P39,0.10979919000733196
+trade,density,,C16|P40,0.1341242414126835
+trade,density,,C17|P01,0.34953738929089556
+trade,density,,C17|P02,0.37500325546266633
+trade,density,,C17|P03,0.4126984126984127
+trade,density,,C17|P04,0.30841350892944847
+trade,density,,C17|P05,0.40293820530108787
+trade,density,,C17|P06,0.3169992733812813
+trade,density,,C17|P07,0.31212590767500137
+trade,density,,C17|P08,0.33497840329475315
+trade,density,,C17|P09,0.3214989230765807
+trade,density,,C17|P10,0.26921444757198887
+trade,density,,C17|P11,0.47077103528401
+trade,density,,C17|P12,0.3055476291092581
+trade,density,,C17|P13,0.3431952662721893
+trade,density,,C17|P14,0.2942194502015874
+trade,density,,C17|P15,0.434862627534183
+trade,density,,C17|P16,0.3446161638518115
+trade,density,,C17|P17,0.2944255026124739
+trade,density,,C17|P18,0.3942117743545857
+trade,density,,C17|P19,0.23847212823845007
+trade,density,,C17|P20,0.2997985498018075
+trade,density,,C17|P21,0.40372159013944164
+trade,density,,C17|P22,0.43766777165159737
+trade,density,,C17|P23,0.4497033744034858
+trade,density,,C17|P24,0.294470294250135
+trade,density,,C17|P25,0.3392577128775732
+trade,density,,C17|P26,0.4370908148052117
+trade,density,,C17|P27,0.425755274062077
+trade,density,,C17|P28,0.3251551516726924
+trade,density,,C17|P29,0.3076562133416751
+trade,density,,C17|P30,0.30819054679992336
+trade,density,,C17|P31,0.48589406846030575
+trade,density,,C17|P32,0.43928348486904595
+trade,density,,C17|P33,0.45178422177474536
+trade,density,,C17|P34,0.7926932808782858
+trade,density,,C17|P35,0.31863304201873577
+trade,density,,C17|P36,0.3121084825705652
+trade,density,,C17|P37,0.27412218879599287
+trade,density,,C17|P38,0.30128222654178105
+trade,density,,C17|P39,0.25937805671272735
+trade,density,,C17|P40,0.31496953643020276
+trade,density,,C18|P01,0.28031273207519863
+trade,density,,C18|P02,0.40039586426022866
+trade,density,,C18|P03,0.41587301587301584
+trade,density,,C18|P04,0.243159625867922
+trade,density,,C18|P05,0.2978372127566419
+trade,density,,C18|P06,0.24677977951011107
+trade,density,,C18|P07,0.3010769148712891
+trade,density,,C18|P08,0.3980392200631717
+trade,density,,C18|P09,0.2526161362178905
+trade,density,,C18|P10,0.45971729202176026
+trade,density,,C18|P11,0.2788869595151419
+trade,density,,C18|P12,0.31061702154366266
+trade,density,,C18|P13,0.4142011834319527
+trade,density,,C18|P14,0.21430815845260312
+trade,density,,C18|P15,0.2864540666497035
+trade,density,,C18|P16,0.37688874795695987
+trade,density,,C18|P17,0.2979071112545341
+trade,density,,C18|P18,0.39231118955926403
+trade,density,,C18|P19,0.30434132288379734
+trade,density,,C18|P20,0.3721755492102267
+trade,density,,C18|P21,0.2444919161523434
+trade,density,,C18|P22,0.3090492300612713
+trade,density,,C18|P23,0.2592151562020298
+trade,density,,C18|P24,0.2306374636804003
+trade,density,,C18|P25,0.40195719312593486
+trade,density,,C18|P26,0.4252933169119077
+trade,density,,C18|P27,0.3004195099131172
+trade,density,,C18|P28,0.3873921937406518
+trade,density,,C18|P29,0.40220536482364905
+trade,density,,C18|P30,0.2675532227555502
+trade,density,,C18|P31,0.222360446763136
+trade,density,,C18|P32,0.2912730769911557
+trade,density,,C18|P33,0.40778298531375645
+trade,density,,C18|P34,0.22443026588992848
+trade,density,,C18|P35,0.28705772838330545
+trade,density,,C18|P36,0.29507619492143033
+trade,density,,C18|P37,0.2516972440797108
+trade,density,,C18|P38,0.23995547651351093
+trade,density,,C18|P39,0.26251938504112027
+trade,density,,C18|P40,0.2619204176763153
+trade,density,,C19|P01,0.23933686527217407
+trade,density,,C19|P02,0.312159804151366
+trade,density,,C19|P03,0.3396825396825397
+trade,density,,C19|P04,0.4097985724016516
+trade,density,,C19|P05,0.3954429899361297
+trade,density,,C19|P06,0.29748870705503144
+trade,density,,C19|P07,0.2801689593332507
+trade,density,,C19|P08,0.39331249930243206
+trade,density,,C19|P09,0.24035511144778623
+trade,density,,C19|P10,0.3057805558944039
+trade,density,,C19|P11,0.2949882186792979
+trade,density,,C19|P12,0.401276134609189
+trade,density,,C19|P13,0.40236686390532556
+trade,density,,C19|P14,0.26668105511574286
+trade,density,,C19|P15,0.28324268274718145
+trade,density,,C19|P16,0.4348983161944973
+trade,density,,C19|P17,0.30642740884555625
+trade,density,,C19|P18,0.28543538724860934
+trade,density,,C19|P19,0.2027469014309497
+trade,density,,C19|P20,0.32020244050964564
+trade,density,,C19|P21,0.30038279499546966
+trade,density,,C19|P22,0.39172709996846955
+trade,density,,C19|P23,0.36739564998443813
+trade,density,,C19|P24,0.24149278091248919
+trade,density,,C19|P25,0.4048075412411626
+trade,density,,C19|P26,0.31263369417255465
+trade,density,,C19|P27,0.29853623297324267
+trade,density,,C19|P28,0.30580121701980895
+trade,density,,C19|P29,0.42191288026902324
+trade,density,,C19|P30,0.26141686070591025
+trade,density,,C19|P31,0.2623980384833186
+trade,density,,C19|P32,0.4553524459103058
+trade,density,,C19|P33,0.38571720712232194
+trade,density,,C19|P34,0.23134861590968317
+trade,density,,C19|P35,0.24014655704201085
+trade,density,,C19|P36,0.2862488843032729
+trade,density,,C19|P37,0.29025768721195166
+trade,density,,C19|P38,0.29342324937023856
+trade,density,,C19|P39,0.20183034509924644
+trade,density,,C19|P40,0.3292810501466142
+trade,density,,C20|P01,0.5205902570740732
+trade,density,,C20|P02,0.5133647593996059
+trade,density,,C20|P03,0.4984126984126985
+trade,density,,C20|P04,0.41790366322131856
+trade,density,,C20|P05,0.4994560175194243
+trade,density,,C20|P06,0.4124739849629766
+trade,density,,C20|P07,0.4841281990716659
+trade,density,,C20|P08,0.5144540553813186
+trade,density,,C20|P09,0.5394321649536549
+trade,density,,C20|P10,0.3748032947614121
+trade,density,,C20|P11,0.4018149543360507
+trade,density,,C20|P12,0.3851675501981147
+trade,density,,C20|P13,0.48520710059171607
+trade,density,,C20|P14,0.34423902753320146
+trade,density,,C20|P15,0.48198020673307795
+trade,density,,C20|P16,0.4013871390629256
+trade,density,,C20|P17,0.4210271087152412
+trade,density,,C20|P18,0.47262248609328206
+trade,density,,C20|P19,0.2625327271856718
+trade,density,,C20|P20,0.39652331184473305
+trade,density,,C20|P21,0.5000107363209739
+trade,density,,C20|P22,0.40288205067023447
+trade,density,,C20|P23,0.35072231648553487
+trade,density,,C20|P24,0.5579056106709706
+trade,density,,C20|P25,0.3786903980458199
+trade,density,,C20|P26,0.41602385428145455
+trade,density,,C20|P27,0.4814277354486721
+trade,density,,C20|P28,0.3843880815258757
+trade,density,,C20|P29,0.5018378040197075
+trade,density,,C20|P30,0.39251006643089925
+trade,density,,C20|P31,0.41235526585298266
+trade,density,,C20|P32,0.3666343731377628
+trade,density,,C20|P33,0.38137696750953
+trade,density,,C20|P34,0.3540379458468884
+trade,density,,C20|P35,0.39430486544329224
+trade,density,,C20|P36,0.48360232883779186
+trade,density,,C20|P37,0.40432702405490595
+trade,density,,C20|P38,0.5054706188952726
+trade,density,,C20|P39,0.28464853699832665
+trade,density,,C20|P40,0.3957514307190939
+trade,density,,C21|P01,0.26278873296227995
+trade,density,,C21|P02,0.35007943328905905
+trade,density,,C21|P03,0.28888888888888886
+trade,density,,C21|P04,0.2566882009541707
+trade,density,,C21|P05,0.25277415511627377
+trade,density,,C21|P06,0.28231769553727104
+trade,density,,C21|P07,0.2166304970488224
+trade,density,,C21|P08,0.25827047780617657
+trade,density,,C21|P09,0.23702108811184872
+trade,density,,C21|P10,0.22785835945169244
+trade,density,,C21|P11,0.34285710141557163
+trade,density,,C21|P12,0.2380112383526567
+trade,density,,C21|P13,0.3372781065088758
+trade,density,,C21|P14,0.24236707684326275
+trade,density,,C21|P15,0.26444041836377447
+trade,density,,C21|P16,0.2764818424816126
+trade,density,,C21|P17,0.25531796708441556
+trade,density,,C21|P18,0.2687241477677935
+trade,density,,C21|P19,0.18650269211424716
+trade,density,,C21|P20,0.23751490896518537
+trade,density,,C21|P21,0.25620755014213087
+trade,density,,C21|P22,0.3607079857175726
+trade,density,,C21|P23,0.398520861548477
+trade,density,,C21|P24,0.2654855991853308
+trade,density,,C21|P25,0.35371068234889
+trade,density,,C21|P26,0.28735334154404624
+trade,density,,C21|P27,0.3504845727931608
+trade,density,,C21|P28,0.3443504891464817
+trade,density,,C21|P29,0.24399781027606163
+trade,density,,C21|P30,0.267530025879156
+trade,density,,C21|P31,0.4176205164042074
+trade,density,,C21|P32,0.28126334173122425
+trade,density,,C21|P33,0.29539918818354544
+trade,density,,C21|P34,0.24850578770837015
+trade,density,,C21|P35,0.26707251850347025
+trade,density,,C21|P36,0.35480384209104077
+trade,density,,C21|P37,0.21224275801264517
+trade,density,,C21|P38,0.2685490649652262
+trade,density,,C21|P39,0.19738730194984133
+trade,density,,C21|P40,0.3396773287159672
+trade,density,,C22|P01,0.19488144124757
+trade,density,,C22|P02,0.3576234254412237
+trade,density,,C22|P03,0.34285714285714286
+trade,density,,C22|P04,0.22387055411050466
+trade,density,,C22|P05,0.19431334168554462
+trade,density,,C22|P06,0.20756513482287012
+trade,density,,C22|P07,0.36690261771981103
+trade,density,,C22|P08,0.2261606973447772
+trade,density,,C22|P09,0.22654195178736644
+trade,density,,C22|P10,0.2282799847533477
+trade,density,,C22|P11,0.35365066226566394
+trade,density,,C22|P12,0.2242959293397991
+trade,density,,C22|P13,0.24852071005917165
+trade,density,,C22|P14,0.362341350757976
+trade,density,,C22|P15,0.22114355570945643
+trade,density,,C22|P16,0.2583392212612367
+trade,density,,C22|P17,0.20285776256553223
+trade,density,,C22|P18,0.21841926971901296
+trade,density,,C22|P19,0.49720068422540126
+trade,density,,C22|P20,0.2232770100933586
+trade,density,,C22|P21,0.22292997209559945
+trade,density,,C22|P22,0.21588110475768452
+trade,density,,C22|P23,0.33428042862887475
+trade,density,,C22|P24,0.20765417549972137
+trade,density,,C22|P25,0.20030324226022017
+trade,density,,C22|P26,0.4000129642833993
+trade,density,,C22|P27,0.218211653222027
+trade,density,,C22|P28,0.2313344163496839
+trade,density,,C22|P29,0.20090717134589814
+trade,density,,C22|P30,0.317852158424306
+trade,density,,C22|P31,0.24703001313300482
+trade,density,,C22|P32,0.21343583873689426
+trade,density,,C22|P33,0.2078106726604812
+trade,density,,C22|P34,0.30202002370564646
+trade,density,,C22|P35,0.3288990612485104
+trade,density,,C22|P36,0.21374702139681134
+trade,density,,C22|P37,0.20080507787637053
+trade,density,,C22|P38,0.18624338878938157
+trade,density,,C22|P39,0.5442760959478851
+trade,density,,C22|P40,0.20449112509876344
+trade,density,,C23|P01,0.19567130819365436
+trade,density,,C23|P02,0.29058693821565923
+trade,density,,C23|P03,0.3587301587301587
+trade,density,,C23|P04,0.36713303202353975
+trade,density,,C23|P05,0.2688222215482387
+trade,density,,C23|P06,0.2627061045458254
+trade,density,,C23|P07,0.37783154540204844
+trade,density,,C23|P08,0.24445126510932286
+trade,density,,C23|P09,0.2210602644317507
+trade,density,,C23|P10,0.26260229204761754
+trade,density,,C23|P11,0.25948422303839863
+trade,density,,C23|P12,0.3500625515160898
+trade,density,,C23|P13,0.38461538461538464
+trade,density,,C23|P14,0.2787465775736978
+trade,density,,C23|P15,0.22379726154240553
+trade,density,,C23|P16,0.3228567233042767
+trade,density,,C23|P17,0.23002863758118242
+trade,density,,C23|P18,0.24531718014548565
+trade,density,,C23|P19,0.4791442182572252
+trade,density,,C23|P20,0.3607921796668211
+trade,density,,C23|P21,0.22623013655195526
+trade,density,,C23|P22,0.28656037222937103
+trade,density,,C23|P23,0.23510359306149212
+trade,density,,C23|P24,0.23184820595588057
+trade,density,,C23|P25,0.2440054234953567
+trade,density,,C23|P26,0.4000129642833993
+trade,density,,C23|P27,0.21238533775698992
+trade,density,,C23|P28,0.2066412741886669
+trade,density,,C23|P29,0.3168061312270274
+trade,density,,C23|P30,0.21688831694950716
+trade,density,,C23|P31,0.2159776859404557
+trade,density,,C23|P32,0.37374311894127576
+trade,density,,C23|P33,0.2172575141948382
+trade,density,,C23|P34,0.16629258820265808
+trade,density,,C23|P35,0.2111050716059587
+trade,density,,C23|P36,0.32264721055346746
+trade,density,,C23|P37,0.29570619808541443
+trade,density,,C23|P38,0.24520157507629647
+trade,density,,C23|P39,0.294287681458053
+trade,density,,C23|P40,0.3465642328631913
+trade,density,,C24|P01,0.23003052034832577
+trade,density,,C24|P02,0.38369317047338763
+trade,density,,C24|P03,0.3746031746031746
+trade,density,,C24|P04,0.19048102137072723
+trade,density,,C24|P05,0.20988236135834637
+trade,density,,C24|P06,0.19332207991288167
+trade,density,,C24|P07,0.3437900818359251
+trade,density,,C24|P08,0.32224203935399626
+trade,density,,C24|P09,0.3179623505890866
+trade,density,,C24|P10,0.18556197998405372
+trade,density,,C24|P11,0.37179948039867206
+trade,density,,C24|P12,0.1656606820834885
+trade,density,,C24|P13,0.2662721893491124
+trade,density,,C24|P14,0.145102219062406
+trade,density,,C24|P15,0.2201860329862274
+trade,density,,C24|P16,0.37550543959411603
+trade,density,,C24|P17,0.16203840856870286
+trade,density,,C24|P18,0.191648837541007
+trade,density,,C24|P19,0.21605302619742622
+trade,density,,C24|P20,0.17110323301941618
+trade,density,,C24|P21,0.20384641241319387
+trade,density,,C24|P22,0.19029033550069455
+trade,density,,C24|P23,0.2071451708444014
+trade,density,,C24|P24,0.18513922602159213
+trade,density,,C24|P25,0.18737724499348962
+trade,density,,C24|P26,0.40928242691385236
+trade,density,,C24|P27,0.18998572078778017
+trade,density,,C24|P28,0.17818473870364465
+trade,density,,C24|P29,0.22937358254477205
+trade,density,,C24|P30,0.21560010206625613
+trade,density,,C24|P31,0.21080882441534032
+trade,density,,C24|P32,0.21934189642863466
+trade,density,,C24|P33,0.2348937678443033
+trade,density,,C24|P34,0.6489883068956531
+trade,density,,C24|P35,0.2873981324472935
+trade,density,,C24|P36,0.1809598676722267
+trade,density,,C24|P37,0.1988065584977204
+trade,density,,C24|P38,0.20970155309452013
+trade,density,,C24|P39,0.19606738132713675
+trade,density,,C24|P40,0.21788452902144337
+trade,density,,C25|P01,0.18558641959113062
+trade,density,,C25|P02,0.19919090901198877
+trade,density,,C25|P03,0.19999999999999998
+trade,density,,C25|P04,0.24696292012391938
+trade,density,,C25|P05,0.23352518533899166
+trade,density,,C25|P06,0.36324414388947807
+trade,density,,C25|P07,0.21429823206417573
+trade,density,,C25|P08,0.18819000636182015
+trade,density,,C25|P09,0.18182483677976033
+trade,density,,C25|P10,0.1850652165514397
+trade,density,,C25|P11,0.2161013558611557
+trade,density,,C25|P12,0.2597138948046678
+trade,density,,C25|P13,0.31360946745562135
+trade,density,,C25|P14,0.34528324806542204
+trade,density,,C25|P15,0.20185325127271125
+trade,density,,C25|P16,0.20163102696812854
+trade,density,,C25|P17,0.30885450556969213
+trade,density,,C25|P18,0.22386339323919555
+trade,density,,C25|P19,0.2025651249279144
+trade,density,,C25|P20,0.31846331460718086
+trade,density,,C25|P21,0.19994300719333505
+trade,density,,C25|P22,0.25524299726452315
+trade,density,,C25|P23,0.31317897987426896
+trade,density,,C25|P24,0.23420404303058634
+trade,density,,C25|P25,0.19906875141236857
+trade,density,,C25|P26,0.20140014260711736
+trade,density,,C25|P27,0.17799489798934168
+trade,density,,C25|P28,0.21683327835143887
+trade,density,,C25|P29,0.32228044107296466
+trade,density,,C25|P30,0.17945418875906397
+trade,density,,C25|P31,0.20432666240948466
+trade,density,,C25|P32,0.29801506900234237
+trade,density,,C25|P33,0.20245492971179227
+trade,density,,C25|P34,0.07376491059945023
+trade,density,,C25|P35,0.18051627513289395
+trade,density,,C25|P36,0.32723282645900376
+trade,density,,C25|P37,0.24474854593240414
+trade,density,,C25|P38,0.20872363745248493
+trade,density,,C25|P39,0.16810409746393185
+trade,density,,C25|P40,0.2144068549636286
+trade,rca,,C01|P01,1.9500650521018508
+trade,rca,,C01|P04,0.6030539206549539
+trade,rca,,C01|P05,0.4787007534755258
+trade,rca,,C01|P06,0.6551957159597003
+trade,rca,,C01|P07,0.7050623196492832
+trade,rca,,C01|P09,0.11284926650891354
+trade,rca,,C01|P10,6.2984736267655395
+trade,rca,,C01|P11,0.7757134203459805
+trade,rca,,C01|P12,0.5243091576932853
+trade,rca,,C01|P14,0.15480629673801344
+trade,rca,,C01|P15,1.6427020142928759
+trade,rca,,C01|P16,0.144692583570088
+trade,rca,,C01|P17,2.686615196869801
+trade,rca,,C01|P18,1.9821432895969022
+trade,rca,,C01|P19,7.589732900115637
+trade,rca,,C01|P20,3.1744059074074937
+trade,rca,,C01|P21,0.09383658200853184
+trade,rca,,C01|P22,2.0768271793647997
+trade,rca,,C01|P24,0.6752120022343291
+trade,rca,,C01|P25,2.3379701293177386
+trade,rca,,C01|P26,0.7501718416885474
+trade,rca,,C01|P27,1.9389283531296653
+trade,rca,,C01|P28,0.8629799874451031
+trade,rca,,C01|P29,0.8387794333543983
+trade,rca,,C01|P30,0.3628936883916963
+trade,rca,,C01|P32,0.5401770772931556
+trade,rca,,C01|P33,2.615806885309199
+trade,rca,,C01|P35,1.129687378389586
+trade,rca,,C01|P36,1.0124422047786634
+trade,rca,,C01|P37,3.6421383404662357
+trade,rca,,C01|P38,0.17977933571498605
+trade,rca,,C02|P02,0.5058673100794975
+trade,rca,,C02|P03,0.4730602336264452
+trade,rca,,C02|P04,0.8362291492593169
+trade,rca,,C02|P05,0.32473687401221474
+trade,rca,,C02|P06,1.7652850461529659
+trade,rca,,C02|P07,4.088050308879043
+trade,rca,,C02|P08,0.48713604270174693
+trade,rca,,C02|P09,4.942507480526854
+trade,rca,,C02|P10,1.0374073834877056
+trade,rca,,C02|P11,0.5855225563945707
+trade,rca,,C02|P12,2.884248950268214
+trade,rca,,C02|P13,1.047658429261099
+trade,rca,,C02|P14,0.1096589538832774
+trade,rca,,C02|P15,2.5378775668404443
+trade,rca,,C02|P16,0.5739147005393179
+trade,rca,,C02|P17,1.0723423545379864
+trade,rca,,C02|P18,2.39016875670875
+trade,rca,,C02|P22,0.07246453523257698
+trade,rca,,C02|P23,2.1401506887997335
+trade,rca,,C02|P24,0.2607078227584091
+trade,rca,,C02|P25,1.954364911032985
+trade,rca,,C02|P26,0.07818530232171078
+trade,rca,,C02|P27,3.959004844183358
+trade,rca,,C02|P28,2.092395073902419
+trade,rca,,C02|P29,0.9561119798343231
+trade,rca,,C02|P30,2.517470615167776
+trade,rca,,C02|P32,0.8775588357942729
+trade,rca,,C02|P33,1.9282594127776065
+trade,rca,,C02|P35,1.8662908712029012
+trade,rca,,C02|P37,0.0943539587715094
+trade,rca,,C02|P38,3.331202849121789
+trade,rca,,C02|P40,0.7090278118309278
+trade,rca,,C03|P01,3.6287044713662335
+trade,rca,,C03|P02,1.0507729365036407
+trade,rca,,C03|P03,0.3468761574556702
+trade,rca,,C03|P04,1.6833892600336458
+trade,rca,,C03|P05,0.0652939680017438
+trade,rca,,C03|P06,3.3368421475253447
+trade,rca,,C03|P09,0.32575231359537066
+trade,rca,,C03|P10,0.6309354678736464
+trade,rca,,C03|P11,0.7325458713493309
+trade,rca,,C03|P12,0.22360782627082376
+trade,rca,,C03|P13,0.31858441624378464
+trade,rca,,C03|P14,0.6159038965303522
+trade,rca,,C03|P15,0.6421814737726734
+trade,rca,,C03|P16,0.26419491233472436
+trade,rca,,C03|P17,1.9363818391178274
+trade,rca,,C03|P18,0.37167365737064684
+trade,rca,,C03|P20,0.8023671136773135
+trade,rca,,C03|P21,4.0270738734389075
+trade,rca,,C03|P22,0.5125332407270333
+trade,rca,,C03|P23,2.6518432013341977
+trade,rca,,C03|P24,4.091421252874338
+trade,rca,,C03|P26,0.898016023339194
+trade,rca,,C03|P27,0.7524271772381882
+trade,rca,,C03|P28,0.4640451401379781
+trade,rca,,C03|P29,0.30699936922478677
+trade,rca,,C03|P30,0.6634699202055071
+trade,rca,,C03|P31,1.8147394213928227
+trade,rca,,C03|P32,0.26906372759086644
+trade,rca,,C03|P35,1.0699834282019687
+trade,rca,,C03|P36,3.148566335390171
+trade,rca,,C03|P37,0.677637850837486
+trade,rca,,C03|P38,1.5766887619997687
+trade,rca,,C03|P40,0.3058675283980795
+trade,rca,,C04|P02,2.1044056750263676
+trade,rca,,C04|P03,2.332216790532176
+trade,rca,,C04|P04,1.9164292615659515
+trade,rca,,C04|P05,1.0303185733643767
+trade,rca,,C04|P08,1.297870728129774
+trade,rca,,C04|P10,1.3536911685347939
+trade,rca,,C04|P11,0.4175216055026984
+trade,rca,,C04|P12,1.984257762264183
+trade,rca,,C04|P13,0.9572282718029727
+trade,rca,,C04|P14,0.6843289762629713
+trade,rca,,C04|P16,2.658542535832045
+trade,rca,,C04|P17,1.9245987778520748
+trade,rca,,C04|P18,0.14809225133006118
+trade,rca,,C04|P21,2.0170348670666907
+trade,rca,,C04|P22,0.12473554877022607
+trade,rca,,C04|P23,0.5707377318332939
+trade,rca,,C04|P24,0.8971142570285059
+trade,rca,,C04|P25,1.019360550378546
+trade,rca,,C04|P26,0.5442828133967593
+trade,rca,,C04|P27,1.545484792894478
+trade,rca,,C04|P28,0.6222706219038746
+trade,rca,,C04|P29,1.4308775260525748
+trade,rca,,C04|P30,1.1054622633831943
+trade,rca,,C04|P32,1.356141781463849
+trade,rca,,C04|P35,0.257115120349101
+trade,rca,,C04|P36,0.09429588323683685
+trade,rca,,C04|P37,0.1393824926967724
+trade,rca,,C04|P38,1.137333305263371
+trade,rca,,C04|P40,3.1386237834055257
+trade,rca,,C05|P01,0.9288730263645162
+trade,rca,,C05|P02,3.272154347241161
+trade,rca,,C05|P03,1.0117101396507333
+trade,rca,,C05|P04,1.1571075741569057
+trade,rca,,C05|P05,4.880121801680574
+trade,rca,,C05|P07,2.616504237012238
+trade,rca,,C05|P09,0.8371571832330639
+trade,rca,,C05|P11,0.36556551226173284
+trade,rca,,C05|P13,1.2004898946638465
+trade,rca,,C05|P16,0.16244263681420257
+trade,rca,,C05|P17,1.2282407853930553
+trade,rca,,C05|P18,0.43849848966087107
+trade,rca,,C05|P19,0.5469205364621563
+trade,rca,,C05|P20,0.2672244485834233
+trade,rca,,C05|P21,0.31952753355914193
+trade,rca,,C05|P22,1.1196361321117023
+trade,rca,,C05|P24,1.438151541322397
+trade,rca,,C05|P25,0.5702440900451669
+trade,rca,,C05|P26,2.9274868509905128
+trade,rca,,C05|P27,0.31124266297836417
+trade,rca,,C05|P29,1.541271560652417
+trade,rca,,C05|P30,0.31024571763584363
+trade,rca,,C05|P35,0.32200692977813766
+trade,rca,,C05|P36,0.981048108279512
+trade,rca,,C05|P37,3.7934747886210958
+trade,rca,,C06|P02,0.4452929525530545
+trade,rca,,C06|P03,0.2761510486227776
+trade,rca,,C06|P04,1.6300377942297362
+trade,rca,,C06|P05,1.23453704551395
+trade,rca,,C06|P06,2.2944300364170815
+trade,rca,,C06|P07,2.806810274592351
+trade,rca,,C06|P09,1.2331101070026862
+trade,rca,,C06|P11,1.332676359270328
+trade,rca,,C06|P12,1.7761443656239113
+trade,rca,,C06|P13,1.228652050372348
+trade,rca,,C06|P14,4.0065776445261365
+trade,rca,,C06|P15,1.8338722907422276
+trade,rca,,C06|P16,0.2779312163510149
+trade,rca,,C06|P17,0.7113242831572248
+trade,rca,,C06|P18,0.5338498509427605
+trade,rca,,C06|P20,1.9890834783057532
+trade,rca,,C06|P21,2.0437612083543684
+trade,rca,,C06|P22,1.1465128150930808
+trade,rca,,C06|P24,0.695429212384275
+trade,rca,,C06|P25,0.7773473177888054
+trade,rca,,C06|P27,0.5491091691951153
+trade,rca,,C06|P28,0.3296000159702441
+trade,rca,,C06|P29,1.1831261355241989
+trade,rca,,C06|P32,2.3284944265845775
+trade,rca,,C06|P36,0.23665502065429517
+trade,rca,,C06|P37,2.5281847180366532
+trade,rca,,C06|P38,1.8266458122705278
+trade,rca,,C06|P40,1.3551302112877832
+trade,rca,,C07|P04,0.5501295583709119
+trade,rca,,C07|P05,0.34939739326212693
+trade,rca,,C07|P06,0.11202035932984171
+trade,rca,,C07|P09,0.6798534201973153
+trade,rca,,C07|P10,0.21975553762314642
+trade,rca,,C07|P11,0.7027596454545619
+trade,rca,,C07|P12,2.122276180196645
+trade,rca,,C07|P14,6.019033471524298
+trade,rca,,C07|P15,0.6414871789757338
+trade,rca,,C07|P16,0.2826067855347519
+trade,rca,,C07|P18,1.2614399181215816
+trade,rca,,C07|P20,0.26518192677631397
+trade,rca,,C07|P21,1.0810209109737885
+trade,rca,,C07|P22,4.746653300832654
+trade,rca,,C07|P24,0.17829805677324972
+trade,rca,,C07|P25,0.3208351481288374
+trade,rca,,C07|P26,0.16654712881565936
+trade,rca,,C07|P27,0.23976085080604012
+trade,rca,,C07|P28,3.03332432649625
+trade,rca,,C07|P29,0.5369173080979444
+trade,rca,,C07|P30,1.7185332676005847
+trade,rca,,C07|P35,0.758998677395502
+trade,rca,,C07|P36,0.4122497017512009
+trade,rca,,C07|P37,0.806009180746661
+trade,rca,,C07|P38,0.5775774099869049
+trade,rca,,C07|P39,12.134227985999424
+trade,rca,,C08|P02,0.29228046402187347
+trade,rca,,C08|P03,2.486655059219427
+trade,rca,,C08|P04,4.715917916191823
+trade,rca,,C08|P05,2.48579963578434
+trade,rca,,C08|P06,0.5753787602057665
+trade,rca,,C08|P08,4.031361320370704
+trade,rca,,C08|P11,0.2577654436782812
+trade,rca,,C08|P12,1.0914335017543546
+trade,rca,,C08|P14,1.3218202378605777
+trade,rca,,C08|P15,1.465055514187783
+trade,rca,,C08|P16,0.4519143211659747
+trade,rca,,C08|P20,1.199368136136874
+trade,rca,,C08|P21,2.0980960088470835
+trade,rca,,C08|P24,1.340383045566287
+trade,rca,,C08|P25,1.7818596216379894
+trade,rca,,C08|P26,0.30665471922970117
+trade,rca,,C08|P27,1.5603267391721112
+trade,rca,,C08|P28,3.0515733788375834
+trade,rca,,C08|P30,6.031685490849199
+trade,rca,,C08|P31,2.510770958387766
+trade,rca,,C08|P35,2.8022345225419416
+trade,rca,,C08|P36,1.1083539536536309
+trade,rca,,C08|P37,0.26121168173585746
+trade,rca,,C08|P38,0.2386103663416466
+trade,rca,,C08|P39,2.3718941220088356
+trade,rca,,C08|P40,0.47712635815809934
+trade,rca,,C09|P01,0.9690341293975472
+trade,rca,,C09|P02,0.47613986346159864
+trade,rca,,C09|P03,1.3116845975525195
+trade,rca,,C09|P05,0.7998302686473275
+trade,rca,,C09|P06,1.258277158427731
+trade,rca,,C09|P08,2.547624727383674
+trade,rca,,C09|P09,0.6844608008905233
+trade,rca,,C09|P11,5.603995673265969
+trade,rca,,C09|P12,0.5291951918587853
+trade,rca,,C09|P13,1.2902473775559273
+trade,rca,,C09|P14,0.2582377371869731
+trade,rca,,C09|P15,0.376194043099232
+trade,rca,,C09|P16,1.9824953726833692
+trade,rca,,C09|P20,0.29967476208712507
+trade,rca,,C09|P21,0.22911573613336683
+trade,rca,,C09|P22,0.09750090543523492
+trade,rca,,C09|P24,0.3144955168436612
+trade,rca,,C09|P25,0.6832835459287104
+trade,rca,,C09|P26,0.25599933917395296
+trade,rca,,C09|P28,0.49793845769625905
+trade,rca,,C09|P29,2.0838502083034838
+trade,rca,,C09|P36,1.2671282158069974
+trade,rca,,C09|P37,1.9932858208641766
+trade,rca,,C09|P38,0.09451049063144036
+trade,rca,,C09|P40,0.5871581868186609
+trade,rca,,C10|P02,0.9260273952535516
+trade,rca,,C10|P05,0.5010629916638863
+trade,rca,,C10|P06,1.3828426531126528
+trade,rca,,C10|P09,2.1826943521491584
+trade,rca,,C10|P13,1.4149679632280052
+trade,rca,,C10|P14,0.7308976199522484
+trade,rca,,C10|P15,0.07634647682370231
+trade,rca,,C10|P16,2.0522773071903764
+trade,rca,,C10|P18,1.2206598942214237
+trade,rca,,C10|P20,0.7506843854375858
+trade,rca,,C10|P21,0.4760104347139323
+trade,rca,,C10|P22,1.0782769898743414
+trade,rca,,C10|P24,1.033583565085937
+trade,rca,,C10|P25,0.3133448541524143
+trade,rca,,C10|P26,1.5718882790569992
+trade,rca,,C10|P28,0.4738265222719935
+trade,rca,,C10|P30,1.8460374108763362
+trade,rca,,C10|P31,11.88667276027591
+trade,rca,,C10|P35,0.4197936165072029
+trade,rca,,C10|P36,1.9661139636645013
+trade,rca,,C10|P38,1.4375747564931156
+trade,rca,,C10|P40,5.096838409740771
+trade,rca,,C11|P01,1.088381614727383
+trade,rca,,C11|P02,0.7422209668522545
+trade,rca,,C11|P04,0.3588630529398795
+trade,rca,,C11|P05,1.7438189908878694
+trade,rca,,C11|P06,0.4985477273211558
+trade,rca,,C11|P08,4.835352746151654
+trade,rca,,C11|P09,3.485460967320927
+trade,rca,,C11|P11,2.1907301244314286
+trade,rca,,C11|P13,0.8124038425582584
+trade,rca,,C11|P14,0.33081223849596275
+trade,rca,,C11|P15,3.1829512020465143
+trade,rca,,C11|P17,2.6065785679689624
+trade,rca,,C11|P18,0.47906054587411145
+trade,rca,,C11|P20,1.8792555850574746
+trade,rca,,C11|P21,2.178673114391682
+trade,rca,,C11|P22,0.45430400574799673
+trade,rca,,C11|P24,0.35364396615882704
+trade,rca,,C11|P25,0.33378798735561893
+trade,rca,,C11|P26,0.3797539634894479
+trade,rca,,C11|P28,2.0383973684422245
+trade,rca,,C11|P29,1.0460636881653775
+trade,rca,,C11|P30,1.1996915281132399
+trade,rca,,C11|P33,3.388601124848827
+trade,rca,,C11|P35,5.240122862353871
+trade,rca,,C11|P38,0.29025533847752466
+trade,rca,,C11|P40,7.28309063254149
+trade,rca,,C12|P05,3.5443580651762514
+trade,rca,,C12|P06,1.5843456072226156
+trade,rca,,C12|P11,0.6661266940072758
+trade,rca,,C12|P12,1.1407853813757614
+trade,rca,,C12|P13,0.6563811787103261
+trade,rca,,C12|P14,1.8050750203987358
+trade,rca,,C12|P15,0.4052146870958262
+trade,rca,,C12|P16,0.44838919004334826
+trade,rca,,C12|P17,3.1284049342285996
+trade,rca,,C12|P18,1.377958748159448
+trade,rca,,C12|P19,0.7486570290203823
+trade,rca,,C12|P20,1.3157246021333902
+trade,rca,,C12|P22,2.5423158524000695
+trade,rca,,C12|P24,1.4239094570634394
+trade,rca,,C12|P25,0.9079969782920675
+trade,rca,,C12|P27,0.7119759158316177
+trade,rca,,C12|P28,2.2826438369793647
+trade,rca,,C12|P29,3.6607172822196348
+trade,rca,,C12|P36,2.2089532740501108
+trade,rca,,C12|P38,0.1927025454279959
+trade,rca,,C13|P01,4.932654489288443
+trade,rca,,C13|P02,3.016284596590209
+trade,rca,,C13|P03,1.7200815858718905
+trade,rca,,C13|P05,0.1402748467457258
+trade,rca,,C13|P06,1.015635134813247
+trade,rca,,C13|P11,2.129061199724344
+trade,rca,,C13|P13,2.1198455538640695
+trade,rca,,C13|P14,0.593089491603415
+trade,rca,,C13|P15,1.062695815781608
+trade,rca,,C13|P16,1.656600532008358
+trade,rca,,C13|P18,0.7974584717955034
+trade,rca,,C13|P20,0.9419484385815995
+trade,rca,,C13|P22,0.37976601055607007
+trade,rca,,C13|P24,0.5855683996141627
+trade,rca,,C13|P25,0.4213436983593976
+trade,rca,,C13|P26,2.1554753618440348
+trade,rca,,C13|P28,0.5485423717933149
+trade,rca,,C13|P29,0.19833326794956502
+trade,rca,,C13|P30,0.3282147504567957
+trade,rca,,C13|P31,1.3778369870883151
+trade,rca,,C13|P32,1.5904336849501384
+trade,rca,,C13|P33,1.8716050721129815
+trade,rca,,C13|P36,0.17167824412883814
+trade,rca,,C13|P38,0.6231576774963985
+trade,rca,,C13|P40,0.2532306366612716
+trade,rca,,C14|P01,1.5391085697352658
+trade,rca,,C14|P02,0.37470555798200483
+trade,rca,,C14|P03,1.6071390703286828
+trade,rca,,C14|P05,0.741024002316765
+trade,rca,,C14|P08,0.7756985289662821
+trade,rca,,C14|P11,0.7851542644765246
+trade,rca,,C14|P13,0.559396581192269
+trade,rca,,C14|P15,0.7938608967761476
+trade,rca,,C14|P16,4.3803097916950895
+trade,rca,,C14|P18,0.43245286583826414
+trade,rca,,C14|P24,0.4266730105147316
+trade,rca,,C14|P25,1.1140515502952408
+trade,rca,,C14|P26,0.4381420275393379
+trade,rca,,C14|P28,1.228782581042461
+trade,rca,,C14|P29,0.5827975226596429
+trade,rca,,C14|P32,1.4235581853817216
+trade,rca,,C14|P33,2.6812364239106907
+trade,rca,,C14|P35,2.814551964281555
+trade,rca,,C14|P36,0.15295379893032596
+trade,rca,,C14|P38,3.2531056783201158
+trade,rca,,C14|P40,2.568587993739368
+trade,rca,,C15|P03,0.901195863163802
+trade,rca,,C15|P05,0.46210048967754064
+trade,rca,,C15|P06,0.6669905009253364
+trade,rca,,C15|P07,1.128500012338855
+trade,rca,,C15|P10,1.5692463801339416
+trade,rca,,C15|P12,2.0560167026227014
+trade,rca,,C15|P13,1.9787815513683567
+trade,rca,,C15|P15,0.7157932707979423
+trade,rca,,C15|P16,1.4644166730364068
+trade,rca,,C15|P18,3.6932614545157496
+trade,rca,,C15|P19,2.3241652466027305
+trade,rca,,C15|P20,4.919379011275949
+trade,rca,,C15|P22,0.47753721731682736
+trade,rca,,C15|P24,0.25337128832093697
+trade,rca,,C15|P26,2.8039732364605103
+trade,rca,,C15|P29,1.5331275068998593
+trade,rca,,C15|P36,0.9568595235896296
+trade,rca,,C15|P39,2.808499096510652
+trade,rca,,C16|P02,2.079876355881886
+trade,rca,,C16|P03,1.4655092007304393
+trade,rca,,C16|P10,0.12221372357404826
+trade,rca,,C16|P13,1.5393906910182678
+trade,rca,,C16|P15,0.6556969830370698
+trade,rca,,C16|P16,5.526363319565577
+trade,rca,,C16|P18,0.9365293514018534
+trade,rca,,C16|P20,0.12299435568944418
+trade,rca,,C16|P22,1.0512445125622616
+trade,rca,,C16|P26,1.6896601531465902
+trade,rca,,C16|P36,0.6845592175752024
+trade,rca,,C17|P02,0.5693806870081188
+trade,rca,,C17|P03,1.7628126035311107
+trade,rca,,C17|P05,1.603428478417458
+trade,rca,,C17|P11,1.6247403355331067
+trade,rca,,C17|P13,0.2551506144858661
+trade,rca,,C17|P15,2.0455386835296014
+trade,rca,,C17|P18,3.1438769177386767
+trade,rca,,C17|P21,1.0725661094081558
+trade,rca,,C17|P22,1.5347741974646547
+trade,rca,,C17|P23,6.1166814069633
+trade,rca,,C17|P24,0.1406300900070229
+trade,rca,,C17|P26,4.076059312689642
+trade,rca,,C17|P27,1.1124555073055975
+trade,rca,,C17|P28,0.08256164873944909
+trade,rca,,C17|P31,8.526076975158938
+trade,rca,,C17|P32,12.128243625732148
+trade,rca,,C17|P33,2.7046111530684867
+trade,rca,,C17|P34,19.620483081215635
+trade,rca,,C18|P02,1.535171834528563
+trade,rca,,C18|P03,1.8323141634558497
+trade,rca,,C18|P08,3.556867475442759
+trade,rca,,C18|P10,5.337943746005018
+trade,rca,,C18|P11,0.5638827476885958
+trade,rca,,C18|P13,1.6990553030185718
+trade,rca,,C18|P16,0.4814656580037853
+trade,rca,,C18|P18,1.1082902741372676
+trade,rca,,C18|P20,2.4171281593397573
+trade,rca,,C18|P22,0.16312265411294485
+trade,rca,,C18|P24,0.7769339813431684
+trade,rca,,C18|P25,3.3684929362271485
+trade,rca,,C18|P26,3.611630196076775
+trade,rca,,C18|P28,1.4953756907411684
+trade,rca,,C18|P29,6.753238179766975
+trade,rca,,C18|P33,2.6837632659772845
+trade,rca,,C19|P02,0.732889529649888
+trade,rca,,C19|P03,0.706850908112164
+trade,rca,,C19|P04,4.4036413154195255
+trade,rca,,C19|P05,1.0032558449902802
+trade,rca,,C19|P08,5.553301434983333
+trade,rca,,C19|P11,0.7427696758471596
+trade,rca,,C19|P12,1.602987780834546
+trade,rca,,C19|P13,3.085846653748327
+trade,rca,,C19|P15,0.9460456797068134
+trade,rca,,C19|P16,1.2233473051984254
+trade,rca,,C19|P20,0.5876693937104751
+trade,rca,,C19|P22,2.3510277446474337
+trade,rca,,C19|P23,1.2941048493198957
+trade,rca,,C19|P24,0.8404296541499825
+trade,rca,,C19|P25,5.6196053596057425
+trade,rca,,C19|P26,0.3621792229224527
+trade,rca,,C19|P28,0.2799620644223376
+trade,rca,,C19|P29,1.017181140178628
+trade,rca,,C19|P32,3.0887632059300296
+trade,rca,,C19|P33,9.588061697459977
+trade,rca,,C19|P36,0.40904970687797354
+trade,rca,,C19|P37,0.21319141230728428
+trade,rca,,C20|P01,1.2990664275549644
+trade,rca,,C20|P02,1.5380209376531786
+trade,rca,,C20|P03,2.4779583901601026
+trade,rca,,C20|P05,2.3205710726837885
+trade,rca,,C20|P07,1.544131773546244
+trade,rca,,C20|P08,6.182065257804019
+trade,rca,,C20|P09,1.6780944673473546
+trade,rca,,C20|P13,1.4687814634468996
+trade,rca,,C20|P15,1.3106616172474006
+trade,rca,,C20|P18,1.109038675663239
+trade,rca,,C20|P19,0.8525237821887237
+trade,rca,,C20|P21,1.1994125832303912
+trade,rca,,C20|P22,0.31153619176208985
+trade,rca,,C20|P24,2.1916380849037345
+trade,rca,,C20|P25,0.9845525955453424
+trade,rca,,C20|P26,0.7638980674770423
+trade,rca,,C20|P27,1.7227970469740166
+trade,rca,,C20|P28,0.1827384771239323
+trade,rca,,C20|P29,3.3101372375120874
+trade,rca,,C20|P36,2.9211651662035507
+trade,rca,,C20|P38,1.9182213787921967
+trade,rca,,C21|P02,3.582822862561548
+trade,rca,,C21|P03,0.819947652690691
+trade,rca,,C21|P05,0.8018922348841131
+trade,rca,,C21|P11,1.5236190187497476
+trade,rca,,C21|P13,1.845915211205628
+trade,rca,,C21|P16,0.3639161587482655
+trade,rca,,C21|P18,0.6687183363021726
+trade,rca,,C21|P22,1.6633170854425245
+trade,rca,,C21|P23,9.967774038587795
+trade,rca,,C21|P25,2.9070284840889857
+trade,rca,,C21|P26,0.24060950445217139
+trade,rca,,C21|P27,7.329729722069564
+trade,rca,,C21|P28,1.9565281903229113
+trade,rca,,C21|P31,8.812049473517638
+trade,rca,,C21|P36,2.7911178047404173
+trade,rca,,C21|P40,1.1538753644270283
+trade,rca,,C22|P02,1.0620354032196693
+trade,rca,,C22|P03,7.262704371523056
+trade,rca,,C22|P04,0.8871906992576584
+trade,rca,,C22|P05,0.7131393023026469
+trade,rca,,C22|P07,5.3928674548793385
+trade,rca,,C22|P09,0.2703933563597127
+trade,rca,,C22|P11,1.0590632551636958
+trade,rca,,C22|P13,0.4198058503003617
+trade,rca,,C22|P14,1.6347521572503854
+trade,rca,,C22|P16,0.2883916521169512
+trade,rca,,C22|P18,0.947590846096473
+trade,rca,,C22|P19,4.429820530174425
+trade,rca,,C22|P22,0.7809505505803386
+trade,rca,,C22|P23,2.2635119561624717
+trade,rca,,C22|P24,0.22294454813115172
+trade,rca,,C22|P25,0.812864311377961
+trade,rca,,C22|P26,1.4945716680814014
+trade,rca,,C22|P30,3.661975982263675
+trade,rca,,C22|P33,0.1605017862051419
+trade,rca,,C22|P35,2.6800792454155524
+trade,rca,,C22|P36,0.445588578496931
+trade,rca,,C22|P39,1.3266578962450437
+trade,rca,,C23|P02,0.48984791089720475
+trade,rca,,C23|P03,2.220653976941829
+trade,rca,,C23|P04,3.141406054110374
+trade,rca,,C23|P06,0.5986262312837424
+trade,rca,,C23|P07,1.0968071564992206
+trade,rca,,C23|P11,0.62813628704662
+trade,rca,,C23|P12,6.019721934519194
+trade,rca,,C23|P13,3.9335025748713868
+trade,rca,,C23|P18,0.9196614022656292
+trade,rca,,C23|P19,1.9946100533584818
+trade,rca,,C23|P20,2.6256473924480925
+trade,rca,,C23|P24,0.46120639375613054
+trade,rca,,C23|P26,1.5208361111602218
+trade,rca,,C23|P32,11.273429764714592
+trade,rca,,C23|P36,3.517405970521412
+trade,rca,,C23|P40,1.1649524837466498
+trade,rca,,C24|P02,4.899363192702272
+trade,rca,,C24|P03,1.1085749533899718
+trade,rca,,C24|P07,2.0385125344718746
+trade,rca,,C24|P08,12.358089889348998
+trade,rca,,C24|P09,4.709110563780826
+trade,rca,,C24|P11,1.7025743085471898
+trade,rca,,C24|P13,0.5833958462338642
+trade,rca,,C24|P16,1.010685098779487
+trade,rca,,C24|P19,0.7723385415109474
+trade,rca,,C24|P24,0.4410894433027003
+trade,rca,,C24|P26,6.372654904805237
+trade,rca,,C24|P34,51.362371803613975
+trade,rca,,C24|P35,2.4624120557640143
+trade,rca,,C25|P06,1.6782650197555484
+trade,rca,,C25|P13,10.479802234916324
+trade,rca,,C25|P14,2.5436394911696665
+trade,rca,,C25|P17,3.24103224169222
+trade,rca,,C25|P20,2.0241327238749403
+trade,rca,,C25|P23,21.58499051543002
+trade,rca,,C25|P29,5.027294229142796
+trade,rca,,C25|P30,0.4081252732730261
+trade,rca,,C25|P32,2.231418523161348
+trade,rca,,C25|P36,3.985182470544602
+trade,rca,,C25|P38,0.6554382212239317
+trade,proximity,,P01|P02,0.3
+trade,proximity,,P01|P03,0.23076923076923078
+trade,proximity,,P01|P04,0.14285714285714285
+trade,proximity,,P01|P05,0.2222222222222222
+trade,proximity,,P01|P06,0.25
+trade,proximity,,P01|P07,0.125
+trade,proximity,,P01|P08,0.25
+trade,proximity,,P01|P09,0.3333333333333333
+trade,proximity,,P01|P10,0.16666666666666666
+trade,proximity,,P01|P11,0.25
+trade,proximity,,P01|P13,0.14285714285714285
+trade,proximity,,P01|P15,0.5
+trade,proximity,,P01|P16,0.2222222222222222
+trade,proximity,,P01|P17,0.375
+trade,proximity,,P01|P18,0.2222222222222222
+trade,proximity,,P01|P19,0.16666666666666666
+trade,proximity,,P01|P20,0.2222222222222222
+trade,proximity,,P01|P21,0.375
+trade,proximity,,P01|P22,0.1
+trade,proximity,,P01|P23,0.14285714285714285
+trade,proximity,,P01|P24,0.3333333333333333
+trade,proximity,,P01|P25,0.25
+trade,proximity,,P01|P26,0.1
+trade,proximity,,P01|P27,0.2857142857142857
+trade,proximity,,P01|P28,0.25
+trade,proximity,,P01|P29,0.18181818181818182
+trade,proximity,,P01|P30,0.14285714285714285
+trade,proximity,,P01|P31,0.3333333333333333
+trade,proximity,,P01|P32,0.25
+trade,proximity,,P01|P33,0.5
+trade,proximity,,P01|P35,0.5
+trade,proximity,,P01|P36,0.3
+trade,proximity,,P01|P37,0.16666666666666666
+trade,proximity,,P01|P38,0.42857142857142855
+trade,proximity,,P01|P40,0.2857142857142857
+trade,proximity,,P02|P03,0.6153846153846154
+trade,proximity,,P02|P04,0.3
+trade,proximity,,P02|P05,0.3
+trade,proximity,,P02|P06,0.2
+trade,proximity,,P02|P07,0.4
+trade,proximity,,P02|P08,0.4
+trade,proximity,,P02|P09,0.2
+trade,proximity,,P02|P10,0.2
+trade,proximity,,P02|P11,0.4
+trade,proximity,,P02|P12,0.1
+trade,proximity,,P02|P13,0.42857142857142855
+trade,proximity,,P02|P14,0.1
+trade,proximity,,P02|P15,0.2
+trade,proximity,,P02|P16,0.4
+trade,proximity,,P02|P17,0.3
+trade,proximity,,P02|P18,0.2
+trade,proximity,,P02|P19,0.1
+trade,proximity,,P02|P20,0.1
+trade,proximity,,P02|P21,0.3
+trade,proximity,,P02|P22,0.3
+trade,proximity,,P02|P23,0.3
+trade,proximity,,P02|P24,0.3
+trade,proximity,,P02|P25,0.3
+trade,proximity,,P02|P26,0.6
+trade,proximity,,P02|P27,0.3
+trade,proximity,,P02|P28,0.2
+trade,proximity,,P02|P29,0.36363636363636365
+trade,proximity,,P02|P30,0.2
+trade,proximity,,P02|P31,0.3
+trade,proximity,,P02|P32,0.2
+trade,proximity,,P02|P33,0.2
+trade,proximity,,P02|P34,0.1
+trade,proximity,,P02|P35,0.3
+trade,proximity,,P02|P36,0.3
+trade,proximity,,P02|P37,0.1
+trade,proximity,,P02|P38,0.3
+trade,proximity,,P02|P39,0.1
+trade,proximity,,P02|P40,0.2
+trade,proximity,,P03|P04,0.3076923076923077
+trade,proximity,,P03|P05,0.38461538461538464
+trade,proximity,,P03|P06,0.15384615384615385
+trade,proximity,,P03|P07,0.38461538461538464
+trade,proximity,,P03|P08,0.46153846153846156
+trade,proximity,,P03|P09,0.15384615384615385
+trade,proximity,,P03|P10,0.15384615384615385
+trade,proximity,,P03|P11,0.38461538461538464
+trade,proximity,,P03|P12,0.23076923076923078
+trade,proximity,,P03|P13,0.5
+trade,proximity,,P03|P14,0.15384615384615385
+trade,proximity,,P03|P15,0.3076923076923077
+trade,proximity,,P03|P16,0.46153846153846156
+trade,proximity,,P03|P17,0.15384615384615385
+trade,proximity,,P03|P18,0.23076923076923078
+trade,proximity,,P03|P19,0.15384615384615385
+trade,proximity,,P03|P20,0.23076923076923078
+trade,proximity,,P03|P21,0.3076923076923077
+trade,proximity,,P03|P22,0.23076923076923078
+trade,proximity,,P03|P23,0.15384615384615385
+trade,proximity,,P03|P24,0.23076923076923078
+trade,proximity,,P03|P25,0.3076923076923077
+trade,proximity,,P03|P26,0.6153846153846154
+trade,proximity,,P03|P27,0.3076923076923077
+trade,proximity,,P03|P28,0.23076923076923078
+trade,proximity,,P03|P29,0.38461538461538464
+trade,proximity,,P03|P30,0.23076923076923078
+trade,proximity,,P03|P31,0.23076923076923078
+trade,proximity,,P03|P32,0.38461538461538464
+trade,proximity,,P03|P33,0.3076923076923077
+trade,proximity,,P03|P34,0.15384615384615385
+trade,proximity,,P03|P35,0.3076923076923077
+trade,proximity,,P03|P36,0.3076923076923077
+trade,proximity,,P03|P37,0.15384615384615385
+trade,proximity,,P03|P38,0.23076923076923078
+trade,proximity,,P03|P39,0.15384615384615385
+trade,proximity,,P03|P40,0.23076923076923078
+trade,proximity,,P04|P05,0.5555555555555556
+trade,proximity,,P04|P06,0.25
+trade,proximity,,P04|P07,0.375
+trade,proximity,,P04|P08,0.375
+trade,proximity,,P04|P09,0.14285714285714285
+trade,proximity,,P04|P10,0.14285714285714285
+trade,proximity,,P04|P11,0.125
+trade,proximity,,P04|P12,0.5555555555555556
+trade,proximity,,P04|P13,0.2857142857142857
+trade,proximity,,P04|P14,0.2857142857142857
+trade,proximity,,P04|P15,0.25
+trade,proximity,,P04|P16,0.2222222222222222
+trade,proximity,,P04|P17,0.375
+trade,proximity,,P04|P19,0.14285714285714285
+trade,proximity,,P04|P20,0.3333333333333333
+trade,proximity,,P04|P21,0.5
+trade,proximity,,P04|P22,0.3
+trade,proximity,,P04|P23,0.2857142857142857
+trade,proximity,,P04|P24,0.42857142857142855
+trade,proximity,,P04|P25,0.375
+trade,proximity,,P04|P26,0.2
+trade,proximity,,P04|P27,0.2857142857142857
+trade,proximity,,P04|P28,0.125
+trade,proximity,,P04|P29,0.36363636363636365
+trade,proximity,,P04|P30,0.2857142857142857
+trade,proximity,,P04|P31,0.2857142857142857
+trade,proximity,,P04|P32,0.5
+trade,proximity,,P04|P33,0.125
+trade,proximity,,P04|P35,0.25
+trade,proximity,,P04|P36,0.3
+trade,proximity,,P04|P37,0.2857142857142857
+trade,proximity,,P04|P38,0.42857142857142855
+trade,proximity,,P04|P39,0.14285714285714285
+trade,proximity,,P04|P40,0.42857142857142855
+trade,proximity,,P05|P06,0.2222222222222222
+trade,proximity,,P05|P07,0.3333333333333333
+trade,proximity,,P05|P08,0.5555555555555556
+trade,proximity,,P05|P09,0.3333333333333333
+trade,proximity,,P05|P10,0.1111111111111111
+trade,proximity,,P05|P11,0.3333333333333333
+trade,proximity,,P05|P12,0.5555555555555556
+trade,proximity,,P05|P13,0.2857142857142857
+trade,proximity,,P05|P14,0.3333333333333333
+trade,proximity,,P05|P15,0.5555555555555556
+trade,proximity,,P05|P16,0.2222222222222222
+trade,proximity,,P05|P17,0.4444444444444444
+trade,proximity,,P05|P18,0.3333333333333333
+trade,proximity,,P05|P20,0.4444444444444444
+trade,proximity,,P05|P21,0.6666666666666666
+trade,proximity,,P05|P22,0.5
+trade,proximity,,P05|P23,0.2222222222222222
+trade,proximity,,P05|P24,0.4444444444444444
+trade,proximity,,P05|P25,0.3333333333333333
+trade,proximity,,P05|P26,0.2
+trade,proximity,,P05|P27,0.4444444444444444
+trade,proximity,,P05|P28,0.3333333333333333
+trade,proximity,,P05|P29,0.6363636363636364
+trade,proximity,,P05|P30,0.3333333333333333
+trade,proximity,,P05|P31,0.2222222222222222
+trade,proximity,,P05|P32,0.4444444444444444
+trade,proximity,,P05|P33,0.3333333333333333
+trade,proximity,,P05|P34,0.1111111111111111
+trade,proximity,,P05|P35,0.2222222222222222
+trade,proximity,,P05|P36,0.3
+trade,proximity,,P05|P37,0.2222222222222222
+trade,proximity,,P05|P38,0.3333333333333333
+trade,proximity,,P05|P39,0.1111111111111111
+trade,proximity,,P05|P40,0.3333333333333333
+trade,proximity,,P06|P07,0.25
+trade,proximity,,P06|P08,0.125
+trade,proximity,,P06|P09,0.375
+trade,proximity,,P06|P10,0.125
+trade,proximity,,P06|P11,0.375
+trade,proximity,,P06|P12,0.3333333333333333
+trade,proximity,,P06|P13,0.42857142857142855
+trade,proximity,,P06|P14,0.375
+trade,proximity,,P06|P15,0.375
+trade,proximity,,P06|P16,0.3333333333333333
+trade,proximity,,P06|P17,0.5
+trade,proximity,,P06|P18,0.3333333333333333
+trade,proximity,,P06|P20,0.3333333333333333
+trade,proximity,,P06|P21,0.25
+trade,proximity,,P06|P22,0.3
+trade,proximity,,P06|P23,0.375
+trade,proximity,,P06|P24,0.375
+trade,proximity,,P06|P25,0.125
+trade,proximity,,P06|P26,0.2
+trade,proximity,,P06|P27,0.125
+trade,proximity,,P06|P28,0.25
+trade,proximity,,P06|P29,0.36363636363636365
+trade,proximity,,P06|P30,0.25
+trade,proximity,,P06|P31,0.375
+trade,proximity,,P06|P32,0.375
+trade,proximity,,P06|P33,0.25
+trade,proximity,,P06|P35,0.25
+trade,proximity,,P06|P36,0.5
+trade,proximity,,P06|P37,0.25
+trade,proximity,,P06|P38,0.5
+trade,proximity,,P06|P40,0.25
+trade,proximity,,P07|P08,0.25
+trade,proximity,,P07|P09,0.5
+trade,proximity,,P07|P10,0.25
+trade,proximity,,P07|P11,0.375
+trade,proximity,,P07|P12,0.4444444444444444
+trade,proximity,,P07|P13,0.42857142857142855
+trade,proximity,,P07|P14,0.25
+trade,proximity,,P07|P15,0.375
+trade,proximity,,P07|P16,0.2222222222222222
+trade,proximity,,P07|P17,0.25
+trade,proximity,,P07|P18,0.3333333333333333
+trade,proximity,,P07|P19,0.375
+trade,proximity,,P07|P20,0.3333333333333333
+trade,proximity,,P07|P21,0.25
+trade,proximity,,P07|P22,0.2
+trade,proximity,,P07|P23,0.25
+trade,proximity,,P07|P24,0.25
+trade,proximity,,P07|P25,0.125
+trade,proximity,,P07|P26,0.5
+trade,proximity,,P07|P27,0.25
+trade,proximity,,P07|P28,0.125
+trade,proximity,,P07|P29,0.36363636363636365
+trade,proximity,,P07|P30,0.25
+trade,proximity,,P07|P32,0.25
+trade,proximity,,P07|P33,0.125
+trade,proximity,,P07|P34,0.125
+trade,proximity,,P07|P35,0.375
+trade,proximity,,P07|P36,0.2
+trade,proximity,,P07|P37,0.25
+trade,proximity,,P07|P38,0.375
+trade,proximity,,P07|P39,0.25
+trade,proximity,,P07|P40,0.25
+trade,proximity,,P08|P09,0.375
+trade,proximity,,P08|P10,0.25
+trade,proximity,,P08|P11,0.375
+trade,proximity,,P08|P12,0.3333333333333333
+trade,proximity,,P08|P13,0.2857142857142857
+trade,proximity,,P08|P14,0.125
+trade,proximity,,P08|P15,0.375
+trade,proximity,,P08|P16,0.4444444444444444
+trade,proximity,,P08|P17,0.25
+trade,proximity,,P08|P18,0.2222222222222222
+trade,proximity,,P08|P20,0.3333333333333333
+trade,proximity,,P08|P21,0.5
+trade,proximity,,P08|P22,0.1
+trade,proximity,,P08|P23,0.125
+trade,proximity,,P08|P24,0.25
+trade,proximity,,P08|P25,0.5
+trade,proximity,,P08|P26,0.2
+trade,proximity,,P08|P27,0.375
+trade,proximity,,P08|P28,0.375
+trade,proximity,,P08|P29,0.5454545454545454
+trade,proximity,,P08|P30,0.375
+trade,proximity,,P08|P31,0.125
+trade,proximity,,P08|P32,0.25
+trade,proximity,,P08|P33,0.375
+trade,proximity,,P08|P34,0.125
+trade,proximity,,P08|P35,0.375
+trade,proximity,,P08|P36,0.3
+trade,proximity,,P08|P37,0.125
+trade,proximity,,P08|P38,0.25
+trade,proximity,,P08|P39,0.125
+trade,proximity,,P08|P40,0.25
+trade,proximity,,P09|P10,0.16666666666666666
+trade,proximity,,P09|P11,0.375
+trade,proximity,,P09|P12,0.2222222222222222
+trade,proximity,,P09|P13,0.2857142857142857
+trade,proximity,,P09|P14,0.16666666666666666
+trade,proximity,,P09|P15,0.5
+trade,proximity,,P09|P16,0.2222222222222222
+trade,proximity,,P09|P17,0.25
+trade,proximity,,P09|P18,0.3333333333333333
+trade,proximity,,P09|P20,0.2222222222222222
+trade,proximity,,P09|P21,0.375
+trade,proximity,,P09|P22,0.2
+trade,proximity,,P09|P23,0.14285714285714285
+trade,proximity,,P09|P24,0.3333333333333333
+trade,proximity,,P09|P25,0.125
+trade,proximity,,P09|P26,0.2
+trade,proximity,,P09|P27,0.2857142857142857
+trade,proximity,,P09|P28,0.25
+trade,proximity,,P09|P29,0.2727272727272727
+trade,proximity,,P09|P30,0.42857142857142855
+trade,proximity,,P09|P31,0.16666666666666666
+trade,proximity,,P09|P32,0.125
+trade,proximity,,P09|P33,0.25
+trade,proximity,,P09|P34,0.16666666666666666
+trade,proximity,,P09|P35,0.375
+trade,proximity,,P09|P36,0.2
+trade,proximity,,P09|P37,0.16666666666666666
+trade,proximity,,P09|P38,0.5714285714285714
+trade,proximity,,P09|P40,0.42857142857142855
+trade,proximity,,P10|P12,0.3333333333333333
+trade,proximity,,P10|P13,0.21428571428571427
+trade,proximity,,P10|P15,0.25
+trade,proximity,,P10|P16,0.2222222222222222
+trade,proximity,,P10|P17,0.375
+trade,proximity,,P10|P18,0.4444444444444444
+trade,proximity,,P10|P19,0.4
+trade,proximity,,P10|P20,0.3333333333333333
+trade,proximity,,P10|P21,0.125
+trade,proximity,,P10|P22,0.1
+trade,proximity,,P10|P23,0.14285714285714285
+trade,proximity,,P10|P25,0.5
+trade,proximity,,P10|P26,0.2
+trade,proximity,,P10|P27,0.42857142857142855
+trade,proximity,,P10|P28,0.25
+trade,proximity,,P10|P29,0.2727272727272727
+trade,proximity,,P10|P30,0.2857142857142857
+trade,proximity,,P10|P32,0.125
+trade,proximity,,P10|P33,0.375
+trade,proximity,,P10|P35,0.25
+trade,proximity,,P10|P36,0.1
+trade,proximity,,P10|P37,0.2
+trade,proximity,,P10|P38,0.2857142857142857
+trade,proximity,,P10|P39,0.2
+trade,proximity,,P10|P40,0.14285714285714285
+trade,proximity,,P11|P12,0.1111111111111111
+trade,proximity,,P11|P13,0.2857142857142857
+trade,proximity,,P11|P14,0.25
+trade,proximity,,P11|P15,0.5
+trade,proximity,,P11|P16,0.3333333333333333
+trade,proximity,,P11|P17,0.125
+trade,proximity,,P11|P18,0.1111111111111111
+trade,proximity,,P11|P19,0.125
+trade,proximity,,P11|P20,0.2222222222222222
+trade,proximity,,P11|P21,0.375
+trade,proximity,,P11|P22,0.3
+trade,proximity,,P11|P23,0.375
+trade,proximity,,P11|P25,0.125
+trade,proximity,,P11|P26,0.4
+trade,proximity,,P11|P27,0.25
+trade,proximity,,P11|P28,0.25
+trade,proximity,,P11|P29,0.2727272727272727
+trade,proximity,,P11|P30,0.25
+trade,proximity,,P11|P31,0.375
+trade,proximity,,P11|P32,0.375
+trade,proximity,,P11|P33,0.375
+trade,proximity,,P11|P34,0.25
+trade,proximity,,P11|P35,0.375
+trade,proximity,,P11|P36,0.2
+trade,proximity,,P11|P37,0.25
+trade,proximity,,P11|P38,0.125
+trade,proximity,,P11|P39,0.125
+trade,proximity,,P11|P40,0.375
+trade,proximity,,P12|P13,0.35714285714285715
+trade,proximity,,P12|P14,0.4444444444444444
+trade,proximity,,P12|P15,0.3333333333333333
+trade,proximity,,P12|P16,0.3333333333333333
+trade,proximity,,P12|P17,0.3333333333333333
+trade,proximity,,P12|P18,0.4444444444444444
+trade,proximity,,P12|P19,0.2222222222222222
+trade,proximity,,P12|P20,0.5555555555555556
+trade,proximity,,P12|P21,0.4444444444444444
+trade,proximity,,P12|P22,0.4
+trade,proximity,,P12|P23,0.2222222222222222
+trade,proximity,,P12|P24,0.2222222222222222
+trade,proximity,,P12|P25,0.4444444444444444
+trade,proximity,,P12|P26,0.2
+trade,proximity,,P12|P27,0.3333333333333333
+trade,proximity,,P12|P28,0.4444444444444444
+trade,proximity,,P12|P29,0.45454545454545453
+trade,proximity,,P12|P30,0.4444444444444444
+trade,proximity,,P12|P31,0.1111111111111111
+trade,proximity,,P12|P32,0.4444444444444444
+trade,proximity,,P12|P33,0.2222222222222222
+trade,proximity,,P12|P35,0.2222222222222222
+trade,proximity,,P12|P36,0.3
+trade,proximity,,P12|P37,0.1111111111111111
+trade,proximity,,P12|P38,0.3333333333333333
+trade,proximity,,P12|P39,0.3333333333333333
+trade,proximity,,P12|P40,0.3333333333333333
+trade,proximity,,P13|P14,0.14285714285714285
+trade,proximity,,P13|P15,0.2857142857142857
+trade,proximity,,P13|P16,0.42857142857142855
+trade,proximity,,P13|P17,0.21428571428571427
+trade,proximity,,P13|P18,0.35714285714285715
+trade,proximity,,P13|P19,0.14285714285714285
+trade,proximity,,P13|P20,0.35714285714285715
+trade,proximity,,P13|P21,0.14285714285714285
+trade,proximity,,P13|P22,0.42857142857142855
+trade,proximity,,P13|P23,0.2857142857142857
+trade,proximity,,P13|P24,0.21428571428571427
+trade,proximity,,P13|P25,0.2857142857142857
+trade,proximity,,P13|P26,0.5
+trade,proximity,,P13|P27,0.21428571428571427
+trade,proximity,,P13|P28,0.21428571428571427
+trade,proximity,,P13|P29,0.5714285714285714
+trade,proximity,,P13|P30,0.14285714285714285
+trade,proximity,,P13|P31,0.21428571428571427
+trade,proximity,,P13|P32,0.35714285714285715
+trade,proximity,,P13|P33,0.2857142857142857
+trade,proximity,,P13|P35,0.07142857142857142
+trade,proximity,,P13|P36,0.42857142857142855
+trade,proximity,,P13|P37,0.21428571428571427
+trade,proximity,,P13|P38,0.2857142857142857
+trade,proximity,,P13|P39,0.07142857142857142
+trade,proximity,,P13|P40,0.2857142857142857
+trade,proximity,,P14|P15,0.25
+trade,proximity,,P14|P17,0.25
+trade,proximity,,P14|P18,0.2222222222222222
+trade,proximity,,P14|P19,0.16666666666666666
+trade,proximity,,P14|P20,0.4444444444444444
+trade,proximity,,P14|P21,0.375
+trade,proximity,,P14|P22,0.3
+trade,proximity,,P14|P23,0.2857142857142857
+trade,proximity,,P14|P24,0.3333333333333333
+trade,proximity,,P14|P25,0.125
+trade,proximity,,P14|P26,0.1
+trade,proximity,,P14|P27,0.14285714285714285
+trade,proximity,,P14|P28,0.375
+trade,proximity,,P14|P29,0.2727272727272727
+trade,proximity,,P14|P30,0.42857142857142855
+trade,proximity,,P14|P31,0.16666666666666666
+trade,proximity,,P14|P32,0.25
+trade,proximity,,P14|P35,0.25
+trade,proximity,,P14|P36,0.3
+trade,proximity,,P14|P37,0.16666666666666666
+trade,proximity,,P14|P38,0.14285714285714285
+trade,proximity,,P14|P39,0.5
+trade,proximity,,P14|P40,0.14285714285714285
+trade,proximity,,P15|P16,0.1111111111111111
+trade,proximity,,P15|P17,0.375
+trade,proximity,,P15|P18,0.4444444444444444
+trade,proximity,,P15|P19,0.125
+trade,proximity,,P15|P20,0.4444444444444444
+trade,proximity,,P15|P21,0.625
+trade,proximity,,P15|P22,0.3
+trade,proximity,,P15|P23,0.25
+trade,proximity,,P15|P24,0.25
+trade,proximity,,P15|P25,0.375
+trade,proximity,,P15|P26,0.2
+trade,proximity,,P15|P27,0.625
+trade,proximity,,P15|P28,0.375
+trade,proximity,,P15|P29,0.2727272727272727
+trade,proximity,,P15|P30,0.375
+trade,proximity,,P15|P31,0.375
+trade,proximity,,P15|P32,0.375
+trade,proximity,,P15|P33,0.625
+trade,proximity,,P15|P34,0.125
+trade,proximity,,P15|P35,0.5
+trade,proximity,,P15|P36,0.3
+trade,proximity,,P15|P37,0.25
+trade,proximity,,P15|P38,0.375
+trade,proximity,,P15|P39,0.125
+trade,proximity,,P15|P40,0.25
+trade,proximity,,P16|P17,0.1111111111111111
+trade,proximity,,P16|P18,0.2222222222222222
+trade,proximity,,P16|P19,0.1111111111111111
+trade,proximity,,P16|P20,0.1111111111111111
+trade,proximity,,P16|P21,0.1111111111111111
+trade,proximity,,P16|P22,0.3
+trade,proximity,,P16|P23,0.1111111111111111
+trade,proximity,,P16|P24,0.1111111111111111
+trade,proximity,,P16|P25,0.3333333333333333
+trade,proximity,,P16|P26,0.5
+trade,proximity,,P16|P27,0.1111111111111111
+trade,proximity,,P16|P28,0.1111111111111111
+trade,proximity,,P16|P29,0.36363636363636365
+trade,proximity,,P16|P30,0.2222222222222222
+trade,proximity,,P16|P31,0.2222222222222222
+trade,proximity,,P16|P32,0.4444444444444444
+trade,proximity,,P16|P33,0.3333333333333333
+trade,proximity,,P16|P34,0.1111111111111111
+trade,proximity,,P16|P35,0.2222222222222222
+trade,proximity,,P16|P36,0.2
+trade,proximity,,P16|P37,0.1111111111111111
+trade,proximity,,P16|P38,0.3333333333333333
+trade,proximity,,P16|P39,0.1111111111111111
+trade,proximity,,P16|P40,0.3333333333333333
+trade,proximity,,P17|P18,0.3333333333333333
+trade,proximity,,P17|P19,0.125
+trade,proximity,,P17|P20,0.4444444444444444
+trade,proximity,,P17|P21,0.375
+trade,proximity,,P17|P22,0.3
+trade,proximity,,P17|P23,0.375
+trade,proximity,,P17|P24,0.375
+trade,proximity,,P17|P25,0.375
+trade,proximity,,P17|P26,0.1
+trade,proximity,,P17|P27,0.375
+trade,proximity,,P17|P28,0.375
+trade,proximity,,P17|P29,0.45454545454545453
+trade,proximity,,P17|P30,0.375
+trade,proximity,,P17|P31,0.125
+trade,proximity,,P17|P32,0.25
+trade,proximity,,P17|P33,0.375
+trade,proximity,,P17|P35,0.5
+trade,proximity,,P17|P36,0.4
+trade,proximity,,P17|P37,0.25
+trade,proximity,,P17|P38,0.375
+trade,proximity,,P17|P40,0.25
+trade,proximity,,P18|P19,0.2222222222222222
+trade,proximity,,P18|P20,0.4444444444444444
+trade,proximity,,P18|P21,0.3333333333333333
+trade,proximity,,P18|P22,0.5
+trade,proximity,,P18|P23,0.2222222222222222
+trade,proximity,,P18|P24,0.3333333333333333
+trade,proximity,,P18|P25,0.3333333333333333
+trade,proximity,,P18|P26,0.4
+trade,proximity,,P18|P27,0.4444444444444444
+trade,proximity,,P18|P28,0.4444444444444444
+trade,proximity,,P18|P29,0.36363636363636365
+trade,proximity,,P18|P30,0.3333333333333333
+trade,proximity,,P18|P31,0.2222222222222222
+trade,proximity,,P18|P32,0.1111111111111111
+trade,proximity,,P18|P33,0.4444444444444444
+trade,proximity,,P18|P34,0.1111111111111111
+trade,proximity,,P18|P35,0.2222222222222222
+trade,proximity,,P18|P36,0.4
+trade,proximity,,P18|P37,0.1111111111111111
+trade,proximity,,P18|P38,0.3333333333333333
+trade,proximity,,P18|P39,0.2222222222222222
+trade,proximity,,P18|P40,0.1111111111111111
+trade,proximity,,P19|P20,0.3333333333333333
+trade,proximity,,P19|P22,0.1
+trade,proximity,,P19|P23,0.14285714285714285
+trade,proximity,,P19|P25,0.125
+trade,proximity,,P19|P26,0.3
+trade,proximity,,P19|P27,0.14285714285714285
+trade,proximity,,P19|P29,0.09090909090909091
+trade,proximity,,P19|P30,0.14285714285714285
+trade,proximity,,P19|P32,0.125
+trade,proximity,,P19|P33,0.125
+trade,proximity,,P19|P35,0.25
+trade,proximity,,P19|P36,0.2
+trade,proximity,,P19|P37,0.25
+trade,proximity,,P19|P39,0.5
+trade,proximity,,P19|P40,0.14285714285714285
+trade,proximity,,P20|P21,0.3333333333333333
+trade,proximity,,P20|P22,0.3
+trade,proximity,,P20|P23,0.1111111111111111
+trade,proximity,,P20|P24,0.2222222222222222
+trade,proximity,,P20|P25,0.3333333333333333
+trade,proximity,,P20|P26,0.3
+trade,proximity,,P20|P27,0.2222222222222222
+trade,proximity,,P20|P28,0.4444444444444444
+trade,proximity,,P20|P29,0.5454545454545454
+trade,proximity,,P20|P30,0.2222222222222222
+trade,proximity,,P20|P31,0.1111111111111111
+trade,proximity,,P20|P32,0.3333333333333333
+trade,proximity,,P20|P33,0.3333333333333333
+trade,proximity,,P20|P35,0.3333333333333333
+trade,proximity,,P20|P36,0.5
+trade,proximity,,P20|P37,0.2222222222222222
+trade,proximity,,P20|P38,0.1111111111111111
+trade,proximity,,P20|P39,0.2222222222222222
+trade,proximity,,P20|P40,0.3333333333333333
+trade,proximity,,P21|P22,0.3
+trade,proximity,,P21|P23,0.25
+trade,proximity,,P21|P24,0.375
+trade,proximity,,P21|P25,0.25
+trade,proximity,,P21|P26,0.1
+trade,proximity,,P21|P27,0.5
+trade,proximity,,P21|P28,0.375
+trade,proximity,,P21|P29,0.36363636363636365
+trade,proximity,,P21|P30,0.5
+trade,proximity,,P21|P31,0.375
+trade,proximity,,P21|P32,0.375
+trade,proximity,,P21|P33,0.25
+trade,proximity,,P21|P34,0.125
+trade,proximity,,P21|P35,0.375
+trade,proximity,,P21|P36,0.3
+trade,proximity,,P21|P37,0.125
+trade,proximity,,P21|P38,0.5
+trade,proximity,,P21|P39,0.25
+trade,proximity,,P21|P40,0.375
+trade,proximity,,P22|P23,0.3
+trade,proximity,,P22|P24,0.3
+trade,proximity,,P22|P25,0.3
+trade,proximity,,P22|P26,0.4
+trade,proximity,,P22|P27,0.3
+trade,proximity,,P22|P28,0.3
+trade,proximity,,P22|P29,0.36363636363636365
+trade,proximity,,P22|P30,0.2
+trade,proximity,,P22|P31,0.3
+trade,proximity,,P22|P32,0.3
+trade,proximity,,P22|P33,0.3
+trade,proximity,,P22|P34,0.1
+trade,proximity,,P22|P35,0.1
+trade,proximity,,P22|P36,0.4
+trade,proximity,,P22|P37,0.3
+trade,proximity,,P22|P38,0.2
+trade,proximity,,P22|P39,0.1
+trade,proximity,,P22|P40,0.3
+trade,proximity,,P23|P24,0.14285714285714285
+trade,proximity,,P23|P25,0.375
+trade,proximity,,P23|P26,0.2
+trade,proximity,,P23|P27,0.42857142857142855
+trade,proximity,,P23|P28,0.25
+trade,proximity,,P23|P29,0.18181818181818182
+trade,proximity,,P23|P30,0.2857142857142857
+trade,proximity,,P23|P31,0.42857142857142855
+trade,proximity,,P23|P32,0.375
+trade,proximity,,P23|P33,0.375
+trade,proximity,,P23|P34,0.14285714285714285
+trade,proximity,,P23|P35,0.375
+trade,proximity,,P23|P36,0.3
+trade,proximity,,P23|P38,0.2857142857142857
+trade,proximity,,P23|P39,0.14285714285714285
+trade,proximity,,P23|P40,0.14285714285714285
+trade,proximity,,P24|P25,0.125
+trade,proximity,,P24|P26,0.2
+trade,proximity,,P24|P27,0.2857142857142857
+trade,proximity,,P24|P28,0.25
+trade,proximity,,P24|P29,0.2727272727272727
+trade,proximity,,P24|P30,0.2857142857142857
+trade,proximity,,P24|P31,0.5
+trade,proximity,,P24|P35,0.25
+trade,proximity,,P24|P36,0.5
+trade,proximity,,P24|P37,0.16666666666666666
+trade,proximity,,P24|P38,0.42857142857142855
+trade,proximity,,P24|P39,0.16666666666666666
+trade,proximity,,P24|P40,0.14285714285714285
+trade,proximity,,P25|P26,0.1
+trade,proximity,,P25|P27,0.625
+trade,proximity,,P25|P28,0.625
+trade,proximity,,P25|P29,0.2727272727272727
+trade,proximity,,P25|P30,0.375
+trade,proximity,,P25|P31,0.25
+trade,proximity,,P25|P32,0.375
+trade,proximity,,P25|P33,0.625
+trade,proximity,,P25|P35,0.5
+trade,proximity,,P25|P36,0.3
+trade,proximity,,P25|P37,0.125
+trade,proximity,,P25|P38,0.375
+trade,proximity,,P25|P39,0.125
+trade,proximity,,P25|P40,0.375
+trade,proximity,,P26|P27,0.1
+trade,proximity,,P26|P28,0.1
+trade,proximity,,P26|P29,0.2727272727272727
+trade,proximity,,P26|P30,0.2
+trade,proximity,,P26|P31,0.3
+trade,proximity,,P26|P32,0.3
+trade,proximity,,P26|P33,0.3
+trade,proximity,,P26|P34,0.2
+trade,proximity,,P26|P35,0.2
+trade,proximity,,P26|P36,0.2
+trade,proximity,,P26|P37,0.1
+trade,proximity,,P26|P38,0.1
+trade,proximity,,P26|P39,0.2
+trade,proximity,,P26|P40,0.2
+trade,proximity,,P27|P28,0.375
+trade,proximity,,P27|P29,0.18181818181818182
+trade,proximity,,P27|P30,0.42857142857142855
+trade,proximity,,P27|P31,0.42857142857142855
+trade,proximity,,P27|P32,0.25
+trade,proximity,,P27|P33,0.375
+trade,proximity,,P27|P34,0.14285714285714285
+trade,proximity,,P27|P35,0.375
+trade,proximity,,P27|P36,0.4
+trade,proximity,,P27|P37,0.14285714285714285
+trade,proximity,,P27|P38,0.42857142857142855
+trade,proximity,,P27|P39,0.14285714285714285
+trade,proximity,,P27|P40,0.2857142857142857
+trade,proximity,,P28|P29,0.2727272727272727
+trade,proximity,,P28|P30,0.5
+trade,proximity,,P28|P31,0.25
+trade,proximity,,P28|P32,0.125
+trade,proximity,,P28|P33,0.5
+trade,proximity,,P28|P35,0.5
+trade,proximity,,P28|P36,0.3
+trade,proximity,,P28|P38,0.25
+trade,proximity,,P28|P39,0.25
+trade,proximity,,P28|P40,0.375
+trade,proximity,,P29|P30,0.18181818181818182
+trade,proximity,,P29|P32,0.36363636363636365
+trade,proximity,,P29|P33,0.2727272727272727
+trade,proximity,,P29|P35,0.09090909090909091
+trade,proximity,,P29|P36,0.36363636363636365
+trade,proximity,,P29|P37,0.2727272727272727
+trade,proximity,,P29|P38,0.2727272727272727
+trade,proximity,,P29|P39,0.09090909090909091
+trade,proximity,,P29|P40,0.2727272727272727
+trade,proximity,,P30|P31,0.2857142857142857
+trade,proximity,,P30|P32,0.125
+trade,proximity,,P30|P33,0.25
+trade,proximity,,P30|P35,0.5
+trade,proximity,,P30|P36,0.2
+trade,proximity,,P30|P38,0.42857142857142855
+trade,proximity,,P30|P39,0.42857142857142855
+trade,proximity,,P30|P40,0.42857142857142855
+trade,proximity,,P31|P32,0.25
+trade,proximity,,P31|P33,0.25
+trade,proximity,,P31|P34,0.16666666666666666
+trade,proximity,,P31|P35,0.25
+trade,proximity,,P31|P36,0.4
+trade,proximity,,P31|P38,0.2857142857142857
+trade,proximity,,P31|P39,0.16666666666666666
+trade,proximity,,P31|P40,0.2857142857142857
+trade,proximity,,P32|P33,0.5
+trade,proximity,,P32|P34,0.125
+trade,proximity,,P32|P35,0.125
+trade,proximity,,P32|P36,0.2
+trade,proximity,,P32|P37,0.125
+trade,proximity,,P32|P38,0.375
+trade,proximity,,P32|P40,0.5
+trade,proximity,,P33|P34,0.125
+trade,proximity,,P33|P35,0.5
+trade,proximity,,P33|P36,0.1
+trade,proximity,,P33|P37,0.125
+trade,proximity,,P33|P38,0.25
+trade,proximity,,P33|P40,0.25
+trade,proximity,,P34|P35,0.125
+trade,proximity,,P35|P36,0.3
+trade,proximity,,P35|P37,0.125
+trade,proximity,,P35|P38,0.375
+trade,proximity,,P35|P39,0.25
+trade,proximity,,P35|P40,0.25
+trade,proximity,,P36|P37,0.2
+trade,proximity,,P36|P38,0.3
+trade,proximity,,P36|P39,0.1
+trade,proximity,,P36|P40,0.3
+trade,proximity,,P37|P38,0.14285714285714285
+trade,proximity,,P37|P40,0.14285714285714285
+trade,proximity,,P38|P40,0.5714285714285714
+directed,noisecorrected,score,n46|n14,0.9381320642474716
+directed,noisecorrected,score,n51|n54,0.8344594594594594
+directed,noisecorrected,score,n44|n25,0.8216382443388315
+directed,noisecorrected,score,n59|n58,0.8145363408521303
+directed,noisecorrected,score,n35|n43,0.6837209302325581
+directed,noisecorrected,score,n18|n17,0.8585282373074729
+directed,noisecorrected,score,n23|n36,0.5374140488067952
+directed,noisecorrected,score,n09|n05,0.8656232105363619
+directed,noisecorrected,score,n09|n36,0.7930654925701706
+directed,noisecorrected,score,n06|n50,0.8469387755102041
+directed,noisecorrected,score,n23|n13,0.6721626996856355
+directed,noisecorrected,score,n08|n28,0.7525551371705218
+directed,noisecorrected,score,n39|n23,0.8574686431014823
+directed,noisecorrected,score,n07|n29,0.9071219512195122
+directed,noisecorrected,score,n03|n13,0.9175985874043555
+directed,noisecorrected,score,n38|n14,0.8130217028380634
+directed,noisecorrected,score,n50|n25,0.758501040943789
+directed,noisecorrected,score,n40|n37,0.6756386079204526
+directed,noisecorrected,score,n16|n12,0.8236775818639799
+directed,noisecorrected,score,n25|n39,0.8500851788756388
+directed,noisecorrected,score,n42|n40,0.6964332205154907
+directed,noisecorrected,score,n30|n04,0.8821490467937609
+directed,noisecorrected,score,n09|n34,0.4564148413053197
+directed,noisecorrected,score,n16|n17,0.8446978888619266
+directed,noisecorrected,score,n10|n18,0.6380090497737557
+directed,noisecorrected,score,n29|n37,0.8914368650217707
+directed,noisecorrected,score,n38|n04,0.6404833836858006
+directed,noisecorrected,score,n18|n45,0.8262331838565022
+directed,noisecorrected,score,n60|n57,0.8843262001156738
+directed,noisecorrected,score,n36|n23,0.6618815127887488
+directed,noisecorrected,score,n14|n22,0.598233995584989
+directed,noisecorrected,score,n26|n25,0.7644191714053614
+directed,noisecorrected,score,n56|n53,0.5477434679334917
+directed,noisecorrected,score,n35|n39,0.663093415007657
+directed,noisecorrected,score,n28|n26,0.8196034627199106
+directed,noisecorrected,score,n11|n42,0.8999300209937019
+directed,noisecorrected,score,n04|n32,0.8236775818639799
+directed,noisecorrected,score,n42|n04,0.6265601597603595
+directed,noisecorrected,score,n45|n36,0.56384
+directed,noisecorrected,score,n40|n15,0.8532423208191127
+directed,noisecorrected,score,n28|n18,0.7530266343825666
+directed,noisecorrected,score,n35|n11,0.7021943573667712
+directed,noisecorrected,score,n56|n59,0.6837209302325581
+directed,noisecorrected,score,n05|n09,0.8236775818639799
+directed,noisecorrected,score,n35|n04,0.81100611450806
+directed,noisecorrected,score,n37|n34,0.8579394246610063
+directed,noisecorrected,score,n10|n36,0.677363995194783
+directed,noisecorrected,score,n12|n20,0.37642585551330804
+directed,noisecorrected,score,n07|n22,0.7766871165644171
+directed,noisecorrected,score,n04|n37,0.8402323892519971
+directed,noisecorrected,score,n14|n02,0.9443007758106227
+directed,noisecorrected,score,n55|n51,0.725635593220339
+directed,noisecorrected,score,n36|n38,0.7092392888370738
+directed,noisecorrected,score,n17|n05,0.9442040877219156
+directed,noisecorrected,score,n44|n09,0.7516129032258063
+directed,noisecorrected,score,n25|n31,0.8691910499139415
+directed,noisecorrected,score,n42|n36,0.5181733457595527
+directed,noisecorrected,score,n23|n17,0.6959916710046851
+directed,noisecorrected,score,n50|n06,0.5975286849073257
+directed,noisecorrected,score,n24|n40,0.720168954593453
+directed,noisecorrected,score,n13|n19,0.6504559270516718
+directed,noisecorrected,score,n15|n10,0.8366755254892486
+directed,noisecorrected,score,n58|n52,0.8541651846055346
+directed,noisecorrected,score,n28|n20,0.5994108983799705
+directed,noisecorrected,score,n06|n41,0.9153439153439153
+directed,noisecorrected,score,n22|n25,0.842551747539871
+directed,noisecorrected,score,n01|n21,0.74816669647648
+directed,noisecorrected,score,n37|n22,0.47805375978223885
+directed,noisecorrected,score,n40|n42,0.6585216860109957
+directed,noisecorrected,score,n54|n52,0.6673490276356192
+directed,noisecorrected,score,n08|n45,0.7525551371705219
+directed,noisecorrected,score,n39|n25,0.8618916087246404
+directed,noisecorrected,score,n45|n48,0.9057584817366438
+directed,noisecorrected,score,n09|n35,0.8670487106017192
+directed,noisecorrected,score,n25|n06,0.7544426494345718
+directed,noisecorrected,score,n59|n51,0.2397260273972603
+directed,noisecorrected,score,n21|n38,0.7719763410157047
+directed,noisecorrected,score,n33|n47,0.9360206001782708
+directed,noisecorrected,score,n15|n48,0.2511520737327189
+directed,noisecorrected,score,n37|n02,0.8339431466366451
+directed,noisecorrected,score,n41|n30,0.8756476683937824
+directed,noisecorrected,score,n03|n40,0.7042720139494333
+directed,noisecorrected,score,n35|n06,0.7910940076965365
+directed,noisecorrected,score,n49|n03,0.9289520426287744
+directed,noisecorrected,score,n23|n09,0.7894953656024717
+directed,noisecorrected,score,n50|n27,-0.05974025974025977
+directed,noisecorrected,score,n44|n50,0.8734905117883841
+directed,noisecorrected,score,n50|n36,0.31636363636363635
+directed,noisecorrected,score,n18|n22,0.7415009621552278
+directed,noisecorrected,score,n08|n49,0.7745098039215687
+directed,noisecorrected,score,n06|n47,0.8821490467937608
+directed,noisecorrected,score,n18|n28,0.8621872221516576
+directed,noisecorrected,score,n58|n53,0.7897820911920894
+directed,noisecorrected,score,n57|n51,0.8925355794365379
+directed,noisecorrected,score,n36|n07,0.758501040943789
+directed,noisecorrected,score,n54|n53,0.7990060739922694
+directed,noisecorrected,score,n29|n46,0.63581589958159
+directed,noisecorrected,score,n21|n23,0.5160539785946952
+directed,noisecorrected,score,n54|n59,0.8054862842892768
+directed,noisecorrected,score,n37|n43,0.3681889763779528
+directed,noisecorrected,score,n53|n56,0.8532423208191127
+directed,noisecorrected,score,n40|n31,0.8820131417430861
+directed,noisecorrected,score,n16|n27,0.81100611450806
+directed,noisecorrected,score,n51|n58,0.8724137931034482
+directed,noisecorrected,score,n57|n56,0.8952879581151832
+directed,noisecorrected,score,n59|n60,0.8814968814968815
+directed,noisecorrected,score,n44|n06,0.8921081499645093
+directed,noisecorrected,score,n07|n39,0.7516129032258063
+directed,noisecorrected,score,n24|n18,0.2657342657342658
+directed,noisecorrected,score,n33|n49,0.81
+directed,noisecorrected,score,n26|n19,0.8438030560271647
+directed,noisecorrected,score,n54|n58,0.6989987484355444
+directed,noisecorrected,score,n01|n42,0.5830903790087464
+directed,noisecorrected,score,n21|n01,0.6347215253386854
+directed,noisecorrected,score,n28|n33,0.7450455275843599
+directed,noisecorrected,score,n31|n05,0.8500851788756388
+directed,noisecorrected,score,n53|n54,0.84821935077214
+directed,noisecorrected,score,n12|n16,0.9508982035928144
+directed,noisecorrected,score,n01|n20,0.6743755781683626
+directed,noisecorrected,score,n14|n19,0.8619802828975568
+directed,noisecorrected,score,n43|n11,0.9769417475728155
+directed,noisecorrected,score,n31|n33,0.9745454545454545
+directed,noisecorrected,score,n20|n19,0.035271687321258356
+directed,noisecorrected,score,n50|n22,0.748792270531401
+directed,noisecorrected,score,n53|n59,0.7609451007644198
+directed,noisecorrected,score,n30|n45,0.8627787307032591
+directed,noisecorrected,score,n57|n59,0.8756476683937824
+directed,noisecorrected,score,n58|n60,0.8721063864718437
+directed,noisecorrected,score,n15|n40,0.7262070335783827
+directed,noisecorrected,score,n36|n19,0.5711300434013824
+directed,noisecorrected,score,n19|n47,0.9126733690467455
+directed,noisecorrected,score,n36|n10,0.03857188396557222
+directed,noisecorrected,score,n59|n52,0.9015101772816809
+directed,noisecorrected,score,n40|n20,0.518881118881119
+directed,noisecorrected,score,n20|n12,0.8077403245942572
+directed,noisecorrected,score,n15|n30,0.8054862842892768
+directed,noisecorrected,score,n32|n04,0.7774140752864157
+directed,noisecorrected,score,n34|n42,0.9532374100719424
+directed,noisecorrected,score,n50|n48,0.5670995670995671
+directed,noisecorrected,score,n23|n22,0.6414131872284149
+directed,noisecorrected,score,n17|n09,0.6404833836858006
+directed,noisecorrected,score,n11|n29,0.857821706899829
+directed,noisecorrected,score,n04|n01,0.6759259259259259
+directed,noisecorrected,score,n56|n55,0.9546696886874209
+directed,noisecorrected,score,n23|n29,-0.20749209438092925
+directed,noisecorrected,score,n11|n01,0.8814244465832533
+directed,noisecorrected,score,n52|n58,0.8334271243669105
+directed,noisecorrected,score,n23|n18,0.24612736660929435
+directed,noisecorrected,score,n52|n56,0.8375634517766497
+directed,noisecorrected,score,n13|n04,0.8548249359521777
+directed,noisecorrected,score,n05|n36,0.9082389691526748
+directed,noisecorrected,score,n19|n26,0.8897911832946636
+directed,noisecorrected,score,n08|n13,0.7525551371705218
+directed,noisecorrected,score,n09|n44,0.8965138089386198
+directed,noisecorrected,score,n32|n41,0.9427549194991055
+directed,noisecorrected,score,n37|n38,0.5249953192286089
+directed,noisecorrected,score,n39|n43,0.12190082644628099
+directed,noisecorrected,score,n10|n45,0.6889580093312597
+directed,noisecorrected,score,n41|n10,0.5536480686695279
+directed,noisecorrected,score,n32|n27,0.8357884568944699
+directed,noisecorrected,score,n01|n19,0.6985179116705147
+directed,noisecorrected,score,n04|n13,0.610678531701891
+directed,noisecorrected,score,n08|n40,0.6007206026858827
+directed,noisecorrected,score,n15|n44,0.842462433349491
+directed,noisecorrected,score,n45|n18,0.758501040943789
+directed,noisecorrected,score,n37|n29,0.7007979715116712
+directed,noisecorrected,score,n50|n17,0.7891268533772653
+directed,noisecorrected,score,n23|n28,-0.22131931166347993
+directed,noisecorrected,score,n04|n26,0.768009768009768
+directed,noisecorrected,score,n23|n21,0.6142031379025599
+directed,noisecorrected,score,n18|n23,0.5952342092377999
+directed,noisecorrected,score,n20|n40,0.5767695099818512
+directed,noisecorrected,score,n49|n15,0.9567567567567568
+directed,noisecorrected,score,n01|n38,0.44180557604366427
+directed,noisecorrected,score,n36|n12,0.8069883527454244
+directed,noisecorrected,score,n31|n25,0.7238095238095238
+directed,noisecorrected,score,n54|n51,0.8006217616580311
+directed,noisecorrected,score,n27|n25,0.6850271528316525
+directed,noisecorrected,score,n21|n25,0.18043478260869567
+directed,noisecorrected,score,n33|n43,0.8433559650824443
+directed,noisecorrected,score,n38|n01,0.9228801888648436
+directed,noisecorrected,score,n02|n21,0.9520671060515279
+directed,noisecorrected,score,n28|n03,0.9008168028004667
+directed,noisecorrected,score,n30|n48,0.6889580093312597
+directed,noisecorrected,score,n01|n50,0.663093415007657
+directed,noisecorrected,score,n52|n57,0.8313659359190556
+directed,noisecorrected,score,n60|n54,0.871338311315336
+directed,noisecorrected,score,n36|n42,0.48462064251537934
+directed,noisecorrected,score,n30|n15,0.8375634517766497
+directed,noisecorrected,score,n39|n10,0.4295743747257569
+directed,noisecorrected,score,n22|n20,0.888695652173913
+directed,noisecorrected,score,n40|n08,0.9485645933014354
+directed,noisecorrected,score,n28|n23,0.08999665439946469
+directed,noisecorrected,score,n02|n37,0.8734905117883841
+directed,noisecorrected,score,n42|n34,0.7725788900979325
+directed,noisecorrected,score,n40|n24,0.7397650409398362
+directed,noisecorrected,score,n32|n39,0.8734905117883841
+directed,noisecorrected,score,n19|n20,0.8417184850197852
+directed,noisecorrected,score,n50|n32,0.7555771096023277
+directed,noisecorrected,score,n13|n44,0.625748502994012
+directed,noisecorrected,score,n51|n52,0.8980483542091465
+directed,noisecorrected,score,n37|n40,0.6129710996967634
+directed,noisecorrected,score,n58|n59,0.37642585551330804
+directed,noisecorrected,score,n21|n48,0.6673490276356192
+directed,noisecorrected,score,n22|n14,0.9427549194991055
+directed,noisecorrected,score,n07|n12,0.9136563876651982
+directed,noisecorrected,score,n56|n58,0.7719361856417695
+directed,noisecorrected,score,n55|n60,0.910850439882698
+directed,noisecorrected,score,n31|n38,0.3558052434456929
+directed,noisecorrected,score,n29|n07,0.7974180734856008
+directed,noisecorrected,score,n51|n59,0.7320574162679425
+directed,noisecorrected,score,n37|n03,0.7845535877305094
+directed,noisecorrected,score,n52|n54,0.41590612777053454
+directed,noisecorrected,score,n33|n40,0.7799388111888111
+directed,noisecorrected,score,n45|n35,0.3190283400809717
+directed,noisecorrected,score,n60|n53,0.871338311315336
+directed,noisecorrected,score,n16|n23,0.46164199192462985
+directed,noisecorrected,score,n38|n37,0.7516129032258063
+directed,noisecorrected,score,n53|n55,0.7668112798264642
+directed,noisecorrected,score,n12|n19,0.7720432706835075
+directed,noisecorrected,score,n20|n01,0.8814244465832531
+directed,noisecorrected,score,n21|n19,0.6389978871113794
+directed,noisecorrected,score,n31|n14,0.8375634517766497
+directed,noisecorrected,score,n60|n58,0.8334271243669105
+directed,noisecorrected,score,n29|n21,0.861832497301416
+directed,noisecorrected,score,n58|n56,0.8411237587793654
+directed,noisecorrected,score,n12|n36,0.6173550436854647
+directed,noisecorrected,score,n23|n34,0.7831118060985145
+directed,noisecorrected,score,n32|n06,0.8182253049509687
+directed,noisecorrected,score,n24|n46,0.8580571573411064
+directed,noisecorrected,score,n41|n32,0.8564102564102564
+directed,noisecorrected,score,n58|n57,0.521363530235816
+directed,noisecorrected,score,n55|n59,0.871338311315336
+directed,noisecorrected,score,n52|n53,0.9123459205634905
+directed,noisecorrected,score,n24|n10,0.86945918806484
+directed,noisecorrected,score,n42|n38,0.878772345742295
+directed,noisecorrected,score,n39|n35,0.8365276211950394
+directed,noisecorrected,score,n15|n27,0.8152946092770581
+directed,noisecorrected,score,n12|n27,0.826346932419807
+directed,noisecorrected,score,n44|n13,0.7886357397749107
+directed,noisecorrected,score,n13|n36,0.8835480673934589
+directed,noisecorrected,score,n46|n20,0.8252100840336135
+directed,noisecorrected,score,n27|n44,0.9225492365567604
+directed,noisecorrected,score,n15|n19,0.46295464750785803
+directed,noisecorrected,score,n21|n45,0.8521887436043206
+directed,noisecorrected,score,n28|n41,0.7138348237769595
+directed,noisecorrected,score,n25|n21,0.8542970973249858
+directed,noisecorrected,score,n35|n07,0.8952879581151832
+directed,noisecorrected,score,n54|n57,0.875287797390637
+directed,noisecorrected,score,n26|n46,0.5448079658605974
+directed,noisecorrected,score,n41|n06,0.7857646229739254
+directed,noisecorrected,score,n36|n24,0.7371367635297255
+directed,noisecorrected,score,n16|n40,0.3440594059405941
+directed,noisecorrected,score,n36|n22,0.6689352360043908
+directed,noisecorrected,score,n53|n57,0.7167698590436042
+directed,noisecorrected,score,n30|n28,0.7716150081566069
+directed,noisecorrected,score,n16|n43,0.7633959638135004
+directed,noisecorrected,score,n23|n46,0.7251279637583103
+directed,noisecorrected,score,n17|n18,0.8683870967741936
+directed,noisecorrected,score,n28|n15,0.8821490467937609
+directed,noisecorrected,score,n26|n48,0.9363219561895059
+directed,noisecorrected,score,n15|n49,0.6454545454545455
+directed,noisecorrected,score,n04|n42,0.7626293365794279
+directed,noisecorrected,score,n27|n07,0.7920792079207921
+directed,noisecorrected,score,n04|n29,0.81100611450806
+directed,noisecorrected,score,n01|n28,0.7620335316387237
+directed,noisecorrected,score,n08|n43,-0.18037735849056602
+directed,noisecorrected,score,n06|n26,0.9002624671916011
+directed,noisecorrected,score,n24|n43,0.7829259394381612
+directed,noisecorrected,score,n42|n18,0.6088888888888888
+directed,noisecorrected,score,n41|n35,0.8322487346348518
+directed,noisecorrected,score,n06|n28,0.7716150081566069
+directed,noisecorrected,score,n01|n06,0.32170385395537526
+directed,noisecorrected,score,n39|n32,0.8508734554750745
+directed,noisecorrected,score,n31|n40,0.744578313253012
+directed,noisecorrected,score,n40|n09,0.8308513627423434
+directed,noisecorrected,score,n46|n23,0.5160539785946952
+directed,noisecorrected,score,n08|n11,0.8874798841326038
+directed,noisecorrected,score,n10|n49,0.9567567567567568
+directed,noisecorrected,score,n40|n43,0.633492103284031
+directed,noisecorrected,score,n22|n18,0.7658536585365854
+directed,noisecorrected,score,n55|n54,0.8865083960625362
+directed,noisecorrected,score,n23|n39,0.007109737248840833
+directed,noisecorrected,score,n05|n28,0.8508734554750745
+directed,noisecorrected,score,n04|n24,0.7292993630573249
+directed,noisecorrected,score,n29|n20,0.4538152610441767
+directed,noisecorrected,score,n29|n23,0.7868839614510695
+directed,noisecorrected,score,n06|n03,0.8952879581151832
+directed,noisecorrected,score,n56|n51,0.6763570877283251
+directed,noisecorrected,score,n20|n07,0.6915887850467289
+directed,noisecorrected,score,n31|n13,0.44223107569721115
+directed,noisecorrected,score,n20|n18,0.6409791477787852
+directed,noisecorrected,score,n50|n02,0.6380090497737557
+directed,noisecorrected,score,n25|n27,0.8458923512747876
+directed,noisecorrected,score,n53|n51,0.755117746652301
+directed,noisecorrected,score,n41|n46,0.8375634517766497
+directed,noisecorrected,score,n08|n50,0.8994315697420201
+directed,noisecorrected,score,n53|n58,0.607499691624522
+directed,noisecorrected,score,n46|n24,0.9619752236751549
+directed,noisecorrected,score,n58|n51,0.8124613672889109
+directed,noisecorrected,score,n59|n55,0.9095704596834966
+directed,noisecorrected,score,n21|n10,0.8366755254892486
+directed,noisecorrected,score,n20|n05,0.8363205951978356
+directed,noisecorrected,score,n50|n39,0.8500851788756388
+directed,noisecorrected,score,n19|n13,0.599149214659686
+directed,noisecorrected,score,n16|n09,0.6759259259259259
+directed,noisecorrected,score,n27|n38,0.8703982777179763
+directed,noisecorrected,score,n51|n56,0.5274261603375527
+directed,noisecorrected,score,n10|n04,0.8874451709012663
+directed,noisecorrected,score,n12|n23,0.776444929116685
+directed,noisecorrected,score,n37|n18,0.607103218645949
+directed,noisecorrected,score,n20|n46,0.5104311543810848
+directed,noisecorrected,score,n19|n30,0.9077733860342556
+directed,noisecorrected,score,n01|n35,0.8216382443388315
+directed,noisecorrected,score,n14|n40,0.4907343857240906
+directed,noisecorrected,score,n03|n29,0.8747842099205893
+directed,noisecorrected,score,n36|n43,0.5353440150801131
+directed,noisecorrected,score,n23|n43,0.37259858442871585
+directed,noisecorrected,score,n38|n42,0.865979381443299
+directed,noisecorrected,score,n13|n45,0.5670995670995671
+directed,noisecorrected,score,n45|n31,0.9275571916907704
+directed,noisecorrected,sdev,n46|n14,0.018135363031528275
+directed,noisecorrected,sdev,n51|n54,0.03725078096558953
+directed,noisecorrected,sdev,n44|n25,0.040800161798575124
+directed,noisecorrected,sdev,n59|n58,0.031298437279203464
+directed,noisecorrected,sdev,n35|n43,0.06711261043630788
+directed,noisecorrected,sdev,n18|n17,0.016777710694738313
+directed,noisecorrected,sdev,n23|n36,0.08134950502861951
+directed,noisecorrected,sdev,n09|n05,0.02019708200822805
+directed,noisecorrected,sdev,n09|n36,0.02832452684371209
+directed,noisecorrected,sdev,n06|n50,0.05541077202265492
+directed,noisecorrected,sdev,n23|n13,0.049319718596066875
+directed,noisecorrected,sdev,n08|n28,0.039939573001258936
+directed,noisecorrected,sdev,n39|n23,0.01648817653800528
+directed,noisecorrected,sdev,n07|n29,0.006615104553515579
+directed,noisecorrected,sdev,n03|n13,0.0055278921698486356
+directed,noisecorrected,sdev,n38|n14,0.10385600854551569
+directed,noisecorrected,sdev,n50|n25,0.0379061727428338
+directed,noisecorrected,sdev,n40|n37,0.09574267277215483
+directed,noisecorrected,sdev,n16|n12,0.04011563880091287
+directed,noisecorrected,sdev,n25|n39,0.05336749811168725
+directed,noisecorrected,sdev,n42|n40,0.07300907089525746
+directed,noisecorrected,sdev,n30|n04,0.012356792775206628
+directed,noisecorrected,sdev,n09|n34,0.29955942118497003
+directed,noisecorrected,sdev,n16|n17,0.021811379163773258
+directed,noisecorrected,sdev,n10|n18,0.10565795534105404
+directed,noisecorrected,sdev,n29|n37,0.010620700862777941
+directed,noisecorrected,sdev,n38|n04,0.13712927825509844
+directed,noisecorrected,sdev,n18|n45,0.028992143889181473
+directed,noisecorrected,sdev,n60|n57,0.016525091370452306
+directed,noisecorrected,sdev,n36|n23,0.057698608808122824
+directed,noisecorrected,sdev,n14|n22,0.15258158501203153
+directed,noisecorrected,sdev,n26|n25,0.08791506924246198
+directed,noisecorrected,sdev,n56|n53,0.2539020062300878
+directed,noisecorrected,sdev,n35|n39,0.1288692354188334
+directed,noisecorrected,sdev,n28|n26,0.040723537897934974
+directed,noisecorrected,sdev,n11|n42,0.012865878110819594
+directed,noisecorrected,sdev,n04|n32,0.02815114748799406
+directed,noisecorrected,sdev,n42|n04,0.14256018856625002
+directed,noisecorrected,sdev,n45|n36,0.1304486896842277
+directed,noisecorrected,sdev,n40|n15,0.0169753829645123
+directed,noisecorrected,sdev,n28|n18,0.03550331154809187
+directed,noisecorrected,sdev,n35|n11,0.11328871319361965
+directed,noisecorrected,sdev,n56|n59,0.11944094592436978
+directed,noisecorrected,sdev,n05|n09,0.06474042032842811
+directed,noisecorrected,sdev,n35|n04,0.03227133196636911
+directed,noisecorrected,sdev,n37|n34,0.012096777019473478
+directed,noisecorrected,sdev,n10|n36,0.09433830404310528
+directed,noisecorrected,sdev,n12|n20,0.23080897836312167
+directed,noisecorrected,sdev,n07|n22,0.05237992192553795
+directed,noisecorrected,sdev,n04|n37,0.021518701973987628
+directed,noisecorrected,sdev,n14|n02,0.0016315798898516199
+directed,noisecorrected,sdev,n55|n51,0.06717424991609487
+directed,noisecorrected,sdev,n36|n38,0.04009064271129244
+directed,noisecorrected,sdev,n17|n05,0.0023317395358482
+directed,noisecorrected,sdev,n44|n09,0.09424310304743808
+directed,noisecorrected,sdev,n25|n31,0.04591720123724161
+directed,noisecorrected,sdev,n42|n36,0.18105649312560249
+directed,noisecorrected,sdev,n23|n17,0.04457862955465615
+directed,noisecorrected,sdev,n50|n06,0.08774493687960544
+directed,noisecorrected,sdev,n24|n40,0.046105357495209616
+directed,noisecorrected,sdev,n13|n19,0.13004703245738045
+directed,noisecorrected,sdev,n15|n10,0.023019851068490346
+directed,noisecorrected,sdev,n58|n52,0.017023018094969717
+directed,noisecorrected,sdev,n28|n20,0.12056595314407059
+directed,noisecorrected,sdev,n06|n41,0.02641639536222181
+directed,noisecorrected,sdev,n22|n25,0.029515335847624218
+directed,noisecorrected,sdev,n01|n21,0.04575077445442595
+directed,noisecorrected,sdev,n37|n22,0.1309024102346192
+directed,noisecorrected,sdev,n40|n42,0.0738983212351275
+directed,noisecorrected,sdev,n54|n52,0.09909810454521004
+directed,noisecorrected,sdev,n08|n45,0.044572757894671175
+directed,noisecorrected,sdev,n39|n25,0.021246440614863662
+directed,noisecorrected,sdev,n45|n48,0.0072037277846675124
+directed,noisecorrected,sdev,n09|n35,0.015240396740103563
+directed,noisecorrected,sdev,n25|n06,0.08937531682547342
+directed,noisecorrected,sdev,n59|n51,0.3953206508464782
+directed,noisecorrected,sdev,n21|n38,0.03256309294506274
+directed,noisecorrected,sdev,n33|n47,0.006050674345758708
+directed,noisecorrected,sdev,n15|n48,0.39047058565970066
+directed,noisecorrected,sdev,n37|n02,0.01844250810908775
+directed,noisecorrected,sdev,n41|n30,0.01736771452539146
+directed,noisecorrected,sdev,n03|n40,0.08377177253664021
+directed,noisecorrected,sdev,n35|n06,0.03651308486403103
+directed,noisecorrected,sdev,n49|n03,0.019737491042162537
+directed,noisecorrected,sdev,n23|n09,0.025273786390197502
+directed,noisecorrected,sdev,n50|n27,0.4895406095325761
+directed,noisecorrected,sdev,n44|n50,0.033090524842151234
+directed,noisecorrected,sdev,n50|n36,0.1986102463833813
+directed,noisecorrected,sdev,n18|n22,0.05394817357423306
+directed,noisecorrected,sdev,n08|n49,0.07758190841812912
+directed,noisecorrected,sdev,n06|n47,0.030589605058274516
+directed,noisecorrected,sdev,n18|n28,0.014211349243206797
+directed,noisecorrected,sdev,n58|n53,0.03656928000637226
+directed,noisecorrected,sdev,n57|n51,0.013217927958469012
+directed,noisecorrected,sdev,n36|n07,0.03736173072886747
+directed,noisecorrected,sdev,n54|n53,0.03465147675860212
+directed,noisecorrected,sdev,n29|n46,0.10946419478347227
+directed,noisecorrected,sdev,n21|n23,0.14517214483227767
+directed,noisecorrected,sdev,n54|n59,0.02640063894427774
+directed,noisecorrected,sdev,n37|n43,0.15699340745129553
+directed,noisecorrected,sdev,n53|n56,0.0169753829645123
+directed,noisecorrected,sdev,n40|n31,0.011273337080721734
+directed,noisecorrected,sdev,n16|n27,0.03227133196636911
+directed,noisecorrected,sdev,n51|n58,0.015755272189891825
+directed,noisecorrected,sdev,n57|n56,0.020391505417068433
+directed,noisecorrected,sdev,n59|n60,0.020023918974173143
+directed,noisecorrected,sdev,n44|n06,0.008809323538277562
+directed,noisecorrected,sdev,n07|n39,0.09424310304743808
+directed,noisecorrected,sdev,n24|n18,0.2637499957486177
+directed,noisecorrected,sdev,n33|n49,0.10659171495226195
+directed,noisecorrected,sdev,n26|n19,0.02637741692014563
+directed,noisecorrected,sdev,n54|n58,0.0643040194670318
+directed,noisecorrected,sdev,n01|n42,0.10520215959516205
+directed,noisecorrected,sdev,n21|n01,0.10946773077774873
+directed,noisecorrected,sdev,n28|n33,0.13883339057517427
+directed,noisecorrected,sdev,n31|n05,0.040906984519417176
+directed,noisecorrected,sdev,n53|n54,0.01615345941172732
+directed,noisecorrected,sdev,n12|n16,0.002287100626075014
+directed,noisecorrected,sdev,n01|n20,0.0700555441523298
+directed,noisecorrected,sdev,n14|n19,0.014831515378254617
+directed,noisecorrected,sdev,n43|n11,0.002373031667007019
+directed,noisecorrected,sdev,n31|n33,0.0013578077640744844
+directed,noisecorrected,sdev,n20|n19,0.46508810058659533
+directed,noisecorrected,sdev,n50|n22,0.03324852952607692
+directed,noisecorrected,sdev,n53|n59,0.038383363492123686
+directed,noisecorrected,sdev,n30|n45,0.02099716501349033
+directed,noisecorrected,sdev,n57|n59,0.020063174171826053
+directed,noisecorrected,sdev,n58|n60,0.015242565159250817
+directed,noisecorrected,sdev,n15|n40,0.04077041241271873
+directed,noisecorrected,sdev,n36|n19,0.08357123507039672
+directed,noisecorrected,sdev,n19|n47,0.006472761075398173
+directed,noisecorrected,sdev,n36|n10,0.46241229416197216
+directed,noisecorrected,sdev,n59|n52,0.009252262638857934
+directed,noisecorrected,sdev,n40|n20,0.14425384831565882
+directed,noisecorrected,sdev,n20|n12,0.04431565193385133
+directed,noisecorrected,sdev,n15|n30,0.04394129712042083
+directed,noisecorrected,sdev,n32|n04,0.04535440137057905
+directed,noisecorrected,sdev,n34|n42,0.0019885489974114617
+directed,noisecorrected,sdev,n50|n48,0.12828302358747645
+directed,noisecorrected,sdev,n23|n22,0.0553285643149923
+directed,noisecorrected,sdev,n17|n09,0.2050888083986712
+directed,noisecorrected,sdev,n11|n29,0.035628151589039335
+directed,noisecorrected,sdev,n04|n01,0.08015948686699052
+directed,noisecorrected,sdev,n56|n55,0.0002740034734463594
+directed,noisecorrected,sdev,n23|n29,0.5159080521764633
+directed,noisecorrected,sdev,n11|n01,0.02903963290166356
+directed,noisecorrected,sdev,n52|n58,0.026995378320135145
+directed,noisecorrected,sdev,n23|n18,0.18260107302764228
+directed,noisecorrected,sdev,n52|n56,0.03658734177297285
+directed,noisecorrected,sdev,n13|n04,0.03034188647947743
+directed,noisecorrected,sdev,n05|n36,0.004476584699710282
+directed,noisecorrected,sdev,n19|n26,0.0123751959125404
+directed,noisecorrected,sdev,n08|n13,0.039939573001258936
+directed,noisecorrected,sdev,n09|n44,0.008573013963847376
+directed,noisecorrected,sdev,n32|n41,0.0037488515924384053
+directed,noisecorrected,sdev,n37|n38,0.1041930947045598
+directed,noisecorrected,sdev,n39|n43,0.4367710424861679
+directed,noisecorrected,sdev,n10|n45,0.1186088959237784
+directed,noisecorrected,sdev,n41|n10,0.16991326141708346
+directed,noisecorrected,sdev,n32|n27,0.023538424887889577
+directed,noisecorrected,sdev,n01|n19,0.05088888315541531
+directed,noisecorrected,sdev,n04|n13,0.09790221111863412
+directed,noisecorrected,sdev,n08|n40,0.07754393256239812
+directed,noisecorrected,sdev,n15|n44,0.021809926538071293
+directed,noisecorrected,sdev,n45|n18,0.0379061727428338
+directed,noisecorrected,sdev,n37|n29,0.04955217576443026
+directed,noisecorrected,sdev,n50|n17,0.02589659400428534
+directed,noisecorrected,sdev,n23|n28,0.5178186657552127
+directed,noisecorrected,sdev,n04|n26,0.05377167758349273
+directed,noisecorrected,sdev,n23|n21,0.0726034261744916
+directed,noisecorrected,sdev,n18|n23,0.12162701180673866
+directed,noisecorrected,sdev,n20|n40,0.10613844960345017
+directed,noisecorrected,sdev,n49|n15,0.002545332138390104
+directed,noisecorrected,sdev,n01|n38,0.16601822330262575
+directed,noisecorrected,sdev,n36|n12,0.026683611271655513
+directed,noisecorrected,sdev,n31|n25,0.10470079057371427
+directed,noisecorrected,sdev,n54|n51,0.027303230290280717
+directed,noisecorrected,sdev,n27|n25,0.12032541066901133
+directed,noisecorrected,sdev,n21|n25,0.41775893659069824
+directed,noisecorrected,sdev,n33|n43,0.0198360152190118
+directed,noisecorrected,sdev,n38|n01,0.004516953873119692
+directed,noisecorrected,sdev,n02|n21,0.0005299627071985041
+directed,noisecorrected,sdev,n28|n03,0.0088577732002088
+directed,noisecorrected,sdev,n30|n48,0.11909574852179045
+directed,noisecorrected,sdev,n01|n50,0.12553543997436833
+directed,noisecorrected,sdev,n52|n57,0.03829345773248455
+directed,noisecorrected,sdev,n60|n54,0.019227616207098806
+directed,noisecorrected,sdev,n36|n42,0.12935893125444714
+directed,noisecorrected,sdev,n30|n15,0.03658734177297285
+directed,noisecorrected,sdev,n39|n10,0.3133430463134261
+directed,noisecorrected,sdev,n22|n20,0.009608582025848125
+directed,noisecorrected,sdev,n40|n08,0.0008076507145884996
+directed,noisecorrected,sdev,n28|n23,0.4487877932121942
+directed,noisecorrected,sdev,n02|n37,0.043295263381955294
+directed,noisecorrected,sdev,n42|n34,0.08574558448765457
+directed,noisecorrected,sdev,n40|n24,0.07432509311481562
+directed,noisecorrected,sdev,n32|n39,0.018620519120573494
+directed,noisecorrected,sdev,n19|n20,0.017652200618380586
+directed,noisecorrected,sdev,n50|n32,0.04822328452998905
+directed,noisecorrected,sdev,n13|n44,0.2124548752831705
+directed,noisecorrected,sdev,n51|n52,0.013605989213123795
+directed,noisecorrected,sdev,n37|n40,0.06164188368356353
+directed,noisecorrected,sdev,n58|n59,0.23080897836312167
+directed,noisecorrected,sdev,n21|n48,0.09909810454521004
+directed,noisecorrected,sdev,n22|n14,0.006664473780868984
+directed,noisecorrected,sdev,n07|n12,0.01046875497797232
+directed,noisecorrected,sdev,n56|n58,0.0647823191946426
+directed,noisecorrected,sdev,n55|n60,0.008919122760120043
+directed,noisecorrected,sdev,n31|n38,0.3444707209946839
+directed,noisecorrected,sdev,n29|n07,0.04040323930828519
+directed,noisecorrected,sdev,n51|n59,0.07841556202048211
+directed,noisecorrected,sdev,n37|n03,0.03499091794906128
+directed,noisecorrected,sdev,n52|n54,0.3196982887726998
+directed,noisecorrected,sdev,n33|n40,0.041978983374446874
+directed,noisecorrected,sdev,n45|n35,0.36317240064717793
+directed,noisecorrected,sdev,n60|n53,0.019227616207098806
+directed,noisecorrected,sdev,n16|n23,0.20243654456142726
+directed,noisecorrected,sdev,n38|n37,0.09424310304743808
+directed,noisecorrected,sdev,n53|n55,0.05452975384298168
+directed,noisecorrected,sdev,n12|n19,0.02949929658873243
+directed,noisecorrected,sdev,n20|n01,0.011043761610747098
+directed,noisecorrected,sdev,n21|n19,0.07843153042836205
+directed,noisecorrected,sdev,n31|n14,0.0899889520378768
+directed,noisecorrected,sdev,n60|n58,0.026995378320135145
+directed,noisecorrected,sdev,n29|n21,0.014293567401717916
+directed,noisecorrected,sdev,n58|n56,0.0218670529290242
+directed,noisecorrected,sdev,n12|n36,0.08350243424503415
+directed,noisecorrected,sdev,n23|n34,0.02918759461688259
+directed,noisecorrected,sdev,n32|n06,0.026915389113414526
+directed,noisecorrected,sdev,n24|n46,0.014909071589055441
+directed,noisecorrected,sdev,n41|n32,0.02183174230219933
+directed,noisecorrected,sdev,n58|n57,0.1810580615067862
+directed,noisecorrected,sdev,n55|n59,0.012606970365524363
+directed,noisecorrected,sdev,n52|n53,0.0061909694021999116
+directed,noisecorrected,sdev,n24|n10,0.014648315846660286
+directed,noisecorrected,sdev,n42|n38,0.01061223068868835
+directed,noisecorrected,sdev,n39|n35,0.03100137219147321
+directed,noisecorrected,sdev,n15|n27,0.024572498418267627
+directed,noisecorrected,sdev,n12|n27,0.02016473805999854
+directed,noisecorrected,sdev,n44|n13,0.049542749738083855
+directed,noisecorrected,sdev,n13|n36,0.01162877319469732
+directed,noisecorrected,sdev,n46|n20,0.046573526028805524
+directed,noisecorrected,sdev,n27|n44,0.005726476813970257
+directed,noisecorrected,sdev,n15|n19,0.16009738360277764
+directed,noisecorrected,sdev,n21|n45,0.015750383716875545
+directed,noisecorrected,sdev,n28|n41,0.1577694701965752
+directed,noisecorrected,sdev,n25|n21,0.03746235115117491
+directed,noisecorrected,sdev,n35|n07,0.008860305800394595
+directed,noisecorrected,sdev,n54|n57,0.011687443504528766
+directed,noisecorrected,sdev,n26|n46,0.2543161919470851
+directed,noisecorrected,sdev,n41|n06,0.03350547164903113
+directed,noisecorrected,sdev,n36|n24,0.05991485994131988
+directed,noisecorrected,sdev,n16|n40,0.23990322534905167
+directed,noisecorrected,sdev,n36|n22,0.056256972129448274
+directed,noisecorrected,sdev,n53|n57,0.06895867641166792
+directed,noisecorrected,sdev,n30|n28,0.05441370323863397
+directed,noisecorrected,sdev,n16|n43,0.03722142171264321
+directed,noisecorrected,sdev,n23|n46,0.03567078067709047
+directed,noisecorrected,sdev,n17|n18,0.012149111342904017
+directed,noisecorrected,sdev,n28|n15,0.012356792775206628
+directed,noisecorrected,sdev,n26|n48,0.004285491229931504
+directed,noisecorrected,sdev,n15|n49,0.19548718737362925
+directed,noisecorrected,sdev,n04|n42,0.03425891641166388
+directed,noisecorrected,sdev,n27|n07,0.059717543002961705
+directed,noisecorrected,sdev,n04|n29,0.02266327088667402
+directed,noisecorrected,sdev,n01|n28,0.038110335416928834
+directed,noisecorrected,sdev,n08|n43,0.5134713477171362
+directed,noisecorrected,sdev,n06|n26,0.01947327420763335
+directed,noisecorrected,sdev,n24|n43,0.027296513497371
+directed,noisecorrected,sdev,n42|n18,0.11508856639583823
+directed,noisecorrected,sdev,n41|n35,0.02416431523641197
+directed,noisecorrected,sdev,n06|n28,0.06532657160460935
+directed,noisecorrected,sdev,n01|n06,0.24781839460156418
+directed,noisecorrected,sdev,n39|n32,0.0328531563973891
+directed,noisecorrected,sdev,n31|n40,0.058915767420529334
+directed,noisecorrected,sdev,n40|n09,0.026777270305773104
+directed,noisecorrected,sdev,n46|n23,0.2665838527420824
+directed,noisecorrected,sdev,n08|n11,0.00857293807821639
+directed,noisecorrected,sdev,n10|n49,0.0026587901417724144
+directed,noisecorrected,sdev,n40|n43,0.07062823027203755
+directed,noisecorrected,sdev,n22|n18,0.040392040048733376
+directed,noisecorrected,sdev,n55|n54,0.011839967746997103
+directed,noisecorrected,sdev,n23|n39,0.46870525672897245
+directed,noisecorrected,sdev,n05|n28,0.03130042473899499
+directed,noisecorrected,sdev,n04|n24,0.07738632033289988
+directed,noisecorrected,sdev,n29|n20,0.20537466165792773
+directed,noisecorrected,sdev,n29|n23,0.03322177504943871
+directed,noisecorrected,sdev,n06|n03,0.02079256688558447
+directed,noisecorrected,sdev,n56|n51,0.12216900250502306
+directed,noisecorrected,sdev,n20|n07,0.0919771421391667
+directed,noisecorrected,sdev,n31|n13,0.30578190000687383
+directed,noisecorrected,sdev,n20|n18,0.07729591685198484
+directed,noisecorrected,sdev,n50|n02,0.10565795534105404
+directed,noisecorrected,sdev,n25|n27,0.039856034368789796
+directed,noisecorrected,sdev,n53|n51,0.03957035766142683
+directed,noisecorrected,sdev,n41|n46,0.020526631742895162
+directed,noisecorrected,sdev,n08|n50,0.007223186635374318
+directed,noisecorrected,sdev,n53|n58,0.09885976203888261
+directed,noisecorrected,sdev,n46|n24,0.0005413812907374536
+directed,noisecorrected,sdev,n58|n51,0.022581583454300863
+directed,noisecorrected,sdev,n59|n55,0.009258958577489198
+directed,noisecorrected,sdev,n21|n10,0.023019851068490346
+directed,noisecorrected,sdev,n20|n05,0.030721088522758302
+directed,noisecorrected,sdev,n50|n39,0.01443881583791637
+directed,noisecorrected,sdev,n19|n13,0.12065550530146438
+directed,noisecorrected,sdev,n16|n09,0.12380115161571177
+directed,noisecorrected,sdev,n27|n38,0.013586736272767292
+directed,noisecorrected,sdev,n51|n56,0.26512348702795674
+directed,noisecorrected,sdev,n10|n04,0.012994349405971
+directed,noisecorrected,sdev,n12|n23,0.03176203150776549
+directed,noisecorrected,sdev,n37|n18,0.06270490222504696
+directed,noisecorrected,sdev,n20|n46,0.18576153452864125
+directed,noisecorrected,sdev,n19|n30,0.00741013777330207
+directed,noisecorrected,sdev,n01|n35,0.02304180151058403
+directed,noisecorrected,sdev,n14|n40,0.1897126318326218
+directed,noisecorrected,sdev,n03|n29,0.020682682470485714
+directed,noisecorrected,sdev,n36|n43,0.09100082679662859
+directed,noisecorrected,sdev,n23|n43,0.1362811922986469
+directed,noisecorrected,sdev,n38|n42,0.01685024197081731
+directed,noisecorrected,sdev,n13|n45,0.24304579912955204
+directed,noisecorrected,sdev,n45|n31,0.0036828680052276128
+undirected,noisecorrected,score,25|26,0.7864717911323177
+undirected,noisecorrected,score,32|34,0.9210714938003531
+undirected,noisecorrected,score,6|8,0.8294641433449969
+undirected,noisecorrected,score,10|23,0.5545715144151278
+undirected,noisecorrected,score,27|29,0.8035838872281795
+undirected,noisecorrected,score,19|28,0.8346660850404709
+undirected,noisecorrected,score,1|20,0.9091703543922878
+undirected,noisecorrected,score,37|39,0.9145664869921505
+undirected,noisecorrected,score,15|22,0.78133333081687
+undirected,noisecorrected,score,43|48,0.8745799926810606
+undirected,noisecorrected,score,1|10,0.6141856727637026
+undirected,noisecorrected,score,6|9,0.7345507226950482
+undirected,noisecorrected,score,3|20,0.5871239022623707
+undirected,noisecorrected,score,11|21,0.7466080085950727
+undirected,noisecorrected,score,23|30,0.7876424039713138
+undirected,noisecorrected,score,36|37,0.7337917601308797
+undirected,noisecorrected,score,3|16,0.606525578747215
+undirected,noisecorrected,score,9|15,0.739506741055893
+undirected,noisecorrected,score,14|19,0.9275038619572348
+undirected,noisecorrected,score,16|29,0.22853578255034013
+undirected,noisecorrected,score,21|30,0.6677693602493077
+undirected,noisecorrected,score,35|38,0.6502699387181089
+undirected,noisecorrected,score,17|27,0.920030471761928
+undirected,noisecorrected,score,10|24,0.9250659762559621
+undirected,noisecorrected,score,1|21,0.4328292773497483
+undirected,noisecorrected,score,5|10,0.796919673987296
+undirected,noisecorrected,score,2|13,0.7975403625889291
+undirected,noisecorrected,score,18|29,0.7764057850448698
+undirected,noisecorrected,score,13|22,0.7710429484998951
+undirected,noisecorrected,score,1|5,0.8375311119788659
+undirected,noisecorrected,score,32|41,0.7616207376447376
+undirected,noisecorrected,score,2|28,0.9097535881134011
+undirected,noisecorrected,score,3|30,0.7646218591464289
+undirected,noisecorrected,score,41|42,0.7931235068322157
+undirected,noisecorrected,score,33|38,0.826842160359862
+undirected,noisecorrected,score,33|39,0.5530877437395701
+undirected,noisecorrected,score,16|27,0.4318530640456177
+undirected,noisecorrected,score,4|9,0.8014537058660927
+undirected,noisecorrected,score,18|30,0.7355510132673015
+undirected,noisecorrected,score,43|45,0.9512313005275095
+undirected,noisecorrected,score,17|23,0.7315542515999112
+undirected,noisecorrected,score,9|29,0.3974765962171697
+undirected,noisecorrected,score,4|27,0.6575866329352238
+undirected,noisecorrected,score,7|9,0.6606199008684973
+undirected,noisecorrected,score,16|26,0.674867811406224
+undirected,noisecorrected,score,5|11,0.6191551329300812
+undirected,noisecorrected,score,8|9,0.7584308512669059
+undirected,noisecorrected,score,6|26,0.6860078400817172
+undirected,noisecorrected,score,33|37,0.8904802833925773
+undirected,noisecorrected,score,31|42,0.8576119876386522
+undirected,noisecorrected,score,4|16,0.6660248227291105
+undirected,noisecorrected,score,45|47,0.8886076496117304
+undirected,noisecorrected,score,31|35,0.7504973356815334
+undirected,noisecorrected,score,10|12,0.40334787009119466
+undirected,noisecorrected,score,31|39,0.8227696513489949
+undirected,noisecorrected,score,14|30,0.9343566061182117
+undirected,noisecorrected,score,33|36,0.7116703396206315
+undirected,noisecorrected,score,17|29,0.7160696721606872
+undirected,noisecorrected,score,45|46,0.9519230506565625
+undirected,noisecorrected,score,2|4,0.833180456291715
+undirected,noisecorrected,score,8|29,0.7032107314762063
+undirected,noisecorrected,score,43|47,0.7325052269093593
+undirected,noisecorrected,score,47|48,0.932267376302007
+undirected,noisecorrected,score,36|42,0.9407906299523712
+undirected,noisecorrected,score,18|23,0.7996364497400438
+undirected,noisecorrected,score,7|29,0.8316152559136216
+undirected,noisecorrected,score,15|20,0.9018203150560705
+undirected,noisecorrected,score,12|23,0.5433016232402724
+undirected,noisecorrected,score,32|40,0.9091064056344718
+undirected,noisecorrected,score,6|12,0.8597688244183662
+undirected,noisecorrected,score,1|26,0.6468907608745749
+undirected,noisecorrected,score,3|10,0.7375677121821435
+undirected,noisecorrected,score,11|19,0.84574613678808
+undirected,noisecorrected,score,7|18,0.8655498352894436
+undirected,noisecorrected,score,10|27,0.4665743147705313
+undirected,noisecorrected,score,34|37,0.9015168805242345
+undirected,noisecorrected,score,35|42,0.8247935479355808
+undirected,noisecorrected,score,3|21,0.752458874491363
+undirected,noisecorrected,score,32|35,0.785043714001559
+undirected,noisecorrected,score,11|26,0.7426191955327822
+undirected,noisecorrected,score,44|48,0.9668743564235475
+undirected,noisecorrected,score,46|47,0.9136485886909033
+undirected,noisecorrected,score,35|41,0.8943367261052029
+undirected,noisecorrected,score,32|37,0.5593641347964166
+undirected,noisecorrected,score,31|33,0.8736143946587008
+undirected,noisecorrected,score,1|12,0.4463224630706246
+undirected,noisecorrected,score,19|23,0.8181732014626972
+undirected,noisecorrected,score,8|26,0.7595029742045981
+undirected,noisecorrected,score,4|7,0.6385290833273543
+undirected,noisecorrected,score,39|40,0.9417509228179795
+undirected,noisecorrected,score,11|16,0.2573446078598973
+undirected,noisecorrected,score,33|35,0.6939484030088647
+undirected,noisecorrected,score,7|17,0.7351180922747614
+undirected,noisecorrected,score,9|16,0.5254316031172533
+undirected,noisecorrected,score,15|16,0.7631547039336017
+undirected,noisecorrected,score,17|24,0.7419232679867088
+undirected,noisecorrected,score,13|21,0.778645330953915
+undirected,noisecorrected,score,11|18,0.5698794171525549
+undirected,noisecorrected,score,5|12,0.8231198152257478
+undirected,noisecorrected,score,12|22,0.6381815169239553
+undirected,noisecorrected,score,32|38,0.9101184351016223
+undirected,noisecorrected,score,9|23,-0.0020390374018597504
+undirected,noisecorrected,score,35|39,0.5637732115166262
+undirected,noisecorrected,score,21|22,0.7451537167783691
+undirected,noisecorrected,score,3|28,0.8054292259924861
+undirected,noisecorrected,score,2|23,0.6280473248405574
+undirected,noisecorrected,score,16|22,0.7746307037496208
+undirected,noisecorrected,score,13|25,0.9203544346937037
+undirected,noisecorrected,sdev,25|26,0.05567110364484033
+undirected,noisecorrected,sdev,32|34,0.0031524458058846037
+undirected,noisecorrected,sdev,6|8,0.023935969273041046
+undirected,noisecorrected,sdev,10|23,0.1431273167491596
+undirected,noisecorrected,sdev,27|29,0.05557632547925707
+undirected,noisecorrected,sdev,19|28,0.05529813423968278
+undirected,noisecorrected,sdev,1|20,0.0027201152064604828
+undirected,noisecorrected,sdev,37|39,0.0137931217457953
+undirected,noisecorrected,sdev,15|22,0.08814918010302923
+undirected,noisecorrected,sdev,43|48,0.04217053706639696
+undirected,noisecorrected,sdev,1|10,0.1130608470708852
+undirected,noisecorrected,sdev,6|9,0.049894621079916615
+undirected,noisecorrected,sdev,3|20,0.23508254804203577
+undirected,noisecorrected,sdev,11|21,0.03910341084782858
+undirected,noisecorrected,sdev,23|30,0.04735200347744483
+undirected,noisecorrected,sdev,36|37,0.19453800029411605
+undirected,noisecorrected,sdev,3|16,0.10150670900213836
+undirected,noisecorrected,sdev,9|15,0.08947078079631228
+undirected,noisecorrected,sdev,14|19,0.019361519328371157
+undirected,noisecorrected,sdev,16|29,0.42045478940533854
+undirected,noisecorrected,sdev,21|30,0.10578334979387777
+undirected,noisecorrected,sdev,35|38,0.17091905635475138
+undirected,noisecorrected,sdev,17|27,0.002119524874237408
+undirected,noisecorrected,sdev,10|24,0.002510460358609491
+undirected,noisecorrected,sdev,1|21,0.21045110381014748
+undirected,noisecorrected,sdev,5|10,0.03487332020391731
+undirected,noisecorrected,sdev,2|13,0.039448530206324155
+undirected,noisecorrected,sdev,18|29,0.06119606740000831
+undirected,noisecorrected,sdev,13|22,0.05222412892880773
+undirected,noisecorrected,sdev,1|5,0.02052586809700209
+undirected,noisecorrected,sdev,32|41,0.11673039285674126
+undirected,noisecorrected,sdev,2|28,0.004687570913873504
+undirected,noisecorrected,sdev,3|30,0.0629531758732613
+undirected,noisecorrected,sdev,41|42,0.10418710187380995
+undirected,noisecorrected,sdev,33|38,0.05695711716569945
+undirected,noisecorrected,sdev,33|39,0.3282700681749795
+undirected,noisecorrected,sdev,16|27,0.2736758432024272
+undirected,noisecorrected,sdev,4|9,0.025819266732264708
+undirected,noisecorrected,sdev,18|30,0.0989674057843766
+undirected,noisecorrected,sdev,43|45,0.0009317795637145895
+undirected,noisecorrected,sdev,17|23,0.07558368309272367
+undirected,noisecorrected,sdev,9|29,0.29260600681794274
+undirected,noisecorrected,sdev,4|27,0.14975175789488998
+undirected,noisecorrected,sdev,7|9,0.10609892330462599
+undirected,noisecorrected,sdev,16|26,0.055870348856216674
+undirected,noisecorrected,sdev,5|11,0.14189086383141886
+undirected,noisecorrected,sdev,8|9,0.04533544830040448
+undirected,noisecorrected,sdev,6|26,0.0688324774012658
+undirected,noisecorrected,sdev,33|37,0.012919641819216246
+undirected,noisecorrected,sdev,31|42,0.02174377258064409
+undirected,noisecorrected,sdev,4|16,0.08235049992072183
+undirected,noisecorrected,sdev,45|47,0.02298506309492103
+undirected,noisecorrected,sdev,31|35,0.06156759938745275
+undirected,noisecorrected,sdev,10|12,0.3162102320584123
+undirected,noisecorrected,sdev,31|39,0.06425814212925686
+undirected,noisecorrected,sdev,14|30,0.012398590146283866
+undirected,noisecorrected,sdev,33|36,0.17739586629573423
+undirected,noisecorrected,sdev,17|29,0.11275010518544726
+undirected,noisecorrected,sdev,45|46,0.00040702923810968664
+undirected,noisecorrected,sdev,2|4,0.025503122875932257
+undirected,noisecorrected,sdev,8|29,0.10554068701988849
+undirected,noisecorrected,sdev,43|47,0.19201041576078584
+undirected,noisecorrected,sdev,47|48,0.0019741892950133903
+undirected,noisecorrected,sdev,36|42,0.0012377496282814382
+undirected,noisecorrected,sdev,18|23,0.03325191476599209
+undirected,noisecorrected,sdev,7|29,0.035564981971307315
+undirected,noisecorrected,sdev,15|20,0.02840106043540932
+undirected,noisecorrected,sdev,12|23,0.20081039796500377
+undirected,noisecorrected,sdev,32|40,0.01120373398940385
+undirected,noisecorrected,sdev,6|12,0.015439203586181057
+undirected,noisecorrected,sdev,1|26,0.08372886463345407
+undirected,noisecorrected,sdev,3|10,0.04973994513452467
+undirected,noisecorrected,sdev,11|19,0.022996140188875892
+undirected,noisecorrected,sdev,7|18,0.01792478781848545
+undirected,noisecorrected,sdev,10|27,0.27788978630856315
+undirected,noisecorrected,sdev,34|37,0.02869882050810808
+undirected,noisecorrected,sdev,35|42,0.023416165403064713
+undirected,noisecorrected,sdev,3|21,0.03715931327607361
+undirected,noisecorrected,sdev,32|35,0.03385706496273246
+undirected,noisecorrected,sdev,11|26,0.040216810054963706
+undirected,noisecorrected,sdev,44|48,0.004690342883942501
+undirected,noisecorrected,sdev,46|47,0.023020074610003608
+undirected,noisecorrected,sdev,35|41,0.011600219681240288
+undirected,noisecorrected,sdev,32|37,0.24195250121551745
+undirected,noisecorrected,sdev,31|33,0.01493084988897051
+undirected,noisecorrected,sdev,1|12,0.2923076635954009
+undirected,noisecorrected,sdev,19|23,0.03411931949475967
+undirected,noisecorrected,sdev,8|26,0.041912573599963886
+undirected,noisecorrected,sdev,4|7,0.1544547454736563
+undirected,noisecorrected,sdev,39|40,0.012212630559716164
+undirected,noisecorrected,sdev,11|16,0.3266905996814206
+undirected,noisecorrected,sdev,33|35,0.0888441414473114
+undirected,noisecorrected,sdev,7|17,0.1034323811459771
+undirected,noisecorrected,sdev,9|16,0.13037174991036538
+undirected,noisecorrected,sdev,15|16,0.06624798824724515
+undirected,noisecorrected,sdev,17|24,0.1604236511220316
+undirected,noisecorrected,sdev,13|21,0.030773373106198595
+undirected,noisecorrected,sdev,11|18,0.17311892531447065
+undirected,noisecorrected,sdev,5|12,0.039384254323040435
+undirected,noisecorrected,sdev,12|22,0.15836001107634728
+undirected,noisecorrected,sdev,32|38,0.004519169127004482
+undirected,noisecorrected,sdev,9|23,0.5604356865255113
+undirected,noisecorrected,sdev,35|39,0.2528117344711535
+undirected,noisecorrected,sdev,21|22,0.04849068778312706
+undirected,noisecorrected,sdev,3|28,0.046756632941360336
+undirected,noisecorrected,sdev,2|23,0.12484438296345403
+undirected,noisecorrected,sdev,16|22,0.03377662142529279
+undirected,noisecorrected,sdev,13|25,0.0017852545778814283

@@ -1,0 +1,16 @@
+Manifest.toml
+*.DS_Store
+
+# R packages installed for reference numbers
+.rlib/
+
+# The benchmarks' downloaded data and Python environment
+bench/data/
+bench/.venv/
+bench/results/*.log
+
+# Written by the neighbours' suite
+test/neighbours/florentine.svg
+
+# Written by examples/gallery.jl
+examples/gallery/

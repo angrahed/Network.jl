@@ -1,0 +1,10 @@
+[deps]
+CSV = "336ed68f-0bac-5ca0-87d4-7b16caf5d00b"
+Charts = "a742cd1d-7ab8-4948-86e0-63c91f947d36"
+DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
+DuckDB = "d2f5444f-75bc-4fdf-ac35-56f514c445e1"
+Graphs = "86223c79-3864-5bf0-83f7-82e725a168b6"
+Tables = "bd369af6-aec1-5ad0-b16a-f7cc5008161c"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+Ties = "dbf682ee-b743-4633-955a-608c4c5d04ee"
+Wrangle = "f1bced0c-e9ac-4db6-96ef-cc01bb632a19"

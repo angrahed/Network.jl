@@ -1,0 +1,105 @@
+tool,threads,dataset,task,first,second,peak_bytes,summary
+ties,1,livejournal,load,0.0,0.0,826998784,68993773
+ties,8,livejournal,load,0.0,0.0,828358656,68993773
+networkit,1,livejournal,load,0.0000,0.0000,581320704,68993773
+networkit,8,livejournal,load,0.0000,0.0000,581271552,68993773
+igraph,1,livejournal,load,0.0000,0.0000,581337088,68993773
+graphs,10,livejournal,load,0.0,0.0,873054208,68993773
+ties,1,livejournal,build,1.8405,1.3927,3078307840,4847571 nodes 68993773 ties 648902212 bytes
+ties,8,livejournal,build,1.0649,0.6573,3163029504,4847571 nodes 68993773 ties 648902212 bytes
+networkit,1,livejournal,build,11.5795,11.7081,5886279680,4847571 nodes 68993773 edges
+networkit,8,livejournal,build,11.5769,11.7000,5886672896,4847571 nodes 68993773 edges
+igraph,1,livejournal,build,15.1230,14.6223,10471587840,4847571 nodes 68993773 edges
+graphs,10,livejournal,build,4.0377,3.9706,7635517440,4847571 nodes 68993773 edges 1635547836 bytes
+ties,1,livejournal,pagerank,9.2661,9.1817,2603597824,max 0.0001704795349709872
+ties,8,livejournal,pagerank,2.4621,2.4085,2661564416,max 0.0001704795349709872
+networkit,1,livejournal,pagerank,25.0614,24.7560,4242145280,
+networkit,8,livejournal,pagerank,8.0143,8.7249,4242341888,
+igraph,1,livejournal,pagerank,9.1170,8.0807,8197406720,
+graphs,10,livejournal,pagerank,6.5496,5.5396,3471097856,max 0.0001734258235256828
+ties,1,livejournal,components,0.2551,0.1776,2563391488,1876 components
+ties,8,livejournal,components,0.1318,0.0642,2580742144,1876 components
+networkit,1,livejournal,components,0.7917,0.7948,4145692672,
+networkit,8,livejournal,components,0.8424,0.8115,4145922048,
+igraph,1,livejournal,components,1.5106,1.5419,8076771328,1876 components
+graphs,10,livejournal,components,1.5119,1.4473,3306930176,1876 components
+ties,1,livejournal,coreness,1.8243,1.7734,2613379072,max 510
+ties,8,livejournal,coreness,1.9516,1.7726,2598567936,max 510
+networkit,1,livejournal,coreness,,,4087005184,failed: RuntimeError: Core Decomposition implementation does not support graphs with self-loops. Call Graph.removeSelfLoops() first.
+networkit,8,livejournal,coreness,,,4087054336,failed: RuntimeError: Core Decomposition implementation does not support graphs with self-loops. Call Graph.removeSelfLoops() first.
+igraph,1,livejournal,coreness,2.4854,2.3358,7598817280,
+graphs,10,livejournal,coreness,2.4041,2.3219,3421437952,max 510
+ties,1,livejournal,transitivity,10.0025,9.8392,2866970624,0.11791599827515764
+ties,8,livejournal,transitivity,2.1937,2.1636,2922151936,0.11791599827515764
+networkit,1,livejournal,transitivity,9.6745,8.9621,4125818880,0.13099019507468038
+networkit,8,livejournal,transitivity,3.1907,3.2748,4130373632,0.13099019507468038
+igraph,1,livejournal,transitivity,6.0201,5.9735,7669972992,0.11791599827515764
+graphs,10,livejournal,transitivity,153.6991,150.7262,5525815296,0.11791599827515764
+ties,1,livejournal,bfs,0.3922,0.3166,2460123136,reached 4400347
+ties,8,livejournal,bfs,0.1236,0.0309,2491105280,reached 4400347
+networkit,1,livejournal,bfs,1.7481,1.7415,4520509440,
+networkit,8,livejournal,bfs,1.6060,1.6460,4521017344,
+igraph,1,livejournal,bfs,0.6172,0.6543,10334617600,
+graphs,10,livejournal,bfs,0.3658,0.3397,4029628416,max 2147483647
+ties,1,orkut,load,0.0,0.0,1212727296,117185083
+ties,8,orkut,load,0.0,0.0,1214152704,117185083
+networkit,1,orkut,load,0.0000,0.0000,966688768,117185083
+networkit,8,orkut,load,0.0000,0.0000,966705152,117185083
+igraph,1,orkut,load,0.0000,0.0000,966770688,117185083
+graphs,10,orkut,load,0.0,0.0,1258340352,117185083
+ties,1,orkut,build,3.1819,2.8852,4709089280,3072441 nodes 117185083 ties 974350476 bytes
+ties,8,orkut,build,1.6679,1.227,4971151360,3072441 nodes 117185083 ties 974350476 bytes
+networkit,1,orkut,build,24.9641,26.9215,9508569088,3072627 nodes 117185083 edges
+networkit,8,orkut,build,26.2435,26.9501,8945778688,3072627 nodes 117185083 edges
+igraph,1,orkut,build,42.8529,43.8914,12094242816,3072627 nodes 117185083 edges
+graphs,10,orkut,build,8.2,7.9849,9931014144,3072627 nodes 117185083 edges 2079279380 bytes
+ties,1,orkut,pagerank,14.4197,14.9343,3733929984,max 0.00011153540776219635
+ties,8,orkut,pagerank,5.1691,4.816,3654615040,max 0.00011153540776219635
+networkit,1,orkut,pagerank,39.1790,69.0377,6821658624,
+networkit,8,orkut,pagerank,16.1125,15.7988,6846414848,
+igraph,1,orkut,pagerank,30.0630,31.3332,12254920704,
+graphs,10,orkut,pagerank,13.4342,15.0751,6297616384,max 0.00011155921215306704
+ties,1,orkut,components,0.385,0.3235,3796975616,1 components
+ties,8,orkut,components,0.1943,0.1313,3655892992,1 components
+networkit,1,orkut,components,0.6369,0.5871,6792380416,
+networkit,8,orkut,components,0.6363,0.5998,6792380416,
+igraph,1,orkut,components,1.8450,1.2813,11987402752,187 components
+graphs,10,orkut,components,0.7487,0.7148,5988843520,187 components
+ties,1,orkut,coreness,2.6824,2.5561,3807707136,max 253
+ties,8,orkut,coreness,2.5883,2.5277,3663888384,max 253
+networkit,1,orkut,coreness,2.2721,2.2537,6800195584,
+networkit,8,orkut,coreness,0.8630,0.7968,6827819008,
+igraph,1,orkut,coreness,3.2630,3.1328,12672925696,
+graphs,10,orkut,coreness,2.1392,2.0322,6206341120,max 253
+ties,1,orkut,transitivity,38.8123,39.122,3589701632,0.041265387172976245
+ties,8,orkut,transitivity,7.1679,6.6224,3667623936,0.041265387172976245
+networkit,1,orkut,transitivity,68.6036,69.1230,6772441088,0.041265387172976245
+networkit,8,orkut,transitivity,19.1942,19.2058,6775422976,0.041265387172976245
+igraph,1,orkut,transitivity,26.0817,24.9347,11481399296,0.041265387172976245
+graphs,1,orkut,transitivity,,,,failed: 
+ties,1,orkut,bfs,0.4253,0.3696,3771924480,reached 3072441
+ties,8,orkut,bfs,0.1105,0.0171,3658072064,reached 3072441
+networkit,1,orkut,bfs,0.0232,0.0368,6320340992,
+networkit,8,orkut,bfs,0.0160,0.0333,5867143168,
+igraph,1,orkut,bfs,0.0169,0.0108,10408181760,
+graphs,10,orkut,bfs,0.0443,0.0006,5677039616,max 2147483647
+ties,1,enron,load,0.0,0.0,282230784,367662
+ties,8,enron,load,0.0,0.0,283787264,367662
+networkit,1,enron,load,0.0000,0.0000,32194560,367662
+networkit,8,enron,load,0.0000,0.0000,32210944,367662
+igraph,1,enron,load,0.0000,0.0000,32129024,367662
+graphs,10,enron,load,0.0,0.0,324059136,367662
+networkx,1,enron,load,0.0000,0.0000,32243712,367662
+ties,1,enron,build,0.4475,0.0085,382763008,36692 nodes 183831 ties 1911472 bytes
+ties,8,enron,build,0.4792,0.0096,374734848,36692 nodes 183831 ties 1911472 bytes
+networkit,1,enron,build,0.0659,0.0638,110379008,36692 nodes 183831 edges
+networkit,8,enron,build,0.0687,0.0683,110100480,36692 nodes 183831 edges
+igraph,1,enron,build,0.0475,0.0453,139526144,36692 nodes 183831 edges
+graphs,10,enron,build,0.4117,0.0307,402653184,36692 nodes 183831 edges 7742984 bytes
+networkx,1,enron,build,0.1828,0.1666,165494784,36692 nodes 183831 edges
+ties,1,enron,betweenness,47.5356,45.5793,415989760,max 4.365109283307126e7
+ties,8,enron,betweenness,8.634,8.2006,439894016,max 4.365109283307126e7
+networkit,1,enron,betweenness,274.6749,262.6382,106414080,
+networkit,8,enron,betweenness,56.6794,56.7709,159039488,
+igraph,1,enron,betweenness,37.3605,38.2880,109019136,
+graphs,10,enron,betweenness,213.6148,214.2212,445005824,max 4.365109283307112e7
